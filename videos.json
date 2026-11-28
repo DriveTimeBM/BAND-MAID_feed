@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "58BAgMXKlQc",
+        "Title":  "【BAND-MAID】Alone・DICE、弾いてわかったヤバさ|BAND-MAIDトーク",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/58BAgMXKlQc",
+        "Thumbnail":  "https://i.ytimg.com/vi/58BAgMXKlQc/hqdefault.jpg",
+        "PublishedAt":  "2026-11-28T12:15:37.0000000Z",
+        "DiscoveredAt":  "2026-11-28T12:37:30.2198580Z",
+        "Duration":  "00:26:44",
+        "ViewsAtDiscovery":  20,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "JR_1tZRhOqw",
         "Title":  "🇯🇵 BAND-MAID –「Toi et moi」| アメリカ人ドラマー初見リアクション",
         "Channel":  "Rea Reacts JP",
