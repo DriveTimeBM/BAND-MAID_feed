@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "R9K3oALSPkI",
+        "Title":  "BAND-MAID WORLD TOUR 2026 FINAL!! 日本武道館day2お給仕レポート(Live Report)",
+        "Channel":  "いちお盟主のつぶやき",
+        "ChannelId":  "UCcCR42AFcV8WlJWQFmOb_xA",
+        "Url":  "https://youtu.be/R9K3oALSPkI",
+        "Thumbnail":  "https://i.ytimg.com/vi/R9K3oALSPkI/hqdefault.jpg",
+        "PublishedAt":  "2026-11-28T22:00:35.0000000Z",
+        "DiscoveredAt":  "2026-11-28T22:10:13.0116567Z",
+        "Duration":  "01:14:05",
+        "ViewsAtDiscovery":  15,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "RXmhh50LbuY",
         "Title":  "BAND-MAID REACTION! GEN Z ROCKHEAD MUSICIAN REACTS TO REAL EXISTENCE - BAND-MAID",
         "Channel":  "MilkySmokes",
