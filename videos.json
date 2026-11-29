@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "guxEYx3IPaI",
+        "Title":  "Musicians REACT to Band-Maid: Afterlife (2021) Official Music Video",
+        "Channel":  "Glenn and Adrian's Rock Talk",
+        "ChannelId":  "UClMb79RC9_r4rIvZZUQ2ftg",
+        "Url":  "https://youtu.be/guxEYx3IPaI",
+        "Thumbnail":  "https://i.ytimg.com/vi/guxEYx3IPaI/hqdefault.jpg",
+        "PublishedAt":  "2026-11-29T11:00:18.0000000Z",
+        "DiscoveredAt":  "2026-11-29T11:05:09.0278857Z",
+        "Duration":  "00:08:35",
+        "ViewsAtDiscovery":  5,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "k4HOA0UN6ZI",
+        "Title":  "Domination by Band-Maid reaction!",
+        "Channel":  "Cheshires_top_Cat",
+        "ChannelId":  "UCl0gAdvVyU7VpKTbiU5mEqQ",
+        "Url":  "https://youtu.be/k4HOA0UN6ZI",
+        "Thumbnail":  "https://i.ytimg.com/vi/k4HOA0UN6ZI/hqdefault.jpg",
+        "PublishedAt":  "2026-11-29T11:00:04.0000000Z",
+        "DiscoveredAt":  "2026-11-29T11:05:05.3874378Z",
+        "Duration":  "00:20:33",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "N1TP7nf5Jpo",
         "Title":  "BAND-MAID – ONSET 🤯 NO VOCALS, JUST INSANE MUSICAL TALENT!",
         "Channel":  "Black Art Coffee",
