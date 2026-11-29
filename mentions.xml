@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 13:49:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:03:55 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Good choice. Love their collab with Band-Maid.</title>
+      <link>https://bsky.app/profile/did:plc:cpkalp3nwg7ymq3zktndh3kx/post/3n3hivxoocc2o</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:cpkalp3nwg7ymq3zktndh3kx/post/3n3hivxoocc2o</guid>
+      <pubDate>Sun, 29 Nov 2026 15:12:14 GMT</pubDate>
+      <dc:creator>TDub says TRANS RIGHTS or GTFO (twkreviews.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Good choice. Love their collab with Band-Maid.</p><p><em>BlueSky &middot; twkreviews.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!:</title>
       <link>https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n3h6re5wgu24</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>7 years ago Band-Maid played 23 songs at NEXS in Niigata JP on 2019/11/17. The opening song was endless Story.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 2 years ago</title>
-      <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n2ie7fdh4v2n</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n2ie7fdh4v2n</guid>
-      <pubDate>Tue, 17 Nov 2026 05:55:29 GMT</pubDate>
-      <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>2 years ago<br/>PRS GUITARS &amp; AMERICAN VINTAGE GUITAR SHOW<br/>milestone<br/>Kanami presented with her signature guitar<br/>2024/11/17<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
