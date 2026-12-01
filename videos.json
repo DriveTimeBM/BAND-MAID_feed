@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "lII_ZmkM6vc",
+        "Title":  "Hopefully the last time I ever need to talk A.I ...and you'll all love Band-Maid's short solos now😂",
+        "Channel":  "Baka Broadcast",
+        "ChannelId":  "UCsCDhY3EoeFTYAG6JKtrC5A",
+        "Url":  "https://youtu.be/lII_ZmkM6vc",
+        "Thumbnail":  "https://i.ytimg.com/vi/lII_ZmkM6vc/hqdefault.jpg",
+        "PublishedAt":  "2026-11-30T18:54:34.0000000Z",
+        "DiscoveredAt":  "2026-12-01T02:24:56.1844772Z",
+        "Duration":  "00:10:20",
+        "ViewsAtDiscovery":  1321,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "pFcjFbOs_H0",
         "Title":  "BAND-MAID REACTION! GENZ ROCKHEAD MUSICIAN REACTS TO DOMINATION (LIVE) - BAND-MAID",
         "Channel":  "MilkySmokes",
