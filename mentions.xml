@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:18:16 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Some of Band-Maid's best videos are shot in a quarry.</title>
+      <link>https://bsky.app/profile/did:plc:4x4j6goow5nmbezuodxjguiz/post/3n3lv55r2ms2c</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:4x4j6goow5nmbezuodxjguiz/post/3n3lv55r2ms2c</guid>
+      <pubDate>Tue, 01 Dec 2026 09:01:39 GMT</pubDate>
+      <dc:creator>Deadling (deadling.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Some of Band-Maid&#39;s best videos are shot in a quarry.</p><p><em>BlueSky &middot; deadling.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] BAND-MAID - スリル (Thrill)</title>
       <link>https://bsky.app/profile/did:plc:5kpp2cesd242ejzztwwdvqym/post/3n3lqmjh33n2y</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>10 years ago Band-Maid played at DROP in Osaka JP on 2016/11/19. The setlist is unknown.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 9 years ago Band-Maid played 4 songs at KATAYANAGI Arena in Tokyo JP on 2017/...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n2niq5gpqh2q</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n2niq5gpqh2q</guid>
-      <pubDate>Thu, 19 Nov 2026 06:59:44 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>9 years ago Band-Maid played 4 songs at KATAYANAGI Arena in Tokyo JP on 2017/11/19. The opening song was REAL EXISTENCE.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
