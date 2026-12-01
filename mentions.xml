@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 20:28:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:59:25 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Resumo da Semana #47/2026</title>
+      <link>https://bsky.app/profile/did:plc:s3fz3schntxmeoqvoqaqtqtp/post/3n3n2ppddjs2g</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:s3fz3schntxmeoqvoqaqtqtp/post/3n3n2ppddjs2g</guid>
+      <pubDate>Tue, 01 Dec 2026 20:14:10 GMT</pubDate>
+      <dc:creator>JaME Brasil + KoME Brasil (jamebr.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Resumo da Semana #47/2026<br/>De 23 a 30 de novembro — from20 e Kang Yuchan falam sobre a turn&#234; no Brasil, DAMNED participa do Vozes do Visual Kei e NEK! anuncia parceria com BAND-MAID, entre outras novidades!<br/>#newsletter #kpop #jrock #jpop <br/><br/>jamebrazil.substack.com/p/resumo-da-...</p><p><em>BlueSky &middot; jamebr.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] I don't do this very much so here's a little account promo for the end of the...</title>
       <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n3mp73kmgs2e</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>ut Band-Maid songs have such a cool development of the D-melody [note: different verse] after the chorus.<br/><br/>Kobato: You love changing developments, right? [Note: said to Kanami.]<br/><br/>Kanami: Of course we have songs like A-melody, B-melody, chorus, interlude, guitar solo, final chorus, and that’s all, bu</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song: HONKAI</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2nj4ise4o2w</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2nj4ise4o2w</guid>
-      <pubDate>Thu, 19 Nov 2026 07:06:37 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p><br/>Song: HONKAI<br/>Album: Unseen World<br/>Release: 1/19/2021<br/>Music: BAND-MAID<br/>Lyrics: 小鳩ミク [Kobato, Miku]<br/>Arrangement: BAND-MAID<br/>1st Live:5/9/2021<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
