@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 16:05:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:35:48 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] With the NEMOPHILA concert being my first in a long while, it makes sense.  I...</title>
+      <link>https://bsky.app/profile/did:plc:qd64gvpoqnams4ttro4hwhql/post/3n3p3pdlxbc2z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:qd64gvpoqnams4ttro4hwhql/post/3n3p3pdlxbc2z</guid>
+      <pubDate>Wed, 02 Dec 2026 15:37:11 GMT</pubDate>
+      <dc:creator>Jinscriba (needed more Christmas things here since September) (jinscriba.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>With the NEMOPHILA concert being my first in a long while, it makes sense.  I&#39;m a little surprised I was in such a nostalgia kick that The Corrs are in my Top 5.<br/><br/>#YouTube #Wrapped #MusicSky</p><p><em>BlueSky &middot; jinscriba.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] #SpotifyWrapped</title>
       <link>https://bsky.app/profile/did:plc:2agy2fppx756epioqoikwyzp/post/3n3p3cbe5222i</link>
@@ -899,15 +908,6 @@
       <dc:creator>AngelTalion (angeltalion.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>🎥 Our REACTION is live! There&#39;s something about watching these ladies absolutely own their love of rock music that just makes me ridiculously happy.<br/><br/>And tell me — what BAND-MAID song should I react to next?<br/><br/>https://www.youtube.com/watch?v=-JvyS-LvVOU&amp;list=PL7MzXPGtHwvCpOtbZmSz5FAt_oLkjooMn</p><p><em>BlueSky &middot; angeltalion.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song: from now on</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2pzl7umnh24</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2pzl7umnh24</guid>
-      <pubDate>Fri, 20 Nov 2026 07:06:32 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p><br/>Song: from now on<br/>Album: Unleash<br/>Release: 9/20/2022<br/>Music: BAND-MAID<br/>Lyrics: <br/>Arrangement: BAND-MAID<br/>1st Live:8/13/2022<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
