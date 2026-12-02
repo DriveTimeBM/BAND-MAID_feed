@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 09:13:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:53:54 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] What do you mean . 1% of listeners are listening to Band-Maid? They're so good</title>
+      <link>https://bsky.app/profile/did:plc:rlmaerw47rbff7f7n7lmelka/post/3n3oia3gm4k22</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:rlmaerw47rbff7f7n7lmelka/post/3n3oia3gm4k22</guid>
+      <pubDate>Wed, 02 Dec 2026 09:48:38 GMT</pubDate>
+      <dc:creator>Shio Rokuyari 🏳️‍⚧️ (shadowgearshio.vtubers.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>What do you mean . 1% of listeners are listening to Band-Maid? They&#39;re so good</p><p><em>BlueSky &middot; shadowgearshio.vtubers.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Carry on living</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3o76crtco2h</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>12 years ago<br/>Thrill<br/>MV<br/>1st music video released<br/>2014/11/20<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 2 years ago</title>
-      <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n2pvm6724i2d</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n2pvm6724i2d</guid>
-      <pubDate>Fri, 20 Nov 2026 05:55:28 GMT</pubDate>
-      <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>2 years ago<br/>Kanami Limited Edition<br/>signature guitar<br/>announced by PRS<br/>2024/11/20<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
