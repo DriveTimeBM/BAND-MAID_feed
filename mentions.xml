@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 17:06:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:39:03 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] I think I temembered which song had the trans color palette backdrop at the B...</title>
+      <link>https://bsky.app/profile/did:plc:3sdakopebhgutjnzwnglprqq/post/3n3pmnljals27</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:3sdakopebhgutjnzwnglprqq/post/3n3pmnljals27</guid>
+      <pubDate>Wed, 02 Dec 2026 20:40:25 GMT</pubDate>
+      <dc:creator>CatUberMona 🚗🐈‍⬛🥡BDay + Magfest in a month! (catubermona.vtubers.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>I think I temembered which song had the trans color palette backdrop at the BAND MAID world tour final concert, im pretty sure it was Spring Ephemeral<br/><br/>A really good song from their newer SPIN album!<br/><br/>youtu.be/dN-5oswJTz8?...</p><p><em>BlueSky &middot; catubermona.vtubers.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] This is neither surprising or shocking information from YouTube.</title>
       <link>https://bsky.app/profile/did:plc:7oxdhzbxuhbfc7mi6qfmm7cy/post/3n3p5rk4qfs2n</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>3 years ago<br/>about US OLV<br/>milestone<br/>surpassed 1 million views<br/>2023/11/21<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] still thinking about the BANDMAID concert at the nippon budokan...ough.....re...</title>
-      <link>https://bsky.app/profile/did:plc:3sdakopebhgutjnzwnglprqq/post/3n2rzppzfe22y</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:3sdakopebhgutjnzwnglprqq/post/3n2rzppzfe22y</guid>
-      <pubDate>Sat, 21 Nov 2026 02:14:24 GMT</pubDate>
-      <dc:creator>CatUberMona 🚗🐈‍⬛🥡IN JAPAN NOV 11-18! (catubermona.vtubers.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>still thinking about the BANDMAID concert at the nippon budokan...ough.....rent free in my mind....</p><p><em>BlueSky &middot; catubermona.vtubers.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
