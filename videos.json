@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "7BVa8E9_Tnc",
+        "Title":  "Band-Maid - Take me higher!! (drums backing track)",
+        "Channel":  "Drum Station Solo Tracks",
+        "ChannelId":  "UCeh7R3aJZH84SGVUuFXtGsw",
+        "Url":  "https://youtu.be/7BVa8E9_Tnc",
+        "Thumbnail":  "https://i.ytimg.com/vi/7BVa8E9_Tnc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T05:23:29.0000000Z",
+        "DiscoveredAt":  "2026-12-03T05:48:44.3165351Z",
+        "Duration":  "00:03:22",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "ux7o1NkvThU",
+        "Title":  "Band-Maid - Take me higher!! (guitar backing track)",
+        "Channel":  "Solo Melody Guitar Tracks",
+        "ChannelId":  "UCO0lfjQSeiYppXTRRBg19ow",
+        "Url":  "https://youtu.be/ux7o1NkvThU",
+        "Thumbnail":  "https://i.ytimg.com/vi/ux7o1NkvThU/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T05:23:11.0000000Z",
+        "DiscoveredAt":  "2026-12-03T05:48:43.0008233Z",
+        "Duration":  "00:03:22",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "2kvH6ljkzQY",
         "Title":  "That Chorus HIT DIFFERENT!! BAND-MAID \"Choose me\" Reaction & Review",
         "Channel":  "Headbangers Haven",
