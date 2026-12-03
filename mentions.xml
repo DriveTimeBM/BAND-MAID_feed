@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 13:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:52:09 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] ​景気づけに大好きなBAND-MAIDの『DICE』を聴いて気合注入！🥃</title>
+      <link>https://bsky.app/profile/did:plc:77jt6mnzsc3o7ujb2mtegcdp/post/3n3rqvgc2j22y</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:77jt6mnzsc3o7ujb2mtegcdp/post/3n3rqvgc2j22y</guid>
+      <pubDate>Thu, 03 Dec 2026 17:01:43 GMT</pubDate>
+      <dc:creator>かぼす (basebase00.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>​景気づけに大好きなBAND-MAIDの『DICE』を聴いて気合注入！🥃<br/>初っ端からベースとドラムがかましてくれます🎸🥁🔥<br/>ドラムの茜ちゃん、キレのある叩きっぷりが最高🔥 音が気持ちよくて、聴いていてスカッとする。<br/><br/>youtu.be/ZpAYnVJX9CY?...</p><p><em>BlueSky &middot; basebase00.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Now playing on MCAnimeRadio: Manners by BAND-MAID! Tune in now: https://mcani...</title>
       <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3re4thlvk2a</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>can hum along to, and at the same time I wanted to show technicality in a Band-Maid song, so I included it as well. That solo is actually pretty difficult. I worked hard on it because I believed that I would be able to level up myself by doing that. As a result, I think it turned out to be a pretty </p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] they told us they wanted something with the ending-theme feel, so I made the ...</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2sk26jepz26</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2sk26jepz26</guid>
-      <pubDate>Sat, 21 Nov 2026 07:06:34 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>they told us they wanted something with the ending-theme feel, so I made the anime version a little different in the first half. The released Band-Maid song is the same as the one we played at the serving, and the other is for the ending theme of the anime. We created the two versions so that you ca</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
