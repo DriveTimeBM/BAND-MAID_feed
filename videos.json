@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "wkEQUSd9SVE",
+        "Title":  "Reacting to Play by Band-Maid Including Official Live Was Liberating",
+        "Channel":  "The Smith House Reactions",
+        "ChannelId":  "UCfQeTYw5jS1UryRg8GN3_PQ",
+        "Url":  "https://youtu.be/wkEQUSd9SVE",
+        "Thumbnail":  "https://i.ytimg.com/vi/wkEQUSd9SVE/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T08:00:31.0000000Z",
+        "DiscoveredAt":  "2026-12-03T08:46:54.3333725Z",
+        "Duration":  "00:10:43",
+        "ViewsAtDiscovery":  42,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "7BVa8E9_Tnc",
         "Title":  "Band-Maid - Take me higher!! (drums backing track)",
         "Channel":  "Drum Station Solo Tracks",
