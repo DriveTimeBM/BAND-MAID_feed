@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "pPZRKRH5Pic",
+        "Title":  "THEY STILL ROCK BACK THEN!! - Yoake Mae Before Dawn Band Maid REACTION",
+        "Channel":  "TheLuigiReactor",
+        "ChannelId":  "UCi-NJmj7xZMotUefmF8zP2g",
+        "Url":  "https://youtu.be/pPZRKRH5Pic",
+        "Thumbnail":  "https://i.ytimg.com/vi/pPZRKRH5Pic/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T21:00:30.0000000Z",
+        "DiscoveredAt":  "2026-12-03T21:28:09.5938811Z",
+        "Duration":  "00:03:55",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "ddjnBCndkBc",
+        "Title":  "BAND MAID | SPIN | BEYBLADE X Ending Theme Song",
+        "Channel":  "The Five Heart & Soul Reacts ",
+        "ChannelId":  "UCJ-iJjxcVcrp7r5Q4l4KIvQ",
+        "Url":  "https://youtu.be/ddjnBCndkBc",
+        "Thumbnail":  "https://i.ytimg.com/vi/ddjnBCndkBc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T21:00:27.0000000Z",
+        "DiscoveredAt":  "2026-12-03T21:28:07.7676723Z",
+        "Duration":  "00:09:01",
+        "ViewsAtDiscovery":  7,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "1SBNy0ueR2Q",
         "Title":  "BAND-MAID-Ready To Rock(Bass Cover)",
         "Channel":  "nẻo",
