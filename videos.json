@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "yyMJoEBaT8Y",
+        "Title":  "BAND-MAID Sayonakidori Acoustic Ver. Is So Beautiful... 🥹 #bandmaid  #lunaria",
+        "Channel":  "LunariaTheIdol",
+        "ChannelId":  "UCtHfhJb3-oofzSEaooYqhng",
+        "Url":  "https://youtu.be/yyMJoEBaT8Y",
+        "Thumbnail":  "https://i.ytimg.com/vi/yyMJoEBaT8Y/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T14:46:47.0000000Z",
+        "DiscoveredAt":  "2026-12-03T14:47:59.3620132Z",
+        "Duration":  "00:07:04",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "3xELXY_R5Os",
         "Title":  "CLANG - BAND-MAID (VOCAL COVER) | Zendefta",
         "Channel":  "Zendefta",
