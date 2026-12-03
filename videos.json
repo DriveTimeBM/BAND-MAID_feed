@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "aEqglE-8gSo",
+        "Title":  "De Quito a Chicago - ¡Mi primer concierto de BAND-MAID!",
+        "Channel":  "Andrés Random Videos",
+        "ChannelId":  "UCy73dD5KOHeL4ecQLKEF__A",
+        "Url":  "https://youtu.be/aEqglE-8gSo",
+        "Thumbnail":  "https://i.ytimg.com/vi/aEqglE-8gSo/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T09:00:11.0000000Z",
+        "DiscoveredAt":  "2026-12-03T09:28:14.0951012Z",
+        "Duration":  "00:10:25",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "wkEQUSd9SVE",
         "Title":  "Reacting to Play by Band-Maid Including Official Live Was Liberating",
         "Channel":  "The Smith House Reactions",
