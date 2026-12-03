@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "Rm_EXt5t3hc",
+        "Title":  "WAIT… BAND-MAID SOUNDS THIS BEAUTIFUL?! 😍 | Sayonakidori Acoustic Live Reaction",
+        "Channel":  "DORCAS' REACT",
+        "ChannelId":  "UCoVXdbNEoVNi4BZplaEW9KQ",
+        "Url":  "https://youtu.be/Rm_EXt5t3hc",
+        "Thumbnail":  "https://i.ytimg.com/vi/Rm_EXt5t3hc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T15:05:25.0000000Z",
+        "DiscoveredAt":  "2026-12-03T15:18:38.0121932Z",
+        "Duration":  "00:05:58",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "hZzX7D7ByWM",
+        "Title":  "From the DEATH NOTE Creators?! | BAND-MAID - Sense Reaction (Platinum End Opening)",
+        "Channel":  "Velo City Anime",
+        "ChannelId":  "UCmC_anq7HgqX04eXipS7Xlg",
+        "Url":  "https://youtu.be/hZzX7D7ByWM",
+        "Thumbnail":  "https://i.ytimg.com/vi/hZzX7D7ByWM/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T15:00:17.0000000Z",
+        "DiscoveredAt":  "2026-12-03T15:18:35.6796185Z",
+        "Duration":  "00:05:47",
+        "ViewsAtDiscovery":  4,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "yyMJoEBaT8Y",
         "Title":  "BAND-MAID Sayonakidori Acoustic Ver. Is So Beautiful... 🥹 #bandmaid  #lunaria",
         "Channel":  "LunariaTheIdol",
