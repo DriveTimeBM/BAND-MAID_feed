@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "3xELXY_R5Os",
+        "Title":  "CLANG - BAND-MAID (VOCAL COVER) | Zendefta",
+        "Channel":  "Zendefta",
+        "ChannelId":  "UCV9JXdTz2gTMuXolGukXD6w",
+        "Url":  "https://youtu.be/3xELXY_R5Os",
+        "Thumbnail":  "https://i.ytimg.com/vi/3xELXY_R5Os/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T14:00:22.0000000Z",
+        "DiscoveredAt":  "2026-12-03T14:17:18.4728612Z",
+        "Duration":  "00:04:12",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "f8IUlFFCVi0",
+        "Title":  "BAND-MAID Catharsis Acoustic Ver. Is Beautiful... 🥹 #BANDMAID #lunaria",
+        "Channel":  "LunariaTheIdol",
+        "ChannelId":  "UCtHfhJb3-oofzSEaooYqhng",
+        "Url":  "https://youtu.be/f8IUlFFCVi0",
+        "Thumbnail":  "https://i.ytimg.com/vi/f8IUlFFCVi0/hqdefault.jpg",
+        "PublishedAt":  "2026-12-03T13:59:30.0000000Z",
+        "DiscoveredAt":  "2026-12-03T14:17:16.3999281Z",
+        "Duration":  "00:05:37",
+        "ViewsAtDiscovery":  3,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "Egg6sBsdJ3o",
         "Title":  "¡La canción de los gritos de Saiki y BAND-MAID arrasa! Reacción a I can't live without you",
         "Channel":  "MVDRAMA BLACKWITTE",
