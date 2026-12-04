@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 16:27:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:31:30 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Now playing on MCAnimeRadio: NO GOD by BAND-MAID! Tune in now: https://mcanim...</title>
+      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3udhpcjgz2g</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3udhpcjgz2g</guid>
+      <pubDate>Fri, 04 Dec 2026 17:39:23 GMT</pubDate>
+      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Now playing on MCAnimeRadio: NO GOD by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Now playing on MCAnimeRadio: Why Why Why by BAND-MAID! Tune in now: https://m...</title>
       <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3u4lsg7wg2e</link>
@@ -899,15 +908,6 @@
       <dc:creator>God’s Goofiest Goober (blackrockshadow.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Source: Various<br/><br/>Song: ENERGETIC - BAND-MAID<br/><br/>YouTube mirror: www.youtube.com/watch?v=YCf-...</p><p><em>BlueSky &middot; blackrockshadow.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] BAND GEEKS | 🏆BEST FUN/UPBEAT AT ANIME WEEKEND ATLANTA ACCOLADES 2026</title>
-      <link>https://bsky.app/profile/did:plc:v4ey5u2ssh2sxglrdkqvfgae/post/3n2ur37mqg224</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:v4ey5u2ssh2sxglrdkqvfgae/post/3n2ur37mqg224</guid>
-      <pubDate>Sun, 22 Nov 2026 04:17:45 GMT</pubDate>
-      <dc:creator>God’s Goofiest Goober (blackrockshadow.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>BAND GEEKS | 🏆BEST FUN/UPBEAT AT ANIME WEEKEND ATLANTA ACCOLADES 2026<br/><br/>#amv #amvedit #anime #bandmaid</p><p><em>BlueSky &middot; blackrockshadow.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
