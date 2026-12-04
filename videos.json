@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "-YRWIo7SW_I",
+        "Title":  "METALHEAD DISCOVERS BAND-MAID – “THRILL” 🤯 THESE GIRLS CAN ABSOLUTELY ROCK! 🔥",
+        "Channel":  "Lukey Reacts",
+        "ChannelId":  "UCjOAZHJQKnzEo4YPxBWrpDA",
+        "Url":  "https://youtu.be/-YRWIo7SW_I",
+        "Thumbnail":  "https://i.ytimg.com/vi/-YRWIo7SW_I/hqdefault.jpg",
+        "PublishedAt":  "2026-12-04T20:00:25.0000000Z",
+        "DiscoveredAt":  "2026-12-04T20:04:37.2334263Z",
+        "Duration":  "00:07:30",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "2naiykDaOsM",
         "Title":  "【BAND-MAID】2026.12.4_TOKYO FM「THE MOMENT」",
         "Channel":  "佐々木20XX",
