@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "gsAF0uj1FxY",
+        "Title":  "BAND-MAID – “ENDLESS STORY” REACTION | THIS SONG IS BEAUTIFUL!",
+        "Channel":  "Jeanette Music",
+        "ChannelId":  "UCNFfh0zk_jvV4_IPNExuLeA",
+        "Url":  "https://youtu.be/gsAF0uj1FxY",
+        "Thumbnail":  "https://i.ytimg.com/vi/gsAF0uj1FxY/hqdefault.jpg",
+        "PublishedAt":  "2026-12-04T11:00:25.0000000Z",
+        "DiscoveredAt":  "2026-12-04T11:16:57.0109430Z",
+        "Duration":  "00:18:01",
+        "ViewsAtDiscovery":  30,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "PAav6DubwGg",
+        "Title":  "【BAND-MAID】Onsetを弾くKANAMI、実はブルースだった #shorts",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/PAav6DubwGg",
+        "Thumbnail":  "https://i.ytimg.com/vi/PAav6DubwGg/hqdefault.jpg",
+        "PublishedAt":  "2026-12-04T10:50:39.0000000Z",
+        "DiscoveredAt":  "2026-12-04T11:16:55.5560463Z",
+        "Duration":  "00:01:05",
+        "ViewsAtDiscovery":  76,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "iL_t18iJuvc",
         "Title":  "BAND-MAID / onset (Official Live Video) Reaction | No Vocals Needed! 🔥",
         "Channel":  "Rimuru Reacts",
