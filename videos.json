@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "2naiykDaOsM",
+        "Title":  "【BAND-MAID】2026.12.4_TOKYO FM「THE MOMENT」",
+        "Channel":  "佐々木20XX",
+        "ChannelId":  "UCSYV2UZrnNpuM5vNkSh_Erw",
+        "Url":  "https://youtu.be/2naiykDaOsM",
+        "Thumbnail":  "https://i.ytimg.com/vi/2naiykDaOsM/hqdefault.jpg",
+        "PublishedAt":  "2026-12-04T19:32:46.0000000Z",
+        "DiscoveredAt":  "2026-12-04T19:33:18.6165112Z",
+        "Duration":  "00:23:06",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "RkVREF-PXo4",
+        "Title":  "【BAND-MAID】2026.12.4_J-WAVE「START LINE」",
+        "Channel":  "佐々木20XX",
+        "ChannelId":  "UCSYV2UZrnNpuM5vNkSh_Erw",
+        "Url":  "https://youtu.be/RkVREF-PXo4",
+        "Thumbnail":  "https://i.ytimg.com/vi/RkVREF-PXo4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-04T19:03:32.0000000Z",
+        "DiscoveredAt":  "2026-12-04T19:33:16.1471620Z",
+        "Duration":  "00:21:51",
+        "ViewsAtDiscovery":  28,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "x1QOHgepnqo",
         "Title":  "BAND-MAID - FIRST TIME HEARING - SPIN - BEYBLADE X - OFFICIAL MUSIC VIDEO | UK SINGER KEV REACTS",
         "Channel":  "KEVINTY7",
