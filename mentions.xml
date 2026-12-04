@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 09:03:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:27:11 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Now playing on MCAnimeRadio: Why Why Why by BAND-MAID! Tune in now: https://m...</title>
+      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3u4lsg7wg2e</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3u4lsg7wg2e</guid>
+      <pubDate>Fri, 04 Dec 2026 15:36:24 GMT</pubDate>
+      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Now playing on MCAnimeRadio: Why Why Why by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: BLACK HOLE</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3ta47v6nc2m</link>
@@ -899,15 +908,6 @@
       <dc:creator>God’s Goofiest Goober (blackrockshadow.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>BAND GEEKS | 🏆BEST FUN/UPBEAT AT ANIME WEEKEND ATLANTA ACCOLADES 2026<br/><br/>#amv #amvedit #anime #bandmaid</p><p><em>BlueSky &middot; blackrockshadow.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] BAND-MAID - SHOW THEM   #NewRock #music #NewMusic #Rock #Metal #RocknRoll</title>
-      <link>https://bsky.app/profile/did:plc:2jpniivjura6emlrtu6sobu3/post/3n2tnkrm2qs2l</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2jpniivjura6emlrtu6sobu3/post/3n2tnkrm2qs2l</guid>
-      <pubDate>Sat, 21 Nov 2026 17:42:12 GMT</pubDate>
-      <dc:creator>New Rock Song of the Day (newrock-of-the-day.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>BAND-MAID - SHOW THEM   #NewRock #music #NewMusic #Rock #Metal #RocknRoll<br/>youtu.be/LVl0mcEu1r8</p><p><em>BlueSky &middot; newrock-of-the-day.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
