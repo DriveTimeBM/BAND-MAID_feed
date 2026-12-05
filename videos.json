@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "p6Gg8bfmykU",
+        "Title":  "Band Maid Endless Story The Wiltern",
+        "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
+        "ChannelId":  "UCyNhQzvV0m1F6UDcDMvSzyw",
+        "Url":  "https://youtu.be/p6Gg8bfmykU",
+        "Thumbnail":  "https://i.ytimg.com/vi/p6Gg8bfmykU/hqdefault.jpg",
+        "PublishedAt":  "2026-12-05T08:00:34.0000000Z",
+        "DiscoveredAt":  "2026-12-05T08:46:57.0472986Z",
+        "Duration":  "00:03:43",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "_5pYVJ-yZ54",
         "Title":  "Band-Maid - DOMINATION (guitar backing track)",
         "Channel":  "Solo Melody Guitar Tracks",
