@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:17:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:53:10 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Although Hate by Band Maid is helping a lot these days</title>
+      <link>https://bsky.app/profile/did:plc:n4jynmo5upmpzulw7bb25znu/post/3n3wnumg22k23</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:n4jynmo5upmpzulw7bb25znu/post/3n3wnumg22k23</guid>
+      <pubDate>Sat, 05 Dec 2026 15:50:53 GMT</pubDate>
+      <dc:creator>Nick (nickphoto59.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Although Hate by Band Maid is helping a lot these days</p><p><em>BlueSky &middot; nickphoto59.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Now playing on MCAnimeRadio: CHEMICAL REACTION by BAND-MAID! Tune in now: htt...</title>
       <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3wfsq67672a</link>
@@ -899,15 +908,6 @@
       <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Now playing on MCAnimeRadio: After Life by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] ding, the song still represents the original BAND-MAID-ishness, I think. An a...</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2v2j2ywkj26</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n2v2j2ywkj26</guid>
-      <pubDate>Sun, 22 Nov 2026 07:06:33 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>ding, the song still represents the original BAND-MAID-ishness, I think. An album is precisely the place to hear Kobato singing solo in a song, and I hope it comes out as a song people enjoy listening to.</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
