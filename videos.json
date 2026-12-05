@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "uWEKNcDYmI4",
+        "Title":  "BAND-MAID Documentary / AKANE Reaction",
+        "Channel":  "SidequestswithKJ",
+        "ChannelId":  "UCnGuG7yXZfLmMei0cCL7IxQ",
+        "Url":  "https://youtu.be/uWEKNcDYmI4",
+        "Thumbnail":  "https://i.ytimg.com/vi/uWEKNcDYmI4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-05T12:56:57.0000000Z",
+        "DiscoveredAt":  "2026-12-05T13:15:56.7734423Z",
+        "Duration":  "00:31:48",
+        "ViewsAtDiscovery":  15,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "glBr309qrNI",
         "Title":  "BAND-MAID「ORDER」Music Video",
         "Channel":  "DMiyash248",
