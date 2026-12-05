@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "am4emiwnAMo",
+        "Title":  "【BAND-MAID】武道館総集編｜BAND-MAID PRIMEの舞台裏ドキュメンタリーを見て、あの日を振り返る",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/am4emiwnAMo",
+        "Thumbnail":  "https://i.ytimg.com/vi/am4emiwnAMo/hqdefault.jpg",
+        "PublishedAt":  "2026-12-05T16:10:06.0000000Z",
+        "DiscoveredAt":  "2026-12-05T16:21:29.3062862Z",
+        "Duration":  "00:10:58",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "uWEKNcDYmI4",
         "Title":  "BAND-MAID Documentary / AKANE Reaction",
         "Channel":  "SidequestswithKJ",
