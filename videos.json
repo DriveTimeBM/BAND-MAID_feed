@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "pTv9UCXuuy4",
+        "Title":  "【BAND-MAID】小鳩ミクのギターは、BAND-MAIDの翼だった|Onset #shorts",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/pTv9UCXuuy4",
+        "Thumbnail":  "https://i.ytimg.com/vi/pTv9UCXuuy4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-05T11:00:21.0000000Z",
+        "DiscoveredAt":  "2026-12-05T11:12:34.9823556Z",
+        "Duration":  "00:01:05",
+        "ViewsAtDiscovery":  36,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "P_pmxRMTU3c",
+        "Title":  "バンドメイド Band Maid - Sayonakidori (live in Munich) [Multicam]",
+        "Channel":  "j7128 🔊",
+        "ChannelId":  "UCCXMGSvgHIilsD5gxWs7AvQ",
+        "Url":  "https://youtu.be/P_pmxRMTU3c",
+        "Thumbnail":  "https://i.ytimg.com/vi/P_pmxRMTU3c/hqdefault.jpg",
+        "PublishedAt":  "2026-12-05T10:00:37.0000000Z",
+        "DiscoveredAt":  "2026-12-05T11:12:33.3065286Z",
+        "Duration":  "00:05:20",
+        "ViewsAtDiscovery":  9,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "Y1Rgtdm6s-I",
         "Title":  "【MASHUP】BAND MAID   Daydreaming vs KOOL AND THE GANG  Get Down On It  Remix",
         "Channel":  "@ おみそ",
