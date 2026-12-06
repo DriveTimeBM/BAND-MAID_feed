@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 08:12:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:09:19 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] In case I haven't mentioned this before (I have) NEK!  are a fucking fantasti...</title>
+      <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n3z6yvrxas25</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n3z6yvrxas25</guid>
+      <pubDate>Sun, 06 Dec 2026 16:02:50 GMT</pubDate>
+      <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>In case I haven&#39;t mentioned this before (I have) NEK!  are a fucking fantastic band. Here&#39;s a new live video of what&#39;s probably my favourite song of theirs (and their new single, written by Kanami and Saiki of Band Maid, is out December 16th)</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] hosen.</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3yazxwtsk23</link>
@@ -899,15 +908,6 @@
       <dc:creator>raiderdrjones.bsky.social</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>band-maid rips musically but their fans are a 1990s anime con. like lots and lots of &quot;I still play legend of the five rings&quot; looking dudes. it was a grim scene. but it&#39;s not their fault.</p><p><em>BlueSky &middot; raiderdrjones.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] "Slang rock" band NEK! will release their new digital single "GOLD", co-produ...</title>
-      <link>https://bsky.app/profile/did:plc:46oe4e4l4bpfsqg22aidsadq/post/3n2yymhur2s23</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:46oe4e4l4bpfsqg22aidsadq/post/3n2yymhur2s23</guid>
-      <pubDate>Mon, 23 Nov 2026 20:43:19 GMT</pubDate>
-      <dc:creator>JaME (English Version) (jameworld.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>&quot;Slang rock&quot; band NEK! will release their new digital single &quot;GOLD&quot;, co-produced by BAND-MAID&#39;s SAIKI and KANAMI, on December 16th.<br/><br/>#NEK #BANDMAID #jrock<br/><br/>www.jame-world.com/en/news/1729...</p><p><em>BlueSky &middot; jameworld.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
