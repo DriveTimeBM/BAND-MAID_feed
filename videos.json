@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "VXfuXx4TAXs",
+        "Title":  "BAND MAID - Alone First Reaction | So much talent!",
+        "Channel":  "Metalish Reactions",
+        "ChannelId":  "UCLD-MftPp2gPpzY8JcTo0UA",
+        "Url":  "https://youtu.be/VXfuXx4TAXs",
+        "Thumbnail":  "https://i.ytimg.com/vi/VXfuXx4TAXs/hqdefault.jpg",
+        "PublishedAt":  "2026-12-06T17:00:24.0000000Z",
+        "DiscoveredAt":  "2026-12-06T17:09:07.7914594Z",
+        "Duration":  "00:08:33",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "SXqO8OMsR1E",
         "Title":  "BAND-MAID - Unleash!!!!! (Male Vocal / Guitar / Bass One-Man Cover | -5 Semitones)",
         "Channel":  "KennethLui89",
