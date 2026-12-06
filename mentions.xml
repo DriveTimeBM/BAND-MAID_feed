@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 17:09:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:13:54 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] For me that would be Band-Maid, every show is unique and excellent at every s...</title>
+      <link>https://bsky.app/profile/did:plc:7oxdhzbxuhbfc7mi6qfmm7cy/post/3n3zqaqpz5s2h</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:7oxdhzbxuhbfc7mi6qfmm7cy/post/3n3zqaqpz5s2h</guid>
+      <pubDate>Sun, 06 Dec 2026 21:11:27 GMT</pubDate>
+      <dc:creator>Barry McKinnon (rockyuphill.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>For me that would be Band-Maid, every show is unique and excellent at every scale of venue.</p><p><em>BlueSky &middot; rockyuphill.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] In case I haven't mentioned this before (I have) NEK!  are a fucking fantasti...</title>
       <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n3z6yvrxas25</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>9 years ago<br/>Live at Shinkiba STUDIO COAST<br/>OKYU-JI<br/>was recorded<br/>2017/11/24<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] band-maid rips musically but their fans are a 1990s anime con. like lots and ...</title>
-      <link>https://bsky.app/profile/did:plc:fyru2bazyqgozsbbj6yvglhv/post/3n2zr3vrr2c2v</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:fyru2bazyqgozsbbj6yvglhv/post/3n2zr3vrr2c2v</guid>
-      <pubDate>Tue, 24 Nov 2026 04:01:27 GMT</pubDate>
-      <dc:creator>raiderdrjones.bsky.social</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>band-maid rips musically but their fans are a 1990s anime con. like lots and lots of &quot;I still play legend of the five rings&quot; looking dudes. it was a grim scene. but it&#39;s not their fault.</p><p><em>BlueSky &middot; raiderdrjones.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
