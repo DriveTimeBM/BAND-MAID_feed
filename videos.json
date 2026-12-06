@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "dqt-vv8qx0g",
+        "Title":  "Band-Maid The Vick Theater October 3rd 2026",
+        "Channel":  "David Stephen",
+        "ChannelId":  "UCta80lc7WHTYxjqupMR4OYw",
+        "Url":  "https://youtu.be/dqt-vv8qx0g",
+        "Thumbnail":  "https://i.ytimg.com/vi/dqt-vv8qx0g/hqdefault.jpg",
+        "PublishedAt":  "2026-12-06T08:07:52.0000000Z",
+        "DiscoveredAt":  "2026-12-06T08:11:49.1847505Z",
+        "Duration":  "01:39:53",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "HqBUIdexSTc",
         "Title":  "I React to BAND-MAID – Daydreaming MV + LIVE | This Was Beautiful! #bandmaid  #lunaria",
         "Channel":  "LunariaTheIdol",
