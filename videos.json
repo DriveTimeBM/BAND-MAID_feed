@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "SXqO8OMsR1E",
+        "Title":  "BAND-MAID - Unleash!!!!! (Male Vocal / Guitar / Bass One-Man Cover | -5 Semitones)",
+        "Channel":  "KennethLui89",
+        "ChannelId":  "UCggP0dncsTawJKOdJoR7FFg",
+        "Url":  "https://youtu.be/SXqO8OMsR1E",
+        "Thumbnail":  "https://i.ytimg.com/vi/SXqO8OMsR1E/hqdefault.jpg",
+        "PublishedAt":  "2026-12-06T12:30:19.0000000Z",
+        "DiscoveredAt":  "2026-12-06T12:45:59.5611755Z",
+        "Duration":  "00:03:26",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "yTQHFZlzdpk",
         "Title":  "BAND-MAID – Carry on Living (Live) Reaction | Mind-Blowing Intensity",
         "Channel":  "Craig Discovers Your Music",
