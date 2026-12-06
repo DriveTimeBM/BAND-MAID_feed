@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "yTQHFZlzdpk",
+        "Title":  "BAND-MAID – Carry on Living (Live) Reaction | Mind-Blowing Intensity",
+        "Channel":  "Craig Discovers Your Music",
+        "ChannelId":  "UCrBmnhAHad1Vyc27G_lGr2A",
+        "Url":  "https://youtu.be/yTQHFZlzdpk",
+        "Thumbnail":  "https://i.ytimg.com/vi/yTQHFZlzdpk/hqdefault.jpg",
+        "PublishedAt":  "2026-12-06T08:30:35.0000000Z",
+        "DiscoveredAt":  "2026-12-06T08:43:22.6323918Z",
+        "Duration":  "00:06:23",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "UZPAyARKXEo",
+        "Title":  "BAND-MAID & BINI Kick Off the Karaoke Session",
+        "Channel":  "Yakki Dachi",
+        "ChannelId":  "UCWhBMPix8WCp7XtKCFy4uRg",
+        "Url":  "https://youtu.be/UZPAyARKXEo",
+        "Thumbnail":  "https://i.ytimg.com/vi/UZPAyARKXEo/hqdefault.jpg",
+        "PublishedAt":  "2026-12-06T04:21:12.0000000Z",
+        "DiscoveredAt":  "2026-12-06T08:42:52.2989037Z",
+        "Duration":  "04:15:01",
+        "ViewsAtDiscovery":  73,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "dqt-vv8qx0g",
         "Title":  "Band-Maid The Vick Theater October 3rd 2026",
         "Channel":  "David Stephen",
