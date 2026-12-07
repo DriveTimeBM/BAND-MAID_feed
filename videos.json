@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "3_yPO8ROin0",
+        "Title":  "BAND MAID   SPIN Reaction   We Had No Idea This Was the BEYBLADE X Ending Theme!",
+        "Channel":  "DBUG REACTS",
+        "ChannelId":  "UCrJFurFa9X8SwdL7Jg92aHg",
+        "Url":  "https://youtu.be/3_yPO8ROin0",
+        "Thumbnail":  "https://i.ytimg.com/vi/3_yPO8ROin0/hqdefault.jpg",
+        "PublishedAt":  "2026-12-07T23:00:38.0000000Z",
+        "DiscoveredAt":  "2026-12-07T23:04:54.9804367Z",
+        "Duration":  "00:09:37",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "wKdPNMXGZOw",
         "Title":  "The Warning x Band-Maid - SHOW THEM (bass backing track)",
         "Channel":  "Bass Groove Minus Tracks",
