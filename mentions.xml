@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 15:24:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:55:39 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Today's music:</title>
+      <link>https://bsky.app/profile/did:plc:cbpcxfm7j4rybd7gwsuia34m/post/3n43lwvjn2k2r</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:cbpcxfm7j4rybd7gwsuia34m/post/3n43lwvjn2k2r</guid>
+      <pubDate>Mon, 07 Dec 2026 14:59:41 GMT</pubDate>
+      <dc:creator>Fionnbharr (fionnbharr.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Today&#39;s music:<br/><br/>BAND-MAID： Ready to Rock<br/><br/>youtu.be/itYDBZ9JS10<br/><br/>#rock #HardRock #japan #music #np #NowPlaying #MusicSky</p><p><em>BlueSky &middot; fionnbharr.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Started Off The Day With</title>
       <link>https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n43kvqbqb22j</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Woo Hoo!&quot;.<br/><br/>Kobato: The way the tension rises when I say the title or play the intro before the performance is amazing. It&#39;s a slow song which is unusual for BAND-MAID but overseas, the audience just goes wild.<br/><br/>Saiki: Also, in &quot;Before Yesterday,&quot; everyone starts buzzing the moment the intro backtra</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song: Before Yesterday</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n34lvvzpv42i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n34lvvzpv42i</guid>
-      <pubDate>Wed, 25 Nov 2026 07:06:35 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p><br/>Song: Before Yesterday<br/>Album: Brand New MAID<br/>Release: 5/17/2016<br/>Music: 岡本仁志 [Okamoto, Hitoshi]<br/>Lyrics: 中村彼方 [Nakamura, Kanata]<br/>Arrangement: 岡本仁志 [Okamoto, Hitoshi]<br/>1st Live:3/19/2016<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
