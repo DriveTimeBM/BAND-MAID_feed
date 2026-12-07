@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 13:51:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:24:53 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Started Off The Day With</title>
+      <link>https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n43kvqbqb22j</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n43kvqbqb22j</guid>
+      <pubDate>Mon, 07 Dec 2026 14:41:08 GMT</pubDate>
+      <dc:creator>dazedandconfused51 (dazedandconfused51.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Started Off The Day With<br/>#vinyl #nowplaying #Blondie #BandMaid</p><p><em>BlueSky &middot; dazedandconfused51.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Your (my) occasional reminder that Band-Maid are a real thing and not the cre...</title>
       <link>https://bsky.app/profile/did:plc:bjlucsdrzrqio2dxjgwqdbk3/post/3n43ge6xenk24</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p><br/>Song: Before Yesterday<br/>Album: Brand New MAID<br/>Release: 5/17/2016<br/>Music: 岡本仁志 [Okamoto, Hitoshi]<br/>Lyrics: 中村彼方 [Nakamura, Kanata]<br/>Arrangement: 岡本仁志 [Okamoto, Hitoshi]<br/>1st Live:3/19/2016<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 13 years ago Band-Maid played at Shibuya Milkyway in Tokyo JP on 2013/11/25. ...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n34ljv7mrv23</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n34ljv7mrv23</guid>
-      <pubDate>Wed, 25 Nov 2026 06:59:50 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>13 years ago Band-Maid played at Shibuya Milkyway in Tokyo JP on 2013/11/25. The setlist is unknown.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
