@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "yaDROroLwGc",
+        "Title":  "BAND MAID MONDAY! We Hear \"Forbidden Tale\" For The First Time -  LIVE REACTION! #BandMaid",
+        "Channel":  "WavesAcrossTheWater",
+        "ChannelId":  "UC8VWDy9uGVbgrBXwJlRwESQ",
+        "Url":  "https://youtu.be/yaDROroLwGc",
+        "Thumbnail":  "https://i.ytimg.com/vi/yaDROroLwGc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-07T15:00:22.0000000Z",
+        "DiscoveredAt":  "2026-12-07T15:24:44.3370384Z",
+        "Duration":  "00:12:59",
+        "ViewsAtDiscovery":  19,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "LNLFlFc5hr4",
+        "Title":  "BAND-MAID「ORDER」Music Video",
+        "Channel":  "DMiyash248",
+        "ChannelId":  "UC9-YkHfT83dKiZc_SjNY0tw",
+        "Url":  "https://youtu.be/LNLFlFc5hr4",
+        "Thumbnail":  "https://i.ytimg.com/vi/LNLFlFc5hr4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-07T15:00:16.0000000Z",
+        "DiscoveredAt":  "2026-12-07T15:24:43.0618886Z",
+        "Duration":  "00:03:30",
+        "ViewsAtDiscovery":  4,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "-GgusWqa0bk",
         "Title":  "BAND-MAID - DOMINATION | Reaction!",
         "Channel":  "Rockin' with Matt",
