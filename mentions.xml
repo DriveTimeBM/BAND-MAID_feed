@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 09:03:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:51:11 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Your (my) occasional reminder that Band-Maid are a real thing and not the cre...</title>
+      <link>https://bsky.app/profile/did:plc:bjlucsdrzrqio2dxjgwqdbk3/post/3n43ge6xenk24</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:bjlucsdrzrqio2dxjgwqdbk3/post/3n43ge6xenk24</guid>
+      <pubDate>Mon, 07 Dec 2026 13:19:45 GMT</pubDate>
+      <dc:creator>Rob Adams (damnedrobot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Your (my) occasional reminder that Band-Maid are a real thing and not the creation of some weird fever dream.<br/><br/>Though they might be the latter as well.</p><p><em>BlueSky &middot; damnedrobot.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Don't let me down</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n42riumxkn2h</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>13 years ago Band-Maid played at Shibuya Milkyway in Tokyo JP on 2013/11/25. The setlist is unknown.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 12 years ago Band-Maid played 5 songs at CHELSEA HOTEL in Tokyo JP on 2014/11...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n34ljrzcfv2z</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n34ljrzcfv2z</guid>
-      <pubDate>Wed, 25 Nov 2026 06:59:48 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>12 years ago Band-Maid played 5 songs at CHELSEA HOTEL in Tokyo JP on 2014/11/25. The opening song was Be OK.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
