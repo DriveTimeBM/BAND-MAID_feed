@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "wKdPNMXGZOw",
+        "Title":  "The Warning x Band-Maid - SHOW THEM (bass backing track)",
+        "Channel":  "Bass Groove Minus Tracks",
+        "ChannelId":  "UC65HxF-XnmpS13Ea9ffiU9A",
+        "Url":  "https://youtu.be/wKdPNMXGZOw",
+        "Thumbnail":  "https://i.ytimg.com/vi/wKdPNMXGZOw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-07T22:14:03.0000000Z",
+        "DiscoveredAt":  "2026-12-07T22:33:52.3815753Z",
+        "Duration":  "00:03:25",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "O3x1JaUa09o",
         "Title":  "HOLY PEAK 2026 BAND MAID!! - Spin Band Maid",
         "Channel":  "TheLuigiReactor",
