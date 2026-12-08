@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "ZYC_0lZbTlA",
+        "Title":  "BAND-MAID - ENERGETIC // Aussie Metalheads REACTION/REVIEW",
+        "Channel":  "KrispyKackAttack",
+        "ChannelId":  "UCTKm7d0Dd_0EBylrd0-hD-Q",
+        "Url":  "https://youtu.be/ZYC_0lZbTlA",
+        "Thumbnail":  "https://i.ytimg.com/vi/ZYC_0lZbTlA/hqdefault.jpg",
+        "PublishedAt":  "2026-12-08T20:30:18.0000000Z",
+        "DiscoveredAt":  "2026-12-08T20:46:16.8901583Z",
+        "Duration":  "00:08:06",
+        "ViewsAtDiscovery":  7,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "_3oSbFICqhA",
         "Title":  "【BAND-MAID】2026.12.6_FM愛媛「FLOW KEIGOのトーク巡礼」",
         "Channel":  "佐々木20XX",
