@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "Vr7NVHocIic",
+        "Title":  "Band-Maid - TIME (guitar backing track)",
+        "Channel":  "Guitar Fireline Minus Tracks",
+        "ChannelId":  "UC27pbO4vhJAOhzltTMbY9Sg",
+        "Url":  "https://youtu.be/Vr7NVHocIic",
+        "Thumbnail":  "https://i.ytimg.com/vi/Vr7NVHocIic/hqdefault.jpg",
+        "PublishedAt":  "2026-12-08T08:01:48.0000000Z",
+        "DiscoveredAt":  "2026-12-08T08:47:05.0601562Z",
+        "Duration":  "00:03:33",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "VQOeTUDj8-0",
+        "Title":  "Band Maid Memorable The Wiltern",
+        "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
+        "ChannelId":  "UCyNhQzvV0m1F6UDcDMvSzyw",
+        "Url":  "https://youtu.be/VQOeTUDj8-0",
+        "Thumbnail":  "https://i.ytimg.com/vi/VQOeTUDj8-0/hqdefault.jpg",
+        "PublishedAt":  "2026-12-08T08:00:12.0000000Z",
+        "DiscoveredAt":  "2026-12-08T08:47:03.9149437Z",
+        "Duration":  "00:02:56",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "waUHsvhm63c",
         "Title":  "BAND-MAID - Miku's Magic Spell Time - Budokan",
         "Channel":  "tommy",
