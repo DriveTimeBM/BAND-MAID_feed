@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "_3oSbFICqhA",
+        "Title":  "【BAND-MAID】2026.12.6_FM愛媛「FLOW KEIGOのトーク巡礼」",
+        "Channel":  "佐々木20XX",
+        "ChannelId":  "UCSYV2UZrnNpuM5vNkSh_Erw",
+        "Url":  "https://youtu.be/_3oSbFICqhA",
+        "Thumbnail":  "https://i.ytimg.com/vi/_3oSbFICqhA/hqdefault.jpg",
+        "PublishedAt":  "2026-12-08T16:24:16.0000000Z",
+        "DiscoveredAt":  "2026-12-08T16:45:50.9503769Z",
+        "Duration":  "00:17:37",
+        "ViewsAtDiscovery":  30,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "k5moE_ID0k8",
         "Title":  "BAND-MAID - Dice & Hate Live at Lollapalooza 2023 Reaction",
         "Channel":  "SidequestswithKJ",
