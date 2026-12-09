@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 13:45:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:51:58 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Mastodon] BAND-MAID DOMINATED LOS ANGELES AT THE WILTERN FOR THEIR 2026 WORLD TOUR WITH...</title>
+      <link>https://mastodon.social/@slrmagazine/117758993442603419</link>
+      <guid isPermaLink="true">https://mastodon.social/@slrmagazine/117758993442603419</guid>
+      <pubDate>Wed, 09 Dec 2026 23:40:41 GMT</pubDate>
+      <dc:creator>S.L.R. Magazine (slrmagazine)</dc:creator>
+      <category>Mastodon</category>
+      <description><![CDATA[<p>BAND-MAID DOMINATED LOS ANGELES AT THE WILTERN FOR THEIR 2026 WORLD TOUR WITH AN EPIC SOLD OUT SHOW, BY DON MARCELO. https://mastodon.social/tags/bandmaid @bandmaid<br/><br/>https://slrmagazine.com/2026/12/09/band-maid-dominated-los-angeles-at-the-wiltern-for-their-2026-world-tour-with-an-epic-sold-out-show-by-don-marcelo/</p><p><em>Mastodon &middot; slrmagazine</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] @kanami_bandmaid: なんかうるさい鳩がいるっ🥹</title>
       <link>https://bsky.app/profile/did:plc:cz34rv7ruadrhzwrzbkjkdkf/post/3n4ag24wkvkol</link>
@@ -899,15 +908,6 @@
       <dc:creator>Lightning Duck 大 音。龙男 (lightningduck.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>BAND-MAID-&quot;From Now On&quot;<br/>youtu.be/a6ZSvmnkS00</p><p><em>BlueSky &middot; lightningduck.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song: Brand-New Road</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3bmtoivbx2s</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3bmtoivbx2s</guid>
-      <pubDate>Fri, 27 Nov 2026 07:06:32 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p><br/>Song: Brand-New Road<br/>Album: Brand New MAID<br/>Release: 5/17/2016<br/>Music: 後藤康二 [Goto, Koji]<br/>Lyrics: 山下慎一狼 [Yamashita, Shinichiro]<br/>Arrangement: 後藤康二 [Goto, Koji]<br/>1st Live:4/9/2016<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
