@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "UQyOPCQgohM",
+        "Title":  "BAND-MAID - Hate? Official Live Video Reaction",
+        "Channel":  "Metalish Reactions",
+        "ChannelId":  "UCLD-MftPp2gPpzY8JcTo0UA",
+        "Url":  "https://youtu.be/UQyOPCQgohM",
+        "Thumbnail":  "https://i.ytimg.com/vi/UQyOPCQgohM/hqdefault.jpg",
+        "PublishedAt":  "2026-12-09T16:24:19.0000000Z",
+        "DiscoveredAt":  "2026-12-09T16:46:02.2868783Z",
+        "Duration":  "00:10:53",
+        "ViewsAtDiscovery":  18,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "PZ7tqlTrAgU",
         "Title":  "I Have A Band-Maid Addiction - HATE (REACTION!)",
         "Channel":  "Zapsolute",
