@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 08:58:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:45:46 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] @kanami_bandmaid: なんかうるさい鳩がいるっ🥹</title>
+      <link>https://bsky.app/profile/did:plc:cz34rv7ruadrhzwrzbkjkdkf/post/3n4ag24wkvkol</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:cz34rv7ruadrhzwrzbkjkdkf/post/3n4ag24wkvkol</guid>
+      <pubDate>Wed, 09 Dec 2026 12:57:26 GMT</pubDate>
+      <dc:creator>지지봬봬 (perrphecy.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>@kanami_bandmaid: なんかうるさい鳩がいるっ🥹<br/>レコーディングのディレクション厳しくしよっと🥹今日納期だけど🥹<br/><br/>이거 진짜 웃김<br/>리듬 기타를 질투하는 리드 기타</p><p><em>BlueSky &middot; perrphecy.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Go easy</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n47sgscnsu26</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p><br/>Song: Brand-New Road<br/>Album: Brand New MAID<br/>Release: 5/17/2016<br/>Music: 後藤康二 [Goto, Koji]<br/>Lyrics: 山下慎一狼 [Yamashita, Shinichiro]<br/>Arrangement: 後藤康二 [Goto, Koji]<br/>1st Live:4/9/2016<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] BAND-MAID-"Rock In Me"</title>
-      <link>https://bsky.app/profile/did:plc:glr56gkn6dxculjueh4e7s4b/post/3n3b7sqrmy22i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:glr56gkn6dxculjueh4e7s4b/post/3n3b7sqrmy22i</guid>
-      <pubDate>Fri, 27 Nov 2026 03:13:24 GMT</pubDate>
-      <dc:creator>Lightning Duck 大 音。龙男 (lightningduck.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>BAND-MAID-&quot;Rock In Me&quot;<br/>youtu.be/f0etXeLBvBw</p><p><em>BlueSky &middot; lightningduck.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
