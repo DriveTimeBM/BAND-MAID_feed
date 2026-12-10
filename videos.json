@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "yTjseyTKH3A",
+        "Title":  "Metal Singer Hears \"BAND-MAID - INFLUENCER\" for First Time #bandmaid #reactionvideo",
+        "Channel":  "HatchetHead Reacts",
+        "ChannelId":  "UCqRW2_SAFhMop0QyMcAomFA",
+        "Url":  "https://youtu.be/yTjseyTKH3A",
+        "Thumbnail":  "https://i.ytimg.com/vi/yTjseyTKH3A/hqdefault.jpg",
+        "PublishedAt":  "2026-12-10T15:00:33.0000000Z",
+        "DiscoveredAt":  "2026-12-10T15:25:48.8005268Z",
+        "Duration":  "00:09:49",
+        "ViewsAtDiscovery":  4,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "qalv4TLhUDE",
         "Title":  "BAND-MAID – SHAMBLES | We Loved the Live Version… Now It's Time for the Music Video!",
         "Channel":  "BIGTONYSTV",
