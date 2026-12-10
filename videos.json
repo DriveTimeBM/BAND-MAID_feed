@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "WuFcXuo8HaQ",
+        "Title":  "Musicians REACT to Band-Maid: GLORY (2018) Official Music Video",
+        "Channel":  "Glenn and Adrian's Rock Talk",
+        "ChannelId":  "UClMb79RC9_r4rIvZZUQ2ftg",
+        "Url":  "https://youtu.be/WuFcXuo8HaQ",
+        "Thumbnail":  "https://i.ytimg.com/vi/WuFcXuo8HaQ/hqdefault.jpg",
+        "PublishedAt":  "2026-12-10T11:00:28.0000000Z",
+        "DiscoveredAt":  "2026-12-10T11:13:40.0218721Z",
+        "Duration":  "00:10:17",
+        "ViewsAtDiscovery":  17,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "BadHpOXFrhg",
         "Title":  "Reacting to Super Sunshine Live at Countdown 25/26 by Band-Maid",
         "Channel":  "The Smith House Reactions",
