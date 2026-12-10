@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "p1daqu_AEMk",
+        "Title":  "FIRST Time Hearing BAND-MAID DICE (REACTION!)",
+        "Channel":  "Zapsolute",
+        "ChannelId":  "UCONdHTO5FMKgF8jAmgtgh_Q",
+        "Url":  "https://youtu.be/p1daqu_AEMk",
+        "Thumbnail":  "https://i.ytimg.com/vi/p1daqu_AEMk/hqdefault.jpg",
+        "PublishedAt":  "2026-12-10T05:21:23.0000000Z",
+        "DiscoveredAt":  "2026-12-10T05:43:46.8648378Z",
+        "Duration":  "00:10:58",
+        "ViewsAtDiscovery":  78,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "I7VNw3GwzZY",
         "Title":  "Band-Maid Misa Bass & Akane Drum Jam ~ Toi et Moi #bandmaid #バンドメイド",
         "Channel":  "Uncle Yoshi",
