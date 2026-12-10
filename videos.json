@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "BadHpOXFrhg",
+        "Title":  "Reacting to Super Sunshine Live at Countdown 25/26 by Band-Maid",
+        "Channel":  "The Smith House Reactions",
+        "ChannelId":  "UCfQeTYw5jS1UryRg8GN3_PQ",
+        "Url":  "https://youtu.be/BadHpOXFrhg",
+        "Thumbnail":  "https://i.ytimg.com/vi/BadHpOXFrhg/hqdefault.jpg",
+        "PublishedAt":  "2026-12-10T08:00:09.0000000Z",
+        "DiscoveredAt":  "2026-12-10T08:46:53.0758071Z",
+        "Duration":  "00:06:00",
+        "ViewsAtDiscovery":  9,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "p1daqu_AEMk",
         "Title":  "FIRST Time Hearing BAND-MAID DICE (REACTION!)",
         "Channel":  "Zapsolute",
