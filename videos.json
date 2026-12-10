@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "rJc3szA6aVs",
+        "Title":  "BAND-MAID - DICE | These Ladies Came to ROCK!",
+        "Channel":  "OneOfMny",
+        "ChannelId":  "UCX33SR9L-wzID_V4DUE7-8Q",
+        "Url":  "https://youtu.be/rJc3szA6aVs",
+        "Thumbnail":  "https://i.ytimg.com/vi/rJc3szA6aVs/hqdefault.jpg",
+        "PublishedAt":  "2026-12-10T22:44:33.0000000Z",
+        "DiscoveredAt":  "2026-12-10T23:09:02.9285153Z",
+        "Duration":  "00:13:24",
+        "ViewsAtDiscovery":  20,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "yTjseyTKH3A",
         "Title":  "Metal Singer Hears \"BAND-MAID - INFLUENCER\" for First Time #bandmaid #reactionvideo",
         "Channel":  "HatchetHead Reacts",
