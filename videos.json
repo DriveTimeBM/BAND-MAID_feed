@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "nyzeYsOSxhs",
+        "Title":  "BAND-MAID - After Life Tab (Full Band Tab)",
+        "Channel":  "Frostic Tabs",
+        "ChannelId":  "UCJgjHK1zDcpm0hiSpMqkPGw",
+        "Url":  "https://youtu.be/nyzeYsOSxhs",
+        "Thumbnail":  "https://i.ytimg.com/vi/nyzeYsOSxhs/hqdefault.jpg",
+        "PublishedAt":  "2026-12-11T11:45:52.0000000Z",
+        "DiscoveredAt":  "2026-12-11T11:56:12.1206778Z",
+        "Duration":  "00:03:24",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "zZ2Byaijp6U",
         "Title":  "BAND-MAID – 'SHAMBLES' REACTION | HOW ARE THEY THIS GOOD?!",
         "Channel":  "Jeanette Music",
