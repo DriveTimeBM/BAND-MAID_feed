@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "nVbeIIpXp3E",
+        "Title":  "BAND-MAID SPIN limited edition unboxing (maxi CD + Blu-ray, glossy gatefold digipak)",
+        "Channel":  "FIRST PRESS",
+        "ChannelId":  "UCzqcal-QjFV-Hs7hQz9kDeQ",
+        "Url":  "https://youtu.be/nVbeIIpXp3E",
+        "Thumbnail":  "https://i.ytimg.com/vi/nVbeIIpXp3E/hqdefault.jpg",
+        "PublishedAt":  "2026-12-11T22:11:35.0000000Z",
+        "DiscoveredAt":  "2026-12-11T22:39:26.4790691Z",
+        "Duration":  "00:04:05",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "rkT2aMdc7yc",
         "Title":  "Band-Maid / Budokan Instrumental Intro - The MIDI Sequence",
         "Channel":  "Dean F",
