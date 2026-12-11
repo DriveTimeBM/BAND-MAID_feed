@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "rkT2aMdc7yc",
+        "Title":  "Band-Maid / Budokan Instrumental Intro - The MIDI Sequence",
+        "Channel":  "Dean F",
+        "ChannelId":  "UCXaaXZk7hJieGIPh7I_MIhA",
+        "Url":  "https://youtu.be/rkT2aMdc7yc",
+        "Thumbnail":  "https://i.ytimg.com/vi/rkT2aMdc7yc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-11T22:00:08.0000000Z",
+        "DiscoveredAt":  "2026-12-11T22:08:44.7968961Z",
+        "Duration":  "00:05:06",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "CqhBhwqRFXg",
         "Title":  "SUPER SUNSHINE – BAND-MAID Live in Chicago (2026) [Fan Cam] ライブ ファンカム",
         "Channel":  "Gaijin in the Pit",
