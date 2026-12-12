@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "j4etdMuCffI",
+        "Title":  "The BAND-MAID Addiction Continues - the non-fiction days (REACTION!)",
+        "Channel":  "Zapsolute",
+        "ChannelId":  "UCONdHTO5FMKgF8jAmgtgh_Q",
+        "Url":  "https://youtu.be/j4etdMuCffI",
+        "Thumbnail":  "https://i.ytimg.com/vi/j4etdMuCffI/hqdefault.jpg",
+        "PublishedAt":  "2026-12-12T01:09:45.0000000Z",
+        "DiscoveredAt":  "2026-12-12T04:15:36.4473940Z",
+        "Duration":  "00:11:49",
+        "ViewsAtDiscovery":  785,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "6bT1-QWHBPk",
+        "Title":  "BAND-MAID バンドメイド",
+        "Channel":  "🎀 BAND-MAID BLUE 🎀",
+        "ChannelId":  "UCOQySRkHImtXTFx5Jr-uSmw",
+        "Url":  "https://youtu.be/6bT1-QWHBPk",
+        "Thumbnail":  "https://i.ytimg.com/vi/6bT1-QWHBPk/hqdefault.jpg",
+        "PublishedAt":  "2026-12-12T01:00:16.0000000Z",
+        "DiscoveredAt":  "2026-12-12T04:15:35.0531649Z",
+        "Duration":  "00:03:49",
+        "ViewsAtDiscovery":  114,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "6hdhs1kfGIM",
         "Title":  "Band-Maid - Don't you tell me (drums backing track)",
         "Channel":  "Drum Momentum Solo Tracks",
