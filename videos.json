@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "BiWdK9jMLvw",
+        "Title":  "🇯🇵 BAND-MAIKO –「secret maiko lips」| アメリカ人ドラマー初見リアクション",
+        "Channel":  "Rea Reacts JP",
+        "ChannelId":  "UCJw7aqL3uWdG3lO7cmr8jcw",
+        "Url":  "https://youtu.be/BiWdK9jMLvw",
+        "Thumbnail":  "https://i.ytimg.com/vi/BiWdK9jMLvw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-12T10:00:13.0000000Z",
+        "DiscoveredAt":  "2026-12-12T11:02:51.9062463Z",
+        "Duration":  "00:14:29",
+        "ViewsAtDiscovery":  116,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "t6dsBswR_o4",
+        "Title":  "バンドメイド Band Maid - Endless Story (live in Munich) [Multicam]",
+        "Channel":  "j7128 🔊",
+        "ChannelId":  "UCCXMGSvgHIilsD5gxWs7AvQ",
+        "Url":  "https://youtu.be/t6dsBswR_o4",
+        "Thumbnail":  "https://i.ytimg.com/vi/t6dsBswR_o4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-12T10:00:06.0000000Z",
+        "DiscoveredAt":  "2026-12-12T11:02:50.1456216Z",
+        "Duration":  "00:04:11",
+        "ViewsAtDiscovery":  7,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "NCuZe8jtBzI",
         "Title":  "BAND-MAID AKANE、武道館で演奏前から号泣していた理由とは？5年9カ月のリベンジと再会の約束",
         "Channel":  "音楽の今",
