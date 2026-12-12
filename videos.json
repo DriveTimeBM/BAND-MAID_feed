@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "n-Wi6HoP-y4",
+        "Title":  "BAND-MAID - Honkai Tab | [本懐 TAB] (Full Band Tab)",
+        "Channel":  "Frostic Tabs",
+        "ChannelId":  "UCJgjHK1zDcpm0hiSpMqkPGw",
+        "Url":  "https://youtu.be/n-Wi6HoP-y4",
+        "Thumbnail":  "https://i.ytimg.com/vi/n-Wi6HoP-y4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-12T13:57:01.0000000Z",
+        "DiscoveredAt":  "2026-12-12T14:12:58.2548753Z",
+        "Duration":  "00:03:16",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "BiWdK9jMLvw",
         "Title":  "🇯🇵 BAND-MAIKO –「secret maiko lips」| アメリカ人ドラマー初見リアクション",
         "Channel":  "Rea Reacts JP",
