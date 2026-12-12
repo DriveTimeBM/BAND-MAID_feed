@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "aRdd6iSAqc8",
+        "Title":  "BAND MAID  Don’t let me down Reaction",
+        "Channel":  "Jammer's Metal Mischief",
+        "ChannelId":  "UC2qJjs2b-eH7aYiQxaCdViw",
+        "Url":  "https://youtu.be/aRdd6iSAqc8",
+        "Thumbnail":  "https://i.ytimg.com/vi/aRdd6iSAqc8/hqdefault.jpg",
+        "PublishedAt":  "2026-12-12T05:00:04.0000000Z",
+        "DiscoveredAt":  "2026-12-12T05:27:38.1162400Z",
+        "Duration":  "00:05:39",
+        "ViewsAtDiscovery":  4,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "j4etdMuCffI",
         "Title":  "The BAND-MAID Addiction Continues - the non-fiction days (REACTION!)",
         "Channel":  "Zapsolute",
