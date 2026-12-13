@@ -7,8 +7,26 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 08:02:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:32:47 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Song: ansan</title>
+      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4jucf3wrr2z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4jucf3wrr2z</guid>
+      <pubDate>Sun, 13 Dec 2026 07:06:32 GMT</pubDate>
+      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p><br/>Song: ansan<br/>Album: BAND-MAIKO<br/>Release: 3/31/2018<br/>Music: BAND-MAID<br/>Lyrics: 小鳩ミク [Kobato, Miku]<br/>Arrangement: BAND-MAID<br/>1st Live:<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] 6 years ago Band-Maid played 23 songs at harevutai in Tokyo JP on 2020/12/13....</title>
+      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4jtw6bnlc2w</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4jtw6bnlc2w</guid>
+      <pubDate>Sun, 13 Dec 2026 06:59:42 GMT</pubDate>
+      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>6 years ago Band-Maid played 23 songs at harevutai in Tokyo JP on 2020/12/13. The opening song was Dilemma.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] 6 years ago</title>
       <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n4jqegcn722b</link>
@@ -890,24 +908,6 @@
       <dc:creator>🐟 in the sky (mikasalvl.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Band-maid!!! I need to get into more of their stuff</p><p><em>BlueSky &middot; mikasalvl.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] I totally get that. Thats me with Band-Maid💀</title>
-      <link>https://bsky.app/profile/did:plc:xenlob5kqzhniayn7xzbneur/post/3n3nnfzjln22l</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:xenlob5kqzhniayn7xzbneur/post/3n3nnfzjln22l</guid>
-      <pubDate>Wed, 02 Dec 2026 01:48:46 GMT</pubDate>
-      <dc:creator>‎Noct (noctthecrow.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>I totally get that. Thats me with Band-Maid💀</p><p><em>BlueSky &middot; noctthecrow.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Resumo da Semana #47/2026</title>
-      <link>https://bsky.app/profile/did:plc:s3fz3schntxmeoqvoqaqtqtp/post/3n3n2ppddjs2g</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:s3fz3schntxmeoqvoqaqtqtp/post/3n3n2ppddjs2g</guid>
-      <pubDate>Tue, 01 Dec 2026 20:14:10 GMT</pubDate>
-      <dc:creator>JaME Brasil + KoME Brasil (jamebr.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Resumo da Semana #47/2026<br/>De 23 a 30 de novembro — from20 e Kang Yuchan falam sobre a turn&#234; no Brasil, DAMNED participa do Vozes do Visual Kei e NEK! anuncia parceria com BAND-MAID, entre outras novidades!<br/>#newsletter #kpop #jrock #jpop <br/><br/>jamebrazil.substack.com/p/resumo-da-...</p><p><em>BlueSky &middot; jamebr.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
