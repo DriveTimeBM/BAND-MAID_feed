@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 01:56:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:58:12 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Drop some GUITARS 🎸🖤</title>
+      <link>https://bsky.app/profile/did:plc:oji5lrrtmt7t553rg27s7jvh/post/3n4jdphjnl226</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:oji5lrrtmt7t553rg27s7jvh/post/3n4jdphjnl226</guid>
+      <pubDate>Sun, 13 Dec 2026 02:09:38 GMT</pubDate>
+      <dc:creator>smiley (smiley.codes)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Drop some GUITARS 🎸🖤</p><p><em>BlueSky &middot; smiley.codes</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!:</title>
       <link>https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n4j7o4upvj2s</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p><br/>Song: Don&#39;t let me down<br/>Album: New Beginning<br/>Release: 11/17/2015<br/>Music: 徳永暁人 [Tokunaga, Akihito]<br/>Lyrics: 徳永暁人 [Tokunaga, Akihito]<br/>Arrangement: 徳永暁人 [Tokunaga, Akihito]<br/>1st Live:6/9/2015<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 8 years ago Band-Maid played 25 songs at B.9 V1 in Kumamoto JP on 2018/12/1. ...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3lod5jtec2z</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3lod5jtec2z</guid>
-      <pubDate>Tue, 01 Dec 2026 06:59:43 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>8 years ago Band-Maid played 25 songs at B.9 V1 in Kumamoto JP on 2018/12/1. The opening song was DICE.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
