@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "o26uVCiqNnI",
+        "Title":  "Jazz Musician Reacts to BAND-MAID – I Still Seek Revenge | My Ears Don't Know Where to Focus",
+        "Channel":  "chris g",
+        "ChannelId":  "UCNVbyGQ2nrT-mTr6BFxelLw",
+        "Url":  "https://youtu.be/o26uVCiqNnI",
+        "Thumbnail":  "https://i.ytimg.com/vi/o26uVCiqNnI/hqdefault.jpg",
+        "PublishedAt":  "2026-12-13T17:00:38.0000000Z",
+        "DiscoveredAt":  "2026-12-13T17:03:15.9159431Z",
+        "Duration":  "00:08:03",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "c5NmF9I2Rls",
         "Title":  "BAND-MAID  Happy Birthday, Akane-さん、 ハッピーバースデートゥーユー 🎀2026🎀",
         "Channel":  "Dorian",
