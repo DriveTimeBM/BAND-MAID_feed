@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "y8YI7RlFVh0",
+        "Title":  "【BAND-MAID】Ready to Rockは、なぜ激しいのに聴きやすいのか。5人のパートを1層ずつ重ねて解剖【ヤバいシリーズ】",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/y8YI7RlFVh0",
+        "Thumbnail":  "https://i.ytimg.com/vi/y8YI7RlFVh0/hqdefault.jpg",
+        "PublishedAt":  "2026-12-13T10:06:28.0000000Z",
+        "DiscoveredAt":  "2026-12-13T10:09:45.4761882Z",
+        "Duration":  "00:28:38",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "7gsPnDAC_i4",
         "Title":  "BAND-MAID - I still seek revenge Tab (Full Band Tab)",
         "Channel":  "Frostic Tabs",
