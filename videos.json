@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "bBws-Xre6MA",
+        "Title":  "Band Maid -Shambles(Live) Static Reaction",
+        "Channel":  "StaticAge Channel",
+        "ChannelId":  "UCJynqECZRtSCjrv8Lsm5PcA",
+        "Url":  "https://youtu.be/bBws-Xre6MA",
+        "Thumbnail":  "https://i.ytimg.com/vi/bBws-Xre6MA/hqdefault.jpg",
+        "PublishedAt":  "2026-12-13T03:36:29.0000000Z",
+        "DiscoveredAt":  "2026-12-13T03:59:24.2822800Z",
+        "Duration":  "00:08:40",
+        "ViewsAtDiscovery":  12,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "1gtvEyaM7R4",
         "Title":  "BAND-MAID 2026年のセトリまとめ",
         "Channel":  "いちお盟主のつぶやき",
