@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "2J2aWSyXh4A",
+        "Title":  "Choose Me  - Band Maid - カラオケ",
+        "Channel":  "Side B Karaoke",
+        "ChannelId":  "UC9cVSKHa4qcTfNsprDv5e4Q",
+        "Url":  "https://youtu.be/2J2aWSyXh4A",
+        "Thumbnail":  "https://i.ytimg.com/vi/2J2aWSyXh4A/hqdefault.jpg",
+        "PublishedAt":  "2026-12-13T20:31:59.0000000Z",
+        "DiscoveredAt":  "2026-12-13T20:38:12.7157812Z",
+        "Duration":  "00:03:48",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "fW8YnRtM2T4",
         "Title":  "I React to BAND-MAID × The Warning – SHOW THEM! 🔥 | VTuber #lunaria  #bandmaid",
         "Channel":  "LunariaTheIdol",
