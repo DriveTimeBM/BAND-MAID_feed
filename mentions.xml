@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 08:32:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:01:25 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] BAND-MAID: 20 videos, early years → breakthrough → acoustic → live monsters →...</title>
+      <link>https://bsky.app/profile/did:plc:fp6p7dib3deeowkiqtio53xz/post/3n4lu4j6ndk2p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:fp6p7dib3deeowkiqtio53xz/post/3n4lu4j6ndk2p</guid>
+      <pubDate>Mon, 14 Dec 2026 02:08:35 GMT</pubDate>
+      <dc:creator>Japan's Music Scene (japansmusicscene.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>BAND-MAID: 20 videos, early years → breakthrough → acoustic → live monsters → SPIN. From Thrill (2014) to two sold-out Budokan nights this November. Full playlist: www.youtube.com/playlist?lis...</p><p><em>BlueSky &middot; japansmusicscene.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: ansan</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4jucf3wrr2z</link>
@@ -899,15 +908,6 @@
       <dc:creator>Leigh / Spion 🏳️‍🌈🫀 (spionchen.anomaly.moe)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Finally got to sit down &amp; watch BAND-MAID’s final 2026 show at Budokan &amp; they did not disappoint! Always so so good to see the girls rocking it! Loved the setlist &amp; getting to jump around at home. Can’t wait for more okyuji in 2028! Good luck on the 2027 hiatus! 💕🤘🏻 #bandmaid</p><p><em>BlueSky &middot; spionchen.anomaly.moe</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Band-maid!!! I need to get into more of their stuff</title>
-      <link>https://bsky.app/profile/did:plc:tncosjzgwboskuuj7dl36z26/post/3n3nnmp6a3s2z</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tncosjzgwboskuuj7dl36z26/post/3n3nnmp6a3s2z</guid>
-      <pubDate>Wed, 02 Dec 2026 01:52:30 GMT</pubDate>
-      <dc:creator>🐟 in the sky (mikasalvl.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Band-maid!!! I need to get into more of their stuff</p><p><em>BlueSky &middot; mikasalvl.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
