@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 08:57:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:49:09 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] over a decade of emotions come pouring out</title>
+      <link>https://bsky.app/profile/did:plc:4j4nlqrggbskzvyimdiy5sz3/post/3n4n7v4ow3s2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:4j4nlqrggbskzvyimdiy5sz3/post/3n4n7v4ow3s2q</guid>
+      <pubDate>Mon, 14 Dec 2026 15:11:52 GMT</pubDate>
+      <dc:creator>Merry Ol' Soul (merryolsoul.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>over a decade of emotions come pouring out<br/><br/>#BANDMAID <br/>#MUSIC<br/><br/>youtu.be/EpK95HoVn5Y?...</p><p><em>BlueSky &middot; merryolsoul.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: I still seek revenge.</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4mercxp3j26</link>
@@ -899,15 +908,6 @@
       <dc:creator>bigxic36.bsky.social</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>#SpotifyWrapped</p><p><em>BlueSky &middot; bigxic36.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Ganhei recadinho do BAND-MAID no Spotify ☺️</title>
-      <link>https://bsky.app/profile/did:plc:2agy2fppx756epioqoikwyzp/post/3n3ouhuo23s2e</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2agy2fppx756epioqoikwyzp/post/3n3ouhuo23s2e</guid>
-      <pubDate>Wed, 02 Dec 2026 13:27:44 GMT</pubDate>
-      <dc:creator>bigxic36.bsky.social</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Ganhei recadinho do BAND-MAID no Spotify ☺️</p><p><em>BlueSky &middot; bigxic36.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
