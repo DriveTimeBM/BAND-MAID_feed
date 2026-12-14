@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "2_kDEtawgcI",
+        "Title":  "Are there 2 types of lead guitarist? ...(Discussing KANAMI of BAND-MAID & SAKI amongst others)",
+        "Channel":  "Ears To The East",
+        "ChannelId":  "UCv9f-JJy6z3E_zs6x1CshXw",
+        "Url":  "https://youtu.be/2_kDEtawgcI",
+        "Thumbnail":  "https://i.ytimg.com/vi/2_kDEtawgcI/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T23:04:15.0000000Z",
+        "DiscoveredAt":  "2026-12-14T23:28:44.9304476Z",
+        "Duration":  "00:20:21",
+        "ViewsAtDiscovery":  10,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "FMK38-Ska3o",
+        "Title":  "🔥 **BAND-MAID x THE WARNING – SHOW THEM | REACTION & REVIEW!** 🔥",
+        "Channel":  "Jimmy D's Rock Talk",
+        "ChannelId":  "UCDYa7g_ZcN5RfjOqUf6N2QQ",
+        "Url":  "https://youtu.be/FMK38-Ska3o",
+        "Thumbnail":  "https://i.ytimg.com/vi/FMK38-Ska3o/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T22:58:51.0000000Z",
+        "DiscoveredAt":  "2026-12-14T23:28:43.5547453Z",
+        "Duration":  "00:05:28",
+        "ViewsAtDiscovery":  7,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "L8lonUvys-g",
         "Title":  "rock is lady‘s modesty BAND-MAID Ready to Rock bass cover",
         "Channel":  "鸣Akira",
