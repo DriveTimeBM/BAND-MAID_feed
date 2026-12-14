@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "LRU8bZ06LNA",
+        "Title":  "Band Maid Live Are Unstoppable! - Domination Live Reaction!!",
+        "Channel":  "SomeShortGuy",
+        "ChannelId":  "UCMaZCczndDry6Dq3JzxStgQ",
+        "Url":  "https://youtu.be/LRU8bZ06LNA",
+        "Thumbnail":  "https://i.ytimg.com/vi/LRU8bZ06LNA/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T00:30:15.0000000Z",
+        "DiscoveredAt":  "2026-12-14T00:46:10.8667118Z",
+        "Duration":  "00:17:34",
+        "ViewsAtDiscovery":  8,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "y3OO77zmPsw",
+        "Title":  "Band-Maid - Spin - reaction",
+        "Channel":  "OldManPete",
+        "ChannelId":  "UCrPYLveWwcoi5J5zEPBpjMw",
+        "Url":  "https://youtu.be/y3OO77zmPsw",
+        "Thumbnail":  "https://i.ytimg.com/vi/y3OO77zmPsw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T00:00:10.0000000Z",
+        "DiscoveredAt":  "2026-12-14T00:46:09.3893771Z",
+        "Duration":  "00:05:48",
+        "ViewsAtDiscovery":  12,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "2J2aWSyXh4A",
         "Title":  "Choose Me  - Band Maid - カラオケ",
         "Channel":  "Side B Karaoke",
