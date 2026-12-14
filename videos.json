@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "WHp8QiRpfXI",
+        "Title":  "BAND-MAID - LOOK AT ME Tab (Full Band Tab)",
+        "Channel":  "Frostic Tabs",
+        "ChannelId":  "UCJgjHK1zDcpm0hiSpMqkPGw",
+        "Url":  "https://youtu.be/WHp8QiRpfXI",
+        "Thumbnail":  "https://i.ytimg.com/vi/WHp8QiRpfXI/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T08:00:24.0000000Z",
+        "DiscoveredAt":  "2026-12-14T08:47:29.5837341Z",
+        "Duration":  "00:04:01",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "5EAqh0ii9lU",
+        "Title":  "Band Maid SPIN The Wiltern",
+        "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
+        "ChannelId":  "UCyNhQzvV0m1F6UDcDMvSzyw",
+        "Url":  "https://youtu.be/5EAqh0ii9lU",
+        "Thumbnail":  "https://i.ytimg.com/vi/5EAqh0ii9lU/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T08:00:13.0000000Z",
+        "DiscoveredAt":  "2026-12-14T08:47:28.2338888Z",
+        "Duration":  "00:04:22",
+        "ViewsAtDiscovery":  4,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "LRU8bZ06LNA",
         "Title":  "Band Maid Live Are Unstoppable! - Domination Live Reaction!!",
         "Channel":  "SomeShortGuy",
