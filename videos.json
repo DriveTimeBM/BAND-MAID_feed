@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "d5XBjWgR1l8",
+        "Title":  "BAND-MAID / DOMINATION (Official Live Video) Reaction | I Love Their Energy! 🔥",
+        "Channel":  "Rimuru Reacts",
+        "ChannelId":  "UCm_irKFGKQe7slhpIUyvzkQ",
+        "Url":  "https://youtu.be/d5XBjWgR1l8",
+        "Thumbnail":  "https://i.ytimg.com/vi/d5XBjWgR1l8/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T11:08:14.0000000Z",
+        "DiscoveredAt":  "2026-12-14T11:33:54.5382044Z",
+        "Duration":  "00:06:53",
+        "ViewsAtDiscovery":  4,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "WZq5dbMV9yw",
         "Title":  "BAND-MAID - SPIN (live debut) (Live) | The Vic Theatre, Chicago IL | Oct 3, 2026 | Fan Cam",
         "Channel":  "bandmaid fan videos",
