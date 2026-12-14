@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "TjA8SSJYQPw",
+        "Title":  "BAND-MAID fan interviewed on a Japanese TV program",
+        "Channel":  "サブ垢　",
+        "ChannelId":  "UCJixF8t11ozEfqBc6QXbUuQ",
+        "Url":  "https://youtu.be/TjA8SSJYQPw",
+        "Thumbnail":  "https://i.ytimg.com/vi/TjA8SSJYQPw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T13:36:07.0000000Z",
+        "DiscoveredAt":  "2026-12-14T13:43:35.5120275Z",
+        "Duration":  "00:18:02",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "HYt2iCoxsgk",
+        "Title":  "Band-Maid is BUILT DIFFERENT 😱 my chat AGREES | Play, Glory",
+        "Channel":  "ATOM's ATTIC",
+        "ChannelId":  "UCcMYiMFFcCrXRpHzmV_BCWA",
+        "Url":  "https://youtu.be/HYt2iCoxsgk",
+        "Thumbnail":  "https://i.ytimg.com/vi/HYt2iCoxsgk/hqdefault.jpg",
+        "PublishedAt":  "2026-12-14T12:00:33.0000000Z",
+        "DiscoveredAt":  "2026-12-14T13:43:34.0458466Z",
+        "Duration":  "00:19:30",
+        "ViewsAtDiscovery":  17,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "4tkOssFjPuI",
         "Title":  "BAND-MAID - endless Story (Live) | House of Blues, Dallas TX | Oct 9, 2026 | Fan Cam",
         "Channel":  "bandmaid fan videos",
