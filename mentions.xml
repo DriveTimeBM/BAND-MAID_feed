@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 08:39:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:07:31 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Band-Maid's cover of the "Christmas song that isn't a Christmas song", the ve...</title>
+      <link>https://bsky.app/profile/did:plc:fafgrurqauxlq7dijmdvfhdo/post/3n4pkgeu37c2k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:fafgrurqauxlq7dijmdvfhdo/post/3n4pkgeu37c2k</guid>
+      <pubDate>Tue, 15 Dec 2026 13:25:48 GMT</pubDate>
+      <dc:creator>bionicgrit.bsky.social</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Band-Maid&#39;s cover of the &quot;Christmas song that isn&#39;t a Christmas song&quot;, the very Greensleeves-y &quot;Memories of Wind and Wine (Dawn Winery Theme)&quot; as their part in the Genshin Impact concert. #jrock #genshinimpact #bandmaid #christmas #music<br/>www.youtube.com/watch?v=-M2E...</p><p><em>BlueSky &middot; bionicgrit.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Wonderland</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4ovaapxwf27</link>
@@ -899,15 +908,6 @@
       <dc:creator>dazedandconfused51 (dazedandconfused51.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Favourite Band right now period - Band Maid</p><p><em>BlueSky &middot; dazedandconfused51.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Now playing on MCAnimeRadio: After Life by BAND-MAID! Tune in now: https://mc...</title>
-      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3qiyjzzww2d</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n3qiyjzzww2d</guid>
-      <pubDate>Thu, 03 Dec 2026 05:07:37 GMT</pubDate>
-      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Now playing on MCAnimeRadio: After Life by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
     </item>
   </channel>
 </rss>
