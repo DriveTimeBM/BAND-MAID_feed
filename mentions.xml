@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 01:31:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:06:48 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!:</title>
+      <link>https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n4omp27hwd2y</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n4omp27hwd2y</guid>
+      <pubDate>Tue, 15 Dec 2026 04:33:46 GMT</pubDate>
+      <dc:creator>J-POP FM 93.1 (jpopfm931pn.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!: <br/>https://grupoentornonoticias.online/public/j-pop-fm-931-xhjpn-fm<br/>Unete a nuestro grupo de WhatsApp!!<br/>https://chat.whatsapp.com/E8FlVXCabBp5vNG3f3sQlb</p><p><em>BlueSky &middot; jpopfm931pn.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] BAND-MAID</title>
       <link>https://bsky.app/profile/did:plc:glr56gkn6dxculjueh4e7s4b/post/3n4o72qts4s2k</link>
@@ -899,15 +908,6 @@
       <dc:creator>CatUberMona 🚗🐈‍⬛🥡BDay + Magfest in a month! (catubermona.vtubers.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>I think I temembered which song had the trans color palette backdrop at the BAND MAID world tour final concert, im pretty sure it was Spring Ephemeral<br/><br/>A really good song from their newer SPIN album!<br/><br/>youtu.be/dN-5oswJTz8?...</p><p><em>BlueSky &middot; catubermona.vtubers.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] This is neither surprising or shocking information from YouTube.</title>
-      <link>https://bsky.app/profile/did:plc:7oxdhzbxuhbfc7mi6qfmm7cy/post/3n3p5rk4qfs2n</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:7oxdhzbxuhbfc7mi6qfmm7cy/post/3n3p5rk4qfs2n</guid>
-      <pubDate>Wed, 02 Dec 2026 16:14:12 GMT</pubDate>
-      <dc:creator>Barry McKinnon (rockyuphill.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>This is neither surprising or shocking information from YouTube.</p><p><em>BlueSky &middot; rockyuphill.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
