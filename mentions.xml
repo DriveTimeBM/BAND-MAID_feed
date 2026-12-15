@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 14:07:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:43:32 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Just a reminder for JRock fans. Tomorrow we get Ailly's new EP and a new sing...</title>
+      <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4pvkrsm2k2v</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4pvkrsm2k2v</guid>
+      <pubDate>Tue, 15 Dec 2026 16:45:07 GMT</pubDate>
+      <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Just a reminder for JRock fans. Tomorrow we get Ailly&#39;s new EP and a new single from NEK!, written by Kanami and Saiki of Band Maid. That&#39;ll do me for Christmas.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Band-Maid's cover of the "Christmas song that isn't a Christmas song", the ve...</title>
       <link>https://bsky.app/profile/did:plc:fafgrurqauxlq7dijmdvfhdo/post/3n4pkgeu37c2k</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>10 years ago Band-Maid played 9 songs at Cutup Studio in Tokyo JP on 2016/12/3. The opening song was YOLO.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Favourite Band right now period - Band Maid</title>
-      <link>https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n3qnaxjmss2l</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n3qnaxjmss2l</guid>
-      <pubDate>Thu, 03 Dec 2026 06:23:55 GMT</pubDate>
-      <dc:creator>dazedandconfused51 (dazedandconfused51.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Favourite Band right now period - Band Maid</p><p><em>BlueSky &middot; dazedandconfused51.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
