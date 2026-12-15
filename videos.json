@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "aoR-AzdYphY",
+        "Title":  "Rapper Hears \"BAND-MAID / INFLUENCER (EXTENDED SOLOS)\" for First Time #bandmaid #reaction",
+        "Channel":  "HatchetHead Reacts",
+        "ChannelId":  "UCqRW2_SAFhMop0QyMcAomFA",
+        "Url":  "https://youtu.be/aoR-AzdYphY",
+        "Thumbnail":  "https://i.ytimg.com/vi/aoR-AzdYphY/hqdefault.jpg",
+        "PublishedAt":  "2026-12-15T13:00:02.0000000Z",
+        "DiscoveredAt":  "2026-12-15T13:04:51.0672755Z",
+        "Duration":  "00:09:01",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "NrDocSaP1uI",
         "Title":  "BAND-MAID SAIKI、海外ファンが日本のテレビに登場！AKANE誕生日と重なった12月14日の奇跡",
         "Channel":  "音楽の今",
