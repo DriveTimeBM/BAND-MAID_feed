@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 17:43:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:50:40 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] https://trecome.info/articles/c522e7e2-22f0-4735-99c2-61122d019d81</title>
+      <link>https://bsky.app/profile/did:plc:allmdmczd7gmnwpcdxaq36hh/post/3n4qoeyeric2r</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:allmdmczd7gmnwpcdxaq36hh/post/3n4qoeyeric2r</guid>
+      <pubDate>Wed, 16 Dec 2026 00:09:15 GMT</pubDate>
+      <dc:creator>とれこめ (trecome.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>https://trecome.info/articles/c522e7e2-22f0-4735-99c2-61122d019d81<br/>【新着記事】<br/>邦楽史上最高だと思う「ガールズバンド」ランキングTOP29！ 第1位は「BAND-MAID」【2026年12月11日時点】</p><p><em>BlueSky &middot; trecome.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Just a reminder for JRock fans. Tomorrow we get Ailly's new EP and a new sing...</title>
       <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4pvkrsm2k2v</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p><br/>Song: HATE?<br/>Album: Unleash<br/>Release: 9/20/2022<br/>Music: BAND-MAID<br/>Lyrics: 彩姫 [Saiki]<br/>Arrangement: BAND-MAID<br/>1st Live:10/27/2022<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 10 years ago Band-Maid played 9 songs at Cutup Studio in Tokyo JP on 2016/12/...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3qpb2tuh724</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3qpb2tuh724</guid>
-      <pubDate>Thu, 03 Dec 2026 06:59:45 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>10 years ago Band-Maid played 9 songs at Cutup Studio in Tokyo JP on 2016/12/3. The opening song was YOLO.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
