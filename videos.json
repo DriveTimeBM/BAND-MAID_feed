@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "BCbPdxZQpDI",
+        "Title":  "Band-Maid - Thrill (スリル) (bass backing track)",
+        "Channel":  "Solo Melody Bass Tracks",
+        "ChannelId":  "UCDYvRzz4EcZ5-Sd4QhZuQag",
+        "Url":  "https://youtu.be/BCbPdxZQpDI",
+        "Thumbnail":  "https://i.ytimg.com/vi/BCbPdxZQpDI/hqdefault.jpg",
+        "PublishedAt":  "2026-12-16T01:14:01.0000000Z",
+        "DiscoveredAt":  "2026-12-16T01:21:58.0336506Z",
+        "Duration":  "00:04:13",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "te06Wc26L2s",
         "Title":  "\"Wild Reaction to Present Perfect by BAND-MAID on Bowls Tv-Must Watch!\"",
         "Channel":  "Bowls Tv",
