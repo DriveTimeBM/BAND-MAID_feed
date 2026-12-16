@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 18:54:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:57:23 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] ＜インタビュー＞NEK! × SAIKI＆KANAMI（BAND-MAID）　“憧れの先輩”からのギフト「GOLD」で掴んだ自信 | Special</title>
+      <link>https://bsky.app/profile/did:plc:cazef5u2rbzqfpzhqve5wshg/post/3n4sqwrm5cd2u</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:cazef5u2rbzqfpzhqve5wshg/post/3n4sqwrm5cd2u</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:17 GMT</pubDate>
+      <dc:creator>MAGMOE (magmoe.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>＜インタビュー＞NEK! &#215; SAIKI＆KANAMI（BAND-MAID）　“憧れの先輩”からのギフト「GOLD」で掴んだ自信 | Special<br/><br/>https://www.magmoe.com/3416216/celebrity-news/2026-12-16/<br/><br/>Interview &amp; text: 岡本貴之Photo: 堀内彩香 　4人組ガールズバンドNEK!が、2026年12月16日にデジタルシングル「GOLD」をリリースした。BAND-MAIDのメンバーにとって初の別 [...]</p><p><em>BlueSky &middot; magmoe.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Now playing on MCAnimeRadio: Manners by BAND-MAID! Tune in now: https://mcani...</title>
       <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n4skmtekou2e</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>11 years ago Band-Maid played 6 songs at club SCIENCE in Tokyo JP on 2015/12/4. The opening song was REAL EXISTENCE.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 10 years ago Band-Maid played 9 songs at KYOTO MOJO in Kyoto JP on 2016/12/4....</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3t7pyxosg2g</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3t7pyxosg2g</guid>
-      <pubDate>Fri, 04 Dec 2026 06:59:46 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>10 years ago Band-Maid played 9 songs at KYOTO MOJO in Kyoto JP on 2016/12/4. The opening song was Thrill.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
