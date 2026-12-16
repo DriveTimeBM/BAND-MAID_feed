@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 22:29:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:59:53 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Song is Band-Maid: Different.</title>
+      <link>https://bsky.app/profile/did:plc:4x4j6goow5nmbezuodxjguiz/post/3n4syevmjgs25</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:4x4j6goow5nmbezuodxjguiz/post/3n4syevmjgs25</guid>
+      <pubDate>Wed, 16 Dec 2026 22:13:30 GMT</pubDate>
+      <dc:creator>Deadling (deadling.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Song is Band-Maid: Different.<br/><br/>When I watched this show, never skipped this opening.</p><p><em>BlueSky &middot; deadling.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Podría ser perfectamente otro cover de NEK! de una canción de BAND-MAID. Me e...</title>
       <link>https://bsky.app/profile/did:plc:whbdbsrhegscgbdjj2gaq2wc/post/3n4sx7l65a223</link>
@@ -899,15 +908,6 @@
       <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Now playing on MCAnimeRadio: Why Why Why by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song: BLACK HOLE</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3ta47v6nc2m</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3ta47v6nc2m</guid>
-      <pubDate>Fri, 04 Dec 2026 07:06:35 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p><br/>Song: BLACK HOLE<br/>Album: Unseen World<br/>Release: 1/19/2021<br/>Music: BAND-MAID<br/>Lyrics: 小鳩ミク [Kobato, Miku]<br/>Arrangement: BAND-MAID<br/>1st Live:2/10/2021<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
