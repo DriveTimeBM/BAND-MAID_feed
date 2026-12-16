@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 20:57:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:29:15 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Podría ser perfectamente otro cover de NEK! de una canción de BAND-MAID. Me e...</title>
+      <link>https://bsky.app/profile/did:plc:whbdbsrhegscgbdjj2gaq2wc/post/3n4sx7l65a223</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:whbdbsrhegscgbdjj2gaq2wc/post/3n4sx7l65a223</guid>
+      <pubDate>Wed, 16 Dec 2026 21:52:37 GMT</pubDate>
+      <dc:creator>Glim Spanky  (glimspanky.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Podr&#237;a ser perfectamente otro cover de NEK! de una canci&#243;n de BAND-MAID. Me encanta que Saiki y Kanami les compusieran esta canci&#243;n y como NEK! la han hecho suya.<br/><br/>youtu.be/tEhfyXpwzME?...</p><p><em>BlueSky &middot; glimspanky.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] ＜インタビュー＞NEK! × SAIKI＆KANAMI（BAND-MAID）　“憧れの先輩”からのギフト「GOLD」で掴んだ自信 | Special</title>
       <link>https://bsky.app/profile/did:plc:cazef5u2rbzqfpzhqve5wshg/post/3n4sqwrm5cd2u</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p><br/>Song: BLACK HOLE<br/>Album: Unseen World<br/>Release: 1/19/2021<br/>Music: BAND-MAID<br/>Lyrics: 小鳩ミク [Kobato, Miku]<br/>Arrangement: BAND-MAID<br/>1st Live:2/10/2021<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 11 years ago Band-Maid played 6 songs at club SCIENCE in Tokyo JP on 2015/12/...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3t7q2h32x24</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n3t7q2h32x24</guid>
-      <pubDate>Fri, 04 Dec 2026 06:59:48 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>11 years ago Band-Maid played 6 songs at club SCIENCE in Tokyo JP on 2015/12/4. The opening song was REAL EXISTENCE.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
