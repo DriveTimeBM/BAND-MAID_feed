@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "YXwsHLsVj5A",
+        "Title":  "BAND-MAID - Sayonakiri Tab | [サヨナキドリ TAB] (Full Band Tab)",
+        "Channel":  "Frostic Tabs",
+        "ChannelId":  "UCJgjHK1zDcpm0hiSpMqkPGw",
+        "Url":  "https://youtu.be/YXwsHLsVj5A",
+        "Thumbnail":  "https://i.ytimg.com/vi/YXwsHLsVj5A/hqdefault.jpg",
+        "PublishedAt":  "2026-12-16T08:00:16.0000000Z",
+        "DiscoveredAt":  "2026-12-16T08:47:10.4674510Z",
+        "Duration":  "00:04:27",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "ISkdPUeKM9Q",
+        "Title":  "BAND-MAID: DESCUBRIENDO A MISA 🤘 La Bajista que Hace Único su Sonido | Japanese Rock Reaction",
+        "Channel":  "Rock and Reactions",
+        "ChannelId":  "UCqAy-EERjiQYNBVIOj3MY7A",
+        "Url":  "https://youtu.be/ISkdPUeKM9Q",
+        "Thumbnail":  "https://i.ytimg.com/vi/ISkdPUeKM9Q/hqdefault.jpg",
+        "PublishedAt":  "2026-12-16T07:00:18.0000000Z",
+        "DiscoveredAt":  "2026-12-16T08:47:09.1236951Z",
+        "Duration":  "00:25:45",
+        "ViewsAtDiscovery":  72,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "BCbPdxZQpDI",
         "Title":  "Band-Maid - Thrill (スリル) (bass backing track)",
         "Channel":  "Solo Melody Bass Tracks",
