@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "C8xe2vV_ycU",
+        "Title":  "Is This Band Maid At Their Best?! - Dilly Dally Live Reaction!!",
+        "Channel":  "SomeShortGuy",
+        "ChannelId":  "UCMaZCczndDry6Dq3JzxStgQ",
+        "Url":  "https://youtu.be/C8xe2vV_ycU",
+        "Thumbnail":  "https://i.ytimg.com/vi/C8xe2vV_ycU/hqdefault.jpg",
+        "PublishedAt":  "2026-12-17T00:30:20.0000000Z",
+        "DiscoveredAt":  "2026-12-17T00:31:46.2324532Z",
+        "Duration":  "00:16:14",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "YXwsHLsVj5A",
         "Title":  "BAND-MAID - Sayonakiri Tab | [サヨナキドリ TAB] (Full Band Tab)",
         "Channel":  "Frostic Tabs",
