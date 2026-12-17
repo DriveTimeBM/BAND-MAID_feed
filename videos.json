@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "cS_4kT6V2w4",
+        "Title":  "BAND-MAID／SPIN／BAYBLADE X ベイキングダム編／BAYBLADE X Bay Kingdom Arc【うたスキ動画】",
+        "Channel":  "Dinkeyしゅんしゅん",
+        "ChannelId":  "UCg2Sijcb_I_hS5DMBILyx1g",
+        "Url":  "https://youtu.be/cS_4kT6V2w4",
+        "Thumbnail":  "https://i.ytimg.com/vi/cS_4kT6V2w4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-17T20:00:30.0000000Z",
+        "DiscoveredAt":  "2026-12-17T20:24:53.0471888Z",
+        "Duration":  "00:04:00",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "YYRp08B-XVw",
         "Title":  "FANTASTIC 4! | BAND-MAID ‘live’ in 2026 | REACTION",
         "Channel":  "Did That Really Happen - DTRH",
