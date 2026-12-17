@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "bFz3BCf4CM4",
+        "Title":  "Group Reaction to BAND-MAID You",
+        "Channel":  "Gaijin Guys",
+        "ChannelId":  "UCwb6YTNZoNpRTD-xQs1oEMQ",
+        "Url":  "https://youtu.be/bFz3BCf4CM4",
+        "Thumbnail":  "https://i.ytimg.com/vi/bFz3BCf4CM4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-17T01:24:50.0000000Z",
+        "DiscoveredAt":  "2026-12-17T01:33:39.9293718Z",
+        "Duration":  "00:14:33",
+        "ViewsAtDiscovery":  78,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "zvCCfLGZg-I",
+        "Title":  "Band Maid Unleash EP Review",
+        "Channel":  "Gaijin Guys",
+        "ChannelId":  "UCwb6YTNZoNpRTD-xQs1oEMQ",
+        "Url":  "https://youtu.be/zvCCfLGZg-I",
+        "Thumbnail":  "https://i.ytimg.com/vi/zvCCfLGZg-I/hqdefault.jpg",
+        "PublishedAt":  "2026-12-17T01:24:25.0000000Z",
+        "DiscoveredAt":  "2026-12-17T01:33:37.5934717Z",
+        "Duration":  "01:37:53",
+        "ViewsAtDiscovery":  32,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "C8xe2vV_ycU",
         "Title":  "Is This Band Maid At Their Best?! - Dilly Dally Live Reaction!!",
         "Channel":  "SomeShortGuy",
