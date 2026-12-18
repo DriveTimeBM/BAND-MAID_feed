@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 17:54:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:31:35 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] And here's an apparently rare live appearance, guesting with Taiwan's best kn...</title>
+      <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4xuw4xd7s2i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4xuw4xd7s2i</guid>
+      <pubDate>Fri, 18 Dec 2026 20:54:52 GMT</pubDate>
+      <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>And here&#39;s an apparently rare live appearance, guesting with Taiwan&#39;s best known metal band. Discovering Band Maid was such a cultural unlock. They&#39;re the reason the algorithm eventually opened ALL of this music for me and now it feels like there&#39;s a new awesome band practically every week.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Band Maid</title>
       <link>https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n4xjxudhc22u</link>
@@ -899,15 +908,6 @@
       <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>In case I haven&#39;t mentioned this before (I have) NEK!  are a fucking fantastic band. Here&#39;s a new live video of what&#39;s probably my favourite song of theirs (and their new single, written by Kanami and Saiki of Band Maid, is out December 16th)</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] hosen.</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3yazxwtsk23</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n3yazxwtsk23</guid>
-      <pubDate>Sun, 06 Dec 2026 07:06:34 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>hosen.<br/><br/>Kobato: The song was created starting from there po.<br/><br/>Saiki: There was some rearranging but it was created with no requirements.<br/><br/>— Band-Maid&#39;s newest &quot;mode&quot; came out on this song?<br/><br/>Saiki: Kanami wanted a song like this for the &quot;servings&quot;. When creating the setlists, she would often be befud</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
