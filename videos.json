@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "-rj8oKm5thw",
+        "Title":  "BAND-MAID – 'SUPER SUNSHINE' REACTION | THIS MADE MY DAY!",
+        "Channel":  "Jeanette Music",
+        "ChannelId":  "UCNFfh0zk_jvV4_IPNExuLeA",
+        "Url":  "https://youtu.be/-rj8oKm5thw",
+        "Thumbnail":  "https://i.ytimg.com/vi/-rj8oKm5thw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-18T11:00:32.0000000Z",
+        "DiscoveredAt":  "2026-12-18T11:13:10.0975600Z",
+        "Duration":  "00:16:36",
+        "ViewsAtDiscovery":  24,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "SylUNiLQw-A",
+        "Title":  "【BAND-MAID】激しいサビに「天国への階段」の仕掛け|ロックは淑女の嗜みでして OP Ready to Rock #shorts",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/SylUNiLQw-A",
+        "Thumbnail":  "https://i.ytimg.com/vi/SylUNiLQw-A/hqdefault.jpg",
+        "PublishedAt":  "2026-12-18T11:00:30.0000000Z",
+        "DiscoveredAt":  "2026-12-18T11:13:07.8769179Z",
+        "Duration":  "00:01:01",
+        "ViewsAtDiscovery":  5,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "OZw2ufUibfM",
         "Title":  "BAND-MAID – Ready to Rock Reaction | I MISSED THIS BAND!",
         "Channel":  "Chooperis",
