@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "bEN7d1EW5f8",
+        "Title":  "【BAND-MAID】あなたは、どの道でBAND-MAIDに来た?ツェッペリンからの道を語る|鳩の穴#2 Road to BAND-MAID",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/bEN7d1EW5f8",
+        "Thumbnail":  "https://i.ytimg.com/vi/bEN7d1EW5f8/hqdefault.jpg",
+        "PublishedAt":  "2026-12-18T16:59:21.0000000Z",
+        "DiscoveredAt":  "2026-12-18T17:23:53.5155560Z",
+        "Duration":  "00:29:42",
+        "ViewsAtDiscovery":  10,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "eFxxjL6yTmw",
+        "Title":  "MAIDIACS... I'm an IDIOT 🙃 Reacting to 'Don't You Tell Me' BAND MAID (Official LV)",
+        "Channel":  "EJRILLA",
+        "ChannelId":  "UCJFSjwM3S5mkDLdRbQ1YsiA",
+        "Url":  "https://youtu.be/eFxxjL6yTmw",
+        "Thumbnail":  "https://i.ytimg.com/vi/eFxxjL6yTmw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-18T15:00:22.0000000Z",
+        "DiscoveredAt":  "2026-12-18T17:23:51.6961651Z",
+        "Duration":  "00:09:10",
+        "ViewsAtDiscovery":  159,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "Op8jo2i0r0Q",
         "Title":  "They NEVER Miss?! BAND-MAID \"SPIN\" (BEYBLADE X) Music Video Reaction & Breakdown",
         "Channel":  "Headbangers Haven",
