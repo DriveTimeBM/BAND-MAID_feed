@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "-m3oTil_Bd4",
+        "Title":  "BAND-MAID 's epic 2026, from the world tour to brand new songs",
+        "Channel":  "Ears To The East",
+        "ChannelId":  "UCv9f-JJy6z3E_zs6x1CshXw",
+        "Url":  "https://youtu.be/-m3oTil_Bd4",
+        "Thumbnail":  "https://i.ytimg.com/vi/-m3oTil_Bd4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-19T07:03:06.0000000Z",
+        "DiscoveredAt":  "2026-12-19T08:46:53.2120800Z",
+        "Duration":  "00:16:07",
+        "ViewsAtDiscovery":  24,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "UQDGG1ctshg",
         "Title":  "Dice (Band-Maid reinterpretation)",
         "Channel":  "JustEmulateIt",
