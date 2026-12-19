@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 00:52:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:52:31 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!:</title>
+      <link>https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n4yostu5qg2y</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n4yostu5qg2y</guid>
+      <pubDate>Sat, 19 Dec 2026 04:38:18 GMT</pubDate>
+      <dc:creator>J-POP FM 93.1 (jpopfm931pn.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!: <br/>https://grupoentornonoticias.online/public/j-pop-fm-931-xhjpn-fm<br/>Unete a nuestro grupo de WhatsApp!!<br/>https://chat.whatsapp.com/E8FlVXCabBp5vNG3f3sQlb</p><p><em>BlueSky &middot; jpopfm931pn.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Ready to Rock by Band Maid. Opening theme to a rather good underrated anime c...</title>
       <link>https://bsky.app/profile/did:plc:rplx2zno6r6mtlglty56xt3o/post/3n4yb2sftek2p</link>
@@ -899,15 +908,6 @@
       <dc:creator>Rob Adams (damnedrobot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Your (my) occasional reminder that Band-Maid are a real thing and not the creation of some weird fever dream.<br/><br/>Though they might be the latter as well.</p><p><em>BlueSky &middot; damnedrobot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song: Don't let me down</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n42riumxkn2h</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n42riumxkn2h</guid>
-      <pubDate>Mon, 07 Dec 2026 07:06:32 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p><br/>Song: Don&#39;t let me down<br/>Album: New Beginning<br/>Release: 11/17/2015<br/>Music: 徳永暁人 [Tokunaga, Akihito]<br/>Lyrics: 徳永暁人 [Tokunaga, Akihito]<br/>Arrangement: 徳永暁人 [Tokunaga, Akihito]<br/>1st Live:6/9/2015<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
