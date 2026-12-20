@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "X1VNGvaXDz4",
+        "Title":  "Band Maid ENERGETIC The Wiltern",
+        "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
+        "ChannelId":  "UCyNhQzvV0m1F6UDcDMvSzyw",
+        "Url":  "https://youtu.be/X1VNGvaXDz4",
+        "Thumbnail":  "https://i.ytimg.com/vi/X1VNGvaXDz4/hqdefault.jpg",
+        "PublishedAt":  "2026-12-20T08:00:32.0000000Z",
+        "DiscoveredAt":  "2026-12-20T08:47:25.1673869Z",
+        "Duration":  "00:03:29",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "04PHgWklQqk",
         "Title":  "Dethfender Working on “BAND MAID”(onset)",
         "Channel":  "Guitarist Reacts TV",
