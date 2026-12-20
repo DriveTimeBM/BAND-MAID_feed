@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:14:32 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Now playing on MCAnimeRadio: CHEMICAL REACTION by BAND-MAID! Tune in now: htt...</title>
+      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n54uzzg6cj2s</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n54uzzg6cj2s</guid>
+      <pubDate>Sun, 20 Dec 2026 20:40:20 GMT</pubDate>
+      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Now playing on MCAnimeRadio: CHEMICAL REACTION by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Hibana</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n53hkulknk2x</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>That’s possible.<br/><br/>Saiki: Sense is well received, thankfully. Many of them said “This is the Band-Maid song!” or “I’ve waited for a song like this!” We felt they had waited for it at the time of its release. We were so happy to see such reactions on social media back then, which is another reason.<br/><br/>A</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] acter itself. It’s a song that’s fully in the Band-Maid style, and its struct...</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n45bxu2jjz2x</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n45bxu2jjz2x</guid>
-      <pubDate>Tue, 08 Dec 2026 07:06:35 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>acter itself. It’s a song that’s fully in the Band-Maid style, and its structure is pretty close to our past songs.<br/><br/>— So, in other words, it’s an authentic song of the band.<br/><br/>Saiki: I think that’s one of the reasons.<br/><br/>Kanami: Uh-huh, I see… I understood by hearing that just now (laughs).<br/><br/>Miku Koba</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
