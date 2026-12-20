@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "zR1bMy6qw5A",
+        "Title":  "I got my friend into BAND-MAID! Who is BAND-MAID? Reaction",
+        "Channel":  "SidequestswithKJ",
+        "ChannelId":  "UCnGuG7yXZfLmMei0cCL7IxQ",
+        "Url":  "https://youtu.be/zR1bMy6qw5A",
+        "Thumbnail":  "https://i.ytimg.com/vi/zR1bMy6qw5A/hqdefault.jpg",
+        "PublishedAt":  "2026-12-20T10:32:00.0000000Z",
+        "DiscoveredAt":  "2026-12-20T10:41:08.4966125Z",
+        "Duration":  "00:11:20",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "PngdBkdeiig",
         "Title":  "BAND-MAID「ORDER」Music Video",
         "Channel":  "DMiyash248",
