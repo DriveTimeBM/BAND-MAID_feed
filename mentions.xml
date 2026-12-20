@@ -7,8 +7,26 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 08:56:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:00:15 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Wtf lol</title>
+      <link>https://bsky.app/profile/did:plc:xenlob5kqzhniayn7xzbneur/post/3n534oc2lls2y</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:xenlob5kqzhniayn7xzbneur/post/3n534oc2lls2y</guid>
+      <pubDate>Sun, 20 Dec 2026 03:51:38 GMT</pubDate>
+      <dc:creator>‎Noct (noctthecrow.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Wtf lol</p><p><em>BlueSky &middot; noctthecrow.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] ALL THEM WITCHES, JACK WHITE, THE SHEEPDOGS, SHARP PINS, WAILIN STORMS, CHEAT...</title>
+      <link>https://bsky.app/profile/did:plc:mjmjw7brgldwoav6pxzulzw5/post/3n52zdcp5232u</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:mjmjw7brgldwoav6pxzulzw5/post/3n52zdcp5232u</guid>
+      <pubDate>Sun, 20 Dec 2026 02:51:47 GMT</pubDate>
+      <dc:creator>WEIRD SCENE: the return of rock hour (returnofrockhour.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>ALL THEM WITCHES, JACK WHITE, THE SHEEPDOGS, SHARP PINS, WAILIN STORMS, CHEATER SLICKS, TOM MORELLO/KNEECAP, BOWIE, INSTITUTE, THE CIRCULATORS, MASTODON, BLACKWATER HOLYLIGHT, DEVIL MASTER, BAND-MAID, LIVIDUS, PONTE DEL DIAVOLO, UPCHUCK.</p><p><em>BlueSky &middot; returnofrockhour.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Rinne [Reincarnation]</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4yx3w3frt2u</link>
@@ -890,24 +908,6 @@
       <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>8 years ago<br/>secret MAIKO lips<br/>live debut<br/>Kyoto FANJ, Kyoto, Japan<br/>2018/12/8<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!:</title>
-      <link>https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n44xmvbufs2s</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n44xmvbufs2s</guid>
-      <pubDate>Tue, 08 Dec 2026 04:01:30 GMT</pubDate>
-      <dc:creator>J-POP FM 93.1 (jpopfm931pn.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!: <br/>https://grupoentornonoticias.online/public/j-pop-fm-931-xhjpn-fm<br/>Unete a nuestro grupo de WhatsApp!!<br/>https://chat.whatsapp.com/E8FlVXCabBp5vNG3f3sQlb</p><p><em>BlueSky &middot; jpopfm931pn.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Today's music:</title>
-      <link>https://bsky.app/profile/did:plc:cbpcxfm7j4rybd7gwsuia34m/post/3n43lwvjn2k2r</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:cbpcxfm7j4rybd7gwsuia34m/post/3n43lwvjn2k2r</guid>
-      <pubDate>Mon, 07 Dec 2026 14:59:41 GMT</pubDate>
-      <dc:creator>Fionnbharr (fionnbharr.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Today&#39;s music:<br/><br/>BAND-MAID： Ready to Rock<br/><br/>youtu.be/itYDBZ9JS10<br/><br/>#rock #HardRock #japan #music #np #NowPlaying #MusicSky</p><p><em>BlueSky &middot; fionnbharr.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
