@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "RirvMQe7Gsg",
+        "Title":  "【BAND-MAID】PRIME最新3本がヤバい。5秒で元取れます|鳩の穴 番外編(SPIN-OFF)",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/RirvMQe7Gsg",
+        "Thumbnail":  "https://i.ytimg.com/vi/RirvMQe7Gsg/hqdefault.jpg",
+        "PublishedAt":  "2026-12-20T09:03:18.0000000Z",
+        "DiscoveredAt":  "2026-12-20T09:31:37.6786363Z",
+        "Duration":  "00:10:26",
+        "ViewsAtDiscovery":  30,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "X1VNGvaXDz4",
         "Title":  "Band Maid ENERGETIC The Wiltern",
         "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
