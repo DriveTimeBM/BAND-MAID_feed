@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "04PHgWklQqk",
+        "Title":  "Dethfender Working on “BAND MAID”(onset)",
+        "Channel":  "Guitarist Reacts TV",
+        "ChannelId":  "UCn3wcz9YEoqHYVxnBIHvANg",
+        "Url":  "https://youtu.be/04PHgWklQqk",
+        "Thumbnail":  "https://i.ytimg.com/vi/04PHgWklQqk/hqdefault.jpg",
+        "PublishedAt":  "2026-12-20T02:00:08.0000000Z",
+        "DiscoveredAt":  "2026-12-20T04:47:42.1542697Z",
+        "Duration":  "00:01:24",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "z8VqCdFH4-s",
         "Title":  "Is This BAND-MAID’s Funkiest Track?! Guitarist Breaks Down \"Ai to Jōnetsu no Matador\"",
         "Channel":  "FAANA MUSIC",
