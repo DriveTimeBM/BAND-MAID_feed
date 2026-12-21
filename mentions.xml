@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 12:45:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:02:08 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] NEK! and BAND-MAID's SAIKI &amp; KANAMI unpack their collaborative single — candi...</title>
+      <link>https://bsky.app/profile/did:plc:5xwstd5gxajasi4vmavdhiep/post/3n57dlbqbcj2x</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:5xwstd5gxajasi4vmavdhiep/post/3n57dlbqbcj2x</guid>
+      <pubDate>Mon, 21 Dec 2026 20:05:51 GMT</pubDate>
+      <dc:creator>radiomore.love (radiomorelove.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>NEK! and BAND-MAID&#39;s SAIKI &amp; KANAMI unpack their collaborative single — candid, inspiring, mentor-driven. Creative process, mentorship, new voices. 🎶 Listen now at http://radiomore.love #NEK #NewMusic<br/><br/>Photo AI, billboard</p><p><em>BlueSky &middot; radiomorelove.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] NEK! links with BAND-MAID's SAIKI &amp; KANAMI on a new collaborative single — fe...</title>
       <link>https://bsky.app/profile/did:plc:5xwstd5gxajasi4vmavdhiep/post/3n56ircgcwc2g</link>
@@ -899,15 +908,6 @@
       <dc:creator>Barry McKinnon (rockyuphill.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>I still believe that Band-Maid is da bomb, and also the balm, for all those people that liked hard rock and have felt felt that the western music scene has lost the edge for guitar driven rock music.</p><p><em>BlueSky &middot; rockyuphill.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Now playing on MCAnimeRadio: H-G-K by BAND-MAID! Tune in now: https://mcanime...</title>
-      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n46nqoldtp2v</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n46nqoldtp2v</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:59 GMT</pubDate>
-      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Now playing on MCAnimeRadio: H-G-K by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
     </item>
   </channel>
 </rss>
