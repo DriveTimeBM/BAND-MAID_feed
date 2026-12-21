@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "s3dk9I_Azuw",
+        "Title":  "BAND-MAID AKANEが後輩にドラムを託した！NEK!『GOLD』に隠された師弟の物語",
+        "Channel":  "音楽の今",
+        "ChannelId":  "UCJb8w5c9gqNzyKpQ9vri0RA",
+        "Url":  "https://youtu.be/s3dk9I_Azuw",
+        "Thumbnail":  "https://i.ytimg.com/vi/s3dk9I_Azuw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-21T08:00:57.0000000Z",
+        "DiscoveredAt":  "2026-12-21T08:47:07.5159478Z",
+        "Duration":  "00:08:00",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "ygRLY6czc_I",
+        "Title":  "BAND-MAID – SCREAMING (SUMMER SONIC 2019) | REACCIÓN | ¡ESTO ES PURO ROCK! 🔥",
+        "Channel":  "ROCK AND REACTIONS II (canal secundario)",
+        "ChannelId":  "UC60qmAmvP-GG7pkNGRuCP6w",
+        "Url":  "https://youtu.be/ygRLY6czc_I",
+        "Thumbnail":  "https://i.ytimg.com/vi/ygRLY6czc_I/hqdefault.jpg",
+        "PublishedAt":  "2026-12-21T07:00:28.0000000Z",
+        "DiscoveredAt":  "2026-12-21T08:47:06.4062219Z",
+        "Duration":  "00:24:21",
+        "ViewsAtDiscovery":  33,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "KWmPpoap8XM",
         "Title":  "【ゆっくり弾いてみた】BAND-MAID - ENERGETIC Bass cover 弾いてみた TAB",
         "Channel":  "SAITO【毎日ベースチャンネル】",
