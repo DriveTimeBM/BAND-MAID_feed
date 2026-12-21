@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "mx8NGVG1RAM",
+        "Title":  "【BAND-MAID】Ready to Rock、ムズイ。14回のNGを公開【弾けないシリーズ】",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/mx8NGVG1RAM",
+        "Thumbnail":  "https://i.ytimg.com/vi/mx8NGVG1RAM/hqdefault.jpg",
+        "PublishedAt":  "2026-12-21T13:31:01.0000000Z",
+        "DiscoveredAt":  "2026-12-21T13:46:44.0286563Z",
+        "Duration":  "00:14:10",
+        "ViewsAtDiscovery":  4,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "m6jzZBuV8XU",
         "Title":  "Getting to Know BAND-MAID | AKANE Documentary - Episode 3 Reaction",
         "Channel":  "roxidoki",
