@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "m6jzZBuV8XU",
+        "Title":  "Getting to Know BAND-MAID | AKANE Documentary - Episode 3 Reaction",
+        "Channel":  "roxidoki",
+        "ChannelId":  "UCZwUjYeQIiuuRPqL8YWwIMA",
+        "Url":  "https://youtu.be/m6jzZBuV8XU",
+        "Thumbnail":  "https://i.ytimg.com/vi/m6jzZBuV8XU/hqdefault.jpg",
+        "PublishedAt":  "2026-12-21T11:00:13.0000000Z",
+        "DiscoveredAt":  "2026-12-21T11:13:01.9278544Z",
+        "Duration":  "00:32:40",
+        "ViewsAtDiscovery":  15,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "s3dk9I_Azuw",
         "Title":  "BAND-MAID AKANEが後輩にドラムを託した！NEK!『GOLD』に隠された師弟の物語",
         "Channel":  "音楽の今",
