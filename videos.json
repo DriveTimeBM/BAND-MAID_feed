@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "KWmPpoap8XM",
+        "Title":  "【ゆっくり弾いてみた】BAND-MAID - ENERGETIC Bass cover 弾いてみた TAB",
+        "Channel":  "SAITO【毎日ベースチャンネル】",
+        "ChannelId":  "UCvJwwrnthG-QXMZq0xm_7OQ",
+        "Url":  "https://youtu.be/KWmPpoap8XM",
+        "Thumbnail":  "https://i.ytimg.com/vi/KWmPpoap8XM/hqdefault.jpg",
+        "PublishedAt":  "2026-12-21T04:00:23.0000000Z",
+        "DiscoveredAt":  "2026-12-21T04:46:10.8925314Z",
+        "Duration":  "00:06:09",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "s1bLS5lUe5I",
         "Title":  "Band-Maid - anemone (vocals backing track)",
         "Channel":  "Vocal Minus Tracks",
