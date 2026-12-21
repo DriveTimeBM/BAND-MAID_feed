@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "rYYnxxHTgGw",
+        "Title":  "BAND-MAID – HONKAI (本懐) REACTION! 🔥🎸 | THESE MAIDS NEVER DISAPPOINT! | SPIN OFF",
+        "Channel":  "Shep Talk",
+        "ChannelId":  "UCmbsJeIg5WD0RSMuHV5v4Vw",
+        "Url":  "https://youtu.be/rYYnxxHTgGw",
+        "Thumbnail":  "https://i.ytimg.com/vi/rYYnxxHTgGw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-21T14:00:03.0000000Z",
+        "DiscoveredAt":  "2026-12-21T14:18:00.9940946Z",
+        "Duration":  "00:07:24",
+        "ViewsAtDiscovery":  17,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "mx8NGVG1RAM",
         "Title":  "【BAND-MAID】Ready to Rock、ムズイ。14回のNGを公開【弾けないシリーズ】",
         "Channel":  "tetsu_guitar",
