@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 09:03:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:45:16 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] NEK! links with BAND-MAID's SAIKI &amp; KANAMI on a new collaborative single — fe...</title>
+      <link>https://bsky.app/profile/did:plc:5xwstd5gxajasi4vmavdhiep/post/3n56ircgcwc2g</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:5xwstd5gxajasi4vmavdhiep/post/3n56ircgcwc2g</guid>
+      <pubDate>Mon, 21 Dec 2026 12:06:02 GMT</pubDate>
+      <dc:creator>radiomore.love (radiomorelove.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>NEK! links with BAND-MAID&#39;s SAIKI &amp; KANAMI on a new collaborative single — fearless, mentor-driven, cross-band. Creative process, mentorship, fresh sound. 🎶 #NEK #NewMusic Listen now at http://radiomore.love<br/><br/>Photo AI, billboard</p><p><em>BlueSky &middot; radiomorelove.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Dilemma</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n55y3ehbji2o</link>
@@ -899,15 +908,6 @@
       <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Now playing on MCAnimeRadio: H-G-K by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] el. However, even though I said so, the melody-packed vibe is one of Band-Mai...</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n45bxvx34j2f</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n45bxvx34j2f</guid>
-      <pubDate>Tue, 08 Dec 2026 07:06:37 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>el. However, even though I said so, the melody-packed vibe is one of Band-Maid’s unique qualities, you know. So, I noticed like “We haven’t had such a song recently, because I’m the one who doesn’t like it” (laughs) so I asked her for such a song.<br/><br/>Kanami: We changed some parts based on suggestions </p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
