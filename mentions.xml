@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 08:58:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:42:28 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Second best rock band ever. Would love to see them do a collab with Band-Maid...</title>
+      <link>https://bsky.app/profile/did:plc:d7vcmkoco2wya4p4udqy7xcl/post/3n5audchygs2x</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:d7vcmkoco2wya4p4udqy7xcl/post/3n5audchygs2x</guid>
+      <pubDate>Tue, 22 Dec 2026 10:38:17 GMT</pubDate>
+      <dc:creator>Graeme K Talboys (kiokiruhaiiro.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Second best rock band ever. Would love to see them do a collab with Band-Maid, but for some reason I have a feeling it will never happen. Mind you, Cluppo did make a brief appearance in the Spin MV, so who knows...</p><p><em>BlueSky &middot; kiokiruhaiiro.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] t the lyrics will remain in your ears, until now we haven’t written songs for...</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n5aiipbndz2w</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>11 years ago Band-Maid played 6 songs at CLUB 251 in Tokyo JP on 2015/12/10. The opening song was Don&#39;t let me down.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 7 years ago</title>
-      <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n4c6wrthoo2d</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n4c6wrthoo2d</guid>
-      <pubDate>Thu, 10 Dec 2026 05:55:35 GMT</pubDate>
-      <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>7 years ago<br/>Blooming<br/>MV<br/>released<br/>2019/12/10<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
