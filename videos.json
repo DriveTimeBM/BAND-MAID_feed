@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "wiWinlZGcPk",
+        "Title":  "Dilly-Dally – BAND-MAID Live in Chicago (2026) [Fan Cam] ライブ ファンカム ",
+        "Channel":  "Gaijin in the Pit",
+        "ChannelId":  "UCaMDhEdszf_WklEYVsHLqaQ",
+        "Url":  "https://youtu.be/wiWinlZGcPk",
+        "Thumbnail":  "https://i.ytimg.com/vi/wiWinlZGcPk/hqdefault.jpg",
+        "PublishedAt":  "2026-12-22T01:33:11.0000000Z",
+        "DiscoveredAt":  "2026-12-22T01:45:39.5113160Z",
+        "Duration":  "00:04:26",
+        "ViewsAtDiscovery":  3,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "_Lx469T0hqs",
         "Title":  "BAND-MAID - Puzzle LIVE & Anemone ACOUSTIC Reaction | Two Sides of BAND-MAID!",
         "Channel":  "Nia Reacts",
