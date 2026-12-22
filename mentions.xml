@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 11:42:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:19:11 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Five Concerts you've seen with a woman lead singer:</title>
+      <link>https://bsky.app/profile/did:plc:ajoeeyxi6ul7sf4iykl42nzo/post/3n5bauuasec2t</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:ajoeeyxi6ul7sf4iykl42nzo/post/3n5bauuasec2t</guid>
+      <pubDate>Tue, 22 Dec 2026 14:22:51 GMT</pubDate>
+      <dc:creator>North Austin Mike (dlokazip.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Five Concerts you&#39;ve seen with a woman lead singer:<br/><br/>BAND-MAID<br/>Halestorm<br/>Hole<br/>Joan Jett and the Blackhearts<br/>Veruca Salt</p><p><em>BlueSky &middot; dlokazip.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Second best rock band ever. Would love to see them do a collab with Band-Maid...</title>
       <link>https://bsky.app/profile/did:plc:d7vcmkoco2wya4p4udqy7xcl/post/3n5audchygs2x</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>12 years ago Band-Maid played 5 songs at shibuya eggman in Tokyo JP on 2014/12/10. The opening song was Ai to Jonetsu no Matador.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 11 years ago Band-Maid played 6 songs at CLUB 251 in Tokyo JP on 2015/12/10. ...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4ccjfrnva2b</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4ccjfrnva2b</guid>
-      <pubDate>Thu, 10 Dec 2026 06:59:42 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>11 years ago Band-Maid played 6 songs at CLUB 251 in Tokyo JP on 2015/12/10. The opening song was Don&#39;t let me down.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
