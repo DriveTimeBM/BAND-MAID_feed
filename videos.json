@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "fxDRM9Lk9rY",
+        "Title":  "DESCUBRIENDO A MISA - BAND-MAID  🤘 La Bajista que Hace Único su Sonido | Japanese Rock Reaction",
+        "Channel":  "ROCK AND REACTIONS II (canal secundario)",
+        "ChannelId":  "UC60qmAmvP-GG7pkNGRuCP6w",
+        "Url":  "https://youtu.be/fxDRM9Lk9rY",
+        "Thumbnail":  "https://i.ytimg.com/vi/fxDRM9Lk9rY/hqdefault.jpg",
+        "PublishedAt":  "2026-12-23T07:00:31.0000000Z",
+        "DiscoveredAt":  "2026-12-23T08:47:25.6776152Z",
+        "Duration":  "00:25:45",
+        "ViewsAtDiscovery":  6,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "4PwpyT3-XTE",
         "Title":  "BAND-MAID - フォークソング研究会冬の定期ライブ 2026.12.20",
         "Channel":  "北海学園フォークソング研究会",
