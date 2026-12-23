@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 11:32:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:34:35 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Plus Band-Maid, Lovebites and a ton of other extremely talented ALL-female Ja...</title>
+      <link>https://bsky.app/profile/did:plc:shuihjlwngfchbv7glvgz6so/post/3n5dixknetk2s</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:shuihjlwngfchbv7glvgz6so/post/3n5dixknetk2s</guid>
+      <pubDate>Wed, 23 Dec 2026 11:52:51 GMT</pubDate>
+      <dc:creator>michaeldoh.bsky.social</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Plus Band-Maid, Lovebites and a ton of other extremely talented ALL-female Japanese bands</p><p><em>BlueSky &middot; michaeldoh.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] BAND-MAID :</title>
       <link>https://bsky.app/profile/did:plc:njiup4243bojby2zs7vgt5h2/post/3n5deprmrz22a</link>
@@ -899,15 +908,6 @@
       <dc:creator>J-POP FM 93.1 (jpopfm931pn.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!: <br/>https://grupoentornonoticias.online/public/j-pop-fm-931-xhjpn-fm<br/>Unete a nuestro grupo de WhatsApp!!<br/>https://chat.whatsapp.com/E8FlVXCabBp5vNG3f3sQlb</p><p><em>BlueSky &middot; jpopfm931pn.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Today's music:</title>
-      <link>https://bsky.app/profile/did:plc:cbpcxfm7j4rybd7gwsuia34m/post/3n4cylpdufs2u</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:cbpcxfm7j4rybd7gwsuia34m/post/3n4cylpdufs2u</guid>
-      <pubDate>Thu, 10 Dec 2026 13:34:42 GMT</pubDate>
-      <dc:creator>Fionnbharr (fionnbharr.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Today&#39;s music:<br/><br/>BAND-MAID / Toi et moi<br/><br/>youtu.be/_NTozqcillo<br/><br/>#rock #HardRock #japan #music #np #NowPlaying  #MusicSky</p><p><em>BlueSky &middot; fionnbharr.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
