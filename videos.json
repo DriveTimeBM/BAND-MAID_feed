@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "4PwpyT3-XTE",
+        "Title":  "BAND-MAID - フォークソング研究会冬の定期ライブ 2026.12.20",
+        "Channel":  "北海学園フォークソング研究会",
+        "ChannelId":  "UC1SCGPXXt66t0C0WrNl2GTg",
+        "Url":  "https://youtu.be/4PwpyT3-XTE",
+        "Thumbnail":  "https://i.ytimg.com/vi/4PwpyT3-XTE/hqdefault.jpg",
+        "PublishedAt":  "2026-12-23T04:00:31.0000000Z",
+        "DiscoveredAt":  "2026-12-23T04:28:41.4784559Z",
+        "Duration":  "00:10:33",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "3xeCv8pK_GE",
         "Title":  "【TAB譜付ベース】BAND-MAID - READY TO ROCK | WITH PDF FILE【BASS TAB】",
         "Channel":  "rikytone",
