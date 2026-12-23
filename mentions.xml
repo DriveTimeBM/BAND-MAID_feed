@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 08:53:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:32:56 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] BAND-MAID :</title>
+      <link>https://bsky.app/profile/did:plc:njiup4243bojby2zs7vgt5h2/post/3n5deprmrz22a</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:njiup4243bojby2zs7vgt5h2/post/3n5deprmrz22a</guid>
+      <pubDate>Wed, 23 Dec 2026 10:36:55 GMT</pubDate>
+      <dc:creator>Xavier F. (fxmaccobra.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>BAND-MAID :<br/><br/>[NEWS] <br/>BAND-MAID New Song 「BONDS」<br/>2027/1/27 Digital Release!!<br/>bandmaid.tokyo/contents/11245<br/><br/>Pre-Add/ Pre-Save<br/>band-maid.lnk.to/BONDSPR<br/><br/>#bandmaid</p><p><em>BlueSky &middot; fxmaccobra.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: LOOK AT ME</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n5cyxlyqtz26</link>
@@ -899,15 +908,6 @@
       <dc:creator>Fionnbharr (fionnbharr.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Today&#39;s music:<br/><br/>BAND-MAID / Toi et moi<br/><br/>youtu.be/_NTozqcillo<br/><br/>#rock #HardRock #japan #music #np #NowPlaying  #MusicSky</p><p><em>BlueSky &middot; fionnbharr.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] two people and that’s why it gave an unusual impression for a BAND-MAID song,...</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4ccvnv6k62r</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4ccvnv6k62r</guid>
-      <pubDate>Thu, 10 Dec 2026 07:06:34 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p> two people and that’s why it gave an unusual impression for a BAND-MAID song, I think.<br/><br/>Saiki: The song was the first recorded, but it was fun because I was singing in line with my image in the band. I wonder if they made it closer to that world view when they arranged it. Many BAND-MAID songs in t</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
