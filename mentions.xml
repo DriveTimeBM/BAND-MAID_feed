@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 12:34:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:41:08 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] The Paradox (pop punk), Band-Maid (Japanese metal), Less than Jake (ska punk)...</title>
+      <link>https://bsky.app/profile/did:plc:ft6r6rebpta4a3es3f5s7vyk/post/3n5el7tawqc2s</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:ft6r6rebpta4a3es3f5s7vyk/post/3n5el7tawqc2s</guid>
+      <pubDate>Wed, 23 Dec 2026 22:05:56 GMT</pubDate>
+      <dc:creator>techgnosi (techgnosi.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>The Paradox (pop punk), Band-Maid (Japanese metal), Less than Jake (ska punk), Bilmuri (metalcore with a country twang), The Warning (rock), Outskrts (alternative), Da Tweakaz (hard style), Electric Callboy (Electronica metalcore), Zahna (hard rock), and Alice Syndrome (Korean pop punk)</p><p><em>BlueSky &middot; techgnosi.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Plus Band-Maid, Lovebites and a ton of other extremely talented ALL-female Ja...</title>
       <link>https://bsky.app/profile/did:plc:shuihjlwngfchbv7glvgz6so/post/3n5dixknetk2s</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>7 years ago<br/>CONQUEROR<br/>album<br/>released<br/>2019/12/11<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!:</title>
-      <link>https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n4ejflw3re2y</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:uiz3agx7lu4tqalvtnfwwn3q/post/3n4ejflw3re2y</guid>
-      <pubDate>Fri, 11 Dec 2026 04:08:10 GMT</pubDate>
-      <dc:creator>J-POP FM 93.1 (jpopfm931pn.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!: <br/>https://grupoentornonoticias.online/public/j-pop-fm-931-xhjpn-fm<br/>Unete a nuestro grupo de WhatsApp!!<br/>https://chat.whatsapp.com/E8FlVXCabBp5vNG3f3sQlb</p><p><em>BlueSky &middot; jpopfm931pn.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
