@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "10JXbg65EGQ",
+        "Title":  "BAND-MAID – Catharsis (Acoustic) | Warum Loslassen mit Annehmen beginnt | Analyse (EN & Japanese CC)",
+        "Channel":  "Heart & Mind Reactions",
+        "ChannelId":  "UCBNNpgV-2TqzBGZJgCuy87g",
+        "Url":  "https://youtu.be/10JXbg65EGQ",
+        "Thumbnail":  "https://i.ytimg.com/vi/10JXbg65EGQ/hqdefault.jpg",
+        "PublishedAt":  "2026-12-24T10:00:39.0000000Z",
+        "DiscoveredAt":  "2026-12-24T10:59:36.9367266Z",
+        "Duration":  "00:36:49",
+        "ViewsAtDiscovery":  24,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "YfSzbbhZ0rw",
         "Title":  "Reacting to I’ll Live by Band-Maid Live Performance Was Bursting With Energy",
         "Channel":  "The Smith House Reactions",
