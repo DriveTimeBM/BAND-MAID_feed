@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "JYzgdllOh38",
+        "Title":  "You Don't Have to Listen to Jerks Anymore + BAND-MAID's New Song | Gaijin Guys Live ft. GABYMETAL",
+        "Channel":  "Gaijin Guys",
+        "ChannelId":  "UCwb6YTNZoNpRTD-xQs1oEMQ",
+        "Url":  "https://youtu.be/JYzgdllOh38",
+        "Thumbnail":  "https://i.ytimg.com/vi/JYzgdllOh38/hqdefault.jpg",
+        "PublishedAt":  "2026-12-23T17:37:07.0000000Z",
+        "DiscoveredAt":  "2026-12-24T04:47:13.3420222Z",
+        "Duration":  "00:51:55",
+        "ViewsAtDiscovery":  828,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "0hZRyDhYwag",
         "Title":  "# BAND-MAID – PRESENT PERFECT (OFFICIAL MUSIC VIDEO) | ABSOLUTE ROCK & ROLL PERFECTION! 🤯🔥",
         "Channel":  "RJS_Reactions",
