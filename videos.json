@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "Gp8To4NiibE",
+        "Title":  "Is This My New Favorite? | BAND-MAID / Sayonakidori (acoustic ver.) reaction",
+        "Channel":  "Lune-atic Reactions",
+        "ChannelId":  "UCZIw3dC_uQvtz-y71xl1fZQ",
+        "Url":  "https://youtu.be/Gp8To4NiibE",
+        "Thumbnail":  "https://i.ytimg.com/vi/Gp8To4NiibE/hqdefault.jpg",
+        "PublishedAt":  "2026-12-24T05:00:36.0000000Z",
+        "DiscoveredAt":  "2026-12-24T05:27:43.2304920Z",
+        "Duration":  "00:11:00",
+        "ViewsAtDiscovery":  5,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "JYzgdllOh38",
         "Title":  "You Don't Have to Listen to Jerks Anymore + BAND-MAID's New Song | Gaijin Guys Live ft. GABYMETAL",
         "Channel":  "Gaijin Guys",
