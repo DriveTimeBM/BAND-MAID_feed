@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 10:59:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:35:34 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] #Música de #Japon 87</title>
+      <link>https://bsky.app/profile/did:plc:dskmvcns5smdqhr4tyvfgvj5/post/3n5g5ojm3b22t</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:dskmvcns5smdqhr4tyvfgvj5/post/3n5g5ojm3b22t</guid>
+      <pubDate>Thu, 24 Dec 2026 13:08:56 GMT</pubDate>
+      <dc:creator>droIbado (droibado.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>#M&#250;sica de #Japon 87<br/><br/>#BandMaid <br/>Grupo de hard rock y heavy metal formada s&#243;lo por mujeres reconocida mundialmente por contrastar una est&#233;tica de maid caf&#233; con una ejecuci&#243;n musical agresiva y de alto nivel t&#233;cnico.</p><p><em>BlueSky &middot; droibado.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Sense</title>
       <link>https://bsky.app/profile/did:plc:p2mm3znaoyvlty22o4gmmpnu/post/3n5fqsmax2s23</link>
@@ -899,15 +908,6 @@
       <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Still Band Maid&#39;s best ballad, and I&#39;m tempted to say that Kanami&#39;s solo here is the greatest 20 seconds of their whole discography.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] to [Daydreaming], it was like "This was what I was waiting for". It was a bal...</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4hdtrmkno2g</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4hdtrmkno2g</guid>
-      <pubDate>Sat, 12 Dec 2026 07:06:43 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>to [Daydreaming], it was like &quot;This was what I was waiting for&quot;. It was a ballad which was very much like Band-Maid, So I told Kanami she is a genious.<br/><br/>Kanami: Hahahahaha.<br/><br/>Saiki: It was a melody I wanted to sing, and also I like songs starting with the vocals.(laughs) We had a lot of songs like th</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
