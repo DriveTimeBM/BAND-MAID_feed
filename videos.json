@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "0hZRyDhYwag",
+        "Title":  "# BAND-MAID – PRESENT PERFECT (OFFICIAL MUSIC VIDEO) | ABSOLUTE ROCK & ROLL PERFECTION! 🤯🔥",
+        "Channel":  "RJS_Reactions",
+        "ChannelId":  "UCfOmuwwHkq0wbruIT0FdLiQ",
+        "Url":  "https://youtu.be/0hZRyDhYwag",
+        "Thumbnail":  "https://i.ytimg.com/vi/0hZRyDhYwag/hqdefault.jpg",
+        "PublishedAt":  "2026-12-23T23:28:46.0000000Z",
+        "DiscoveredAt":  "2026-12-24T00:46:43.9380859Z",
+        "Duration":  "00:08:41",
+        "ViewsAtDiscovery":  9,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "YTJTn-jCmGw",
+        "Title":  "# NEK! – GOLD | Band-Maid Members Helped Produce This One! 🤘🔥",
+        "Channel":  "RJS_Reactions",
+        "ChannelId":  "UCfOmuwwHkq0wbruIT0FdLiQ",
+        "Url":  "https://youtu.be/YTJTn-jCmGw",
+        "Thumbnail":  "https://i.ytimg.com/vi/YTJTn-jCmGw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-23T23:28:39.0000000Z",
+        "DiscoveredAt":  "2026-12-24T00:46:42.7021211Z",
+        "Duration":  "00:07:44",
+        "ViewsAtDiscovery":  8,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "3TLMfcJNvF4",
         "Title":  "HOW HEAVY CAN THEY GET?! | BAND-MAID – RINNE 輪廻 (MV + LIVE) Reaction #bandmaid  #jrock",
         "Channel":  "LunariaTheIdol",
