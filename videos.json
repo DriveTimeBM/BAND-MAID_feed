@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "n8jX-dAoml8",
+        "Title":  "from now on - BAND-MAID (Guitar cover with TABs)",
+        "Channel":  "LEGU Music",
+        "ChannelId":  "UCjiqGYJ6aLWXJkbbT0YNHxw",
+        "Url":  "https://youtu.be/n8jX-dAoml8",
+        "Thumbnail":  "https://i.ytimg.com/vi/n8jX-dAoml8/hqdefault.jpg",
+        "PublishedAt":  "2026-12-25T11:00:25.0000000Z",
+        "DiscoveredAt":  "2026-12-25T11:31:24.9905639Z",
+        "Duration":  "00:03:43",
+        "ViewsAtDiscovery":  16,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "lGuXGmnHsG0",
         "Title":  "BAND-MAID「ORDER」Music Video",
         "Channel":  "DMiyash248",

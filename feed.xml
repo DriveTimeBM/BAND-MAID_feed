@@ -7,8 +7,18 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID video tracker (PowerShell)</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 11:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:31:27 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>from now on - BAND-MAID (Guitar cover with TABs)</title>
+      <link>https://youtu.be/n8jX-dAoml8</link>
+      <guid isPermaLink="false">yt:video:n8jX-dAoml8</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:25 GMT</pubDate>
+      <dc:creator>LEGU Music</dc:creator>
+      <category>LEGU Music</category>
+      <description><![CDATA[<p><a href="https://youtu.be/n8jX-dAoml8"><img src="https://i.ytimg.com/vi/n8jX-dAoml8/hqdefault.jpg" alt="thumbnail"/></a></p><p>Channel: LEGU Music<br/>Duration: 00:03:43<br/>Views at discovery: 16</p>]]></description>
+      <media:thumbnail url="https://i.ytimg.com/vi/n8jX-dAoml8/hqdefault.jpg" />
+    </item>
     <item>
       <title>BAND-MAID「ORDER」Music Video</title>
       <link>https://youtu.be/lGuXGmnHsG0</link>
