@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 15:35:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:40:58 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] 🤘 BAND-MAID lançará “BONDS” em 27 de janeiro. Apresentada ao vivo no Nippon ...</title>
+      <link>https://bsky.app/profile/did:plc:s3fz3schntxmeoqvoqaqtqtp/post/3n5hafzvsmk2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:s3fz3schntxmeoqvoqaqtqtp/post/3n5hafzvsmk2d</guid>
+      <pubDate>Thu, 24 Dec 2026 23:30:32 GMT</pubDate>
+      <dc:creator>JaME Brasil + KoME Brasil (jamebr.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>🤘 BAND-MAID lan&#231;ar&#225; “BONDS” em 27 de janeiro. Apresentada ao vivo no Nippon Budokan, a m&#250;sica far&#225; parte de uma nova m&#225;quina de pachinko de “Gifu Dodo!!”.<br/>#BANDMAID #BONDS #HardRock #JRock<br/><br/>🔗Saiba mais: www.jame-world.com/br/news/1731...</p><p><em>BlueSky &middot; jamebr.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] #Música de #Japon 87</title>
       <link>https://bsky.app/profile/did:plc:dskmvcns5smdqhr4tyvfgvj5/post/3n5g5ojm3b22t</link>
@@ -899,15 +908,6 @@
       <dc:creator>Steve Stevers (stevesteverers.whaleoilcandles.com)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>@specter177.bsky.social just watched a behind the scenes clip for the band maid tour finale and you can tell they&#39;re all super nervous about taking a year off from live shows, it&#39;s adorable</p><p><em>BlueSky &middot; stevesteverers.whaleoilcandles.com</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Still Band Maid's best ballad, and I'm tempted to say that Kanami's solo here...</title>
-      <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4hjnghekk2w</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4hjnghekk2w</guid>
-      <pubDate>Sat, 12 Dec 2026 08:50:33 GMT</pubDate>
-      <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Still Band Maid&#39;s best ballad, and I&#39;m tempted to say that Kanami&#39;s solo here is the greatest 20 seconds of their whole discography.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
