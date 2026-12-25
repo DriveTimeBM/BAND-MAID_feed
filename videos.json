@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "lGuXGmnHsG0",
+        "Title":  "BAND-MAID「ORDER」Music Video",
+        "Channel":  "DMiyash248",
+        "ChannelId":  "UC9-YkHfT83dKiZc_SjNY0tw",
+        "Url":  "https://youtu.be/lGuXGmnHsG0",
+        "Thumbnail":  "https://i.ytimg.com/vi/lGuXGmnHsG0/hqdefault.jpg",
+        "PublishedAt":  "2026-12-25T10:00:03.0000000Z",
+        "DiscoveredAt":  "2026-12-25T11:00:26.3622268Z",
+        "Duration":  "00:03:30",
+        "ViewsAtDiscovery":  3,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "lBUx3kpgHoU",
         "Title":  "🚨🔥BAND-MAID 2026年ワールドツアーに衝撃！日本武道館2DAYS決定…世界中のファンが注目する重大発表とは！？🤘🌍",
         "Channel":  "Fact Arena",
