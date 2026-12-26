@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "X9RfuyDrNUg",
+        "Title":  "10 Japanese Metal Bands Every Metalhead Should Know — BABYMETAL, BAND-MAID, HANABIE. & More",
+        "Channel":  "J-ROCK LEGENDS",
+        "ChannelId":  "UCzDHFIkO2DyrMgyJlFvJ0uQ",
+        "Url":  "https://youtu.be/X9RfuyDrNUg",
+        "Thumbnail":  "https://i.ytimg.com/vi/X9RfuyDrNUg/hqdefault.jpg",
+        "PublishedAt":  "2026-12-26T00:56:07.0000000Z",
+        "DiscoveredAt":  "2026-12-26T01:06:10.3989157Z",
+        "Duration":  "00:08:39",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "q12_8Ds43IA",
         "Title":  "Band-Maid Akane's Birthday Vlog 2026 with English Sub Titles  #bandmaid #バンドメイド",
         "Channel":  "Uncle Yoshi",
