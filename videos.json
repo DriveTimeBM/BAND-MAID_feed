@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "TXWFoVTyD_Q",
+        "Title":  "BAND-MAID Taking a Year Off Touring Might Be a Good Thing",
+        "Channel":  "Gaijin Guys",
+        "ChannelId":  "UCwb6YTNZoNpRTD-xQs1oEMQ",
+        "Url":  "https://youtu.be/TXWFoVTyD_Q",
+        "Thumbnail":  "https://i.ytimg.com/vi/TXWFoVTyD_Q/hqdefault.jpg",
+        "PublishedAt":  "2026-12-26T03:00:36.0000000Z",
+        "DiscoveredAt":  "2026-12-26T04:47:04.8988981Z",
+        "Duration":  "00:04:20",
+        "ViewsAtDiscovery":  192,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "CdBFP6IQZvs",
+        "Title":  "QUEEN REACTS to BAND-MAID – “YOLO” 🤯🔥  THIS BAND NEVER DISAPPOINTS!",
+        "Channel":  "QueenKafi",
+        "ChannelId":  "UCZs-74rfK5XoS1J7b_6Jhlg",
+        "Url":  "https://youtu.be/CdBFP6IQZvs",
+        "Thumbnail":  "https://i.ytimg.com/vi/CdBFP6IQZvs/hqdefault.jpg",
+        "PublishedAt":  "2026-12-26T02:00:07.0000000Z",
+        "DiscoveredAt":  "2026-12-26T04:47:03.7736901Z",
+        "Duration":  "00:06:32",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "X9RfuyDrNUg",
         "Title":  "10 Japanese Metal Bands Every Metalhead Should Know — BABYMETAL, BAND-MAID, HANABIE. & More",
         "Channel":  "J-ROCK LEGENDS",
