@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "P_se3l4jJZY",
+        "Title":  "BAND-MAID – Spirit!! LIVE at ZEPP TOKYO | I Was NOT Expecting THAT! 🤯",
+        "Channel":  "Ginger T Reacts",
+        "ChannelId":  "UCZWOGhnKe5lh_KnpNaWRtQg",
+        "Url":  "https://youtu.be/P_se3l4jJZY",
+        "Thumbnail":  "https://i.ytimg.com/vi/P_se3l4jJZY/hqdefault.jpg",
+        "PublishedAt":  "2026-12-26T19:00:19.0000000Z",
+        "DiscoveredAt":  "2026-12-26T20:46:18.2691149Z",
+        "Duration":  "00:14:47",
+        "ViewsAtDiscovery":  60,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "ATWCrokC8Gs",
         "Title":  "【BAND-MAID】ディープ・パープル好きが、なぜBAND-MAIDに落ちるのか|鳩の穴#3-1 Road to BAND-MAID",
         "Channel":  "tetsu_guitar",
