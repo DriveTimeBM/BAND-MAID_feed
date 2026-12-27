@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 09:09:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:39:22 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Artist: nekolina</title>
+      <link>https://bsky.app/profile/did:plc:pnednh6aqoezxnv5f32d7ifv/post/3n5ms3l6f3u2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:pnednh6aqoezxnv5f32d7ifv/post/3n5ms3l6f3u2q</guid>
+      <pubDate>Sun, 27 Dec 2026 04:30:07 GMT</pubDate>
+      <dc:creator>Yuri Posting (yuriposts.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Artist: nekolina<br/>Media: touhou<br/>Source: http://amemenojaku.tumblr.com/post/155694034817/4a-sakuyaalice</p><p><em>BlueSky &middot; yuriposts.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] this heaviness is becoming another uniqueness of Band-Maid.</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n5kkefabzg2r</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>8 years ago Band-Maid played 24 songs at Nagano CLUB JUNK BOX in Nagano JP on 2018/12/14. The opening song was DICE.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 36 years ago</title>
-      <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n4mas7lmwp2i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n4mas7lmwp2i</guid>
-      <pubDate>Mon, 14 Dec 2026 05:55:27 GMT</pubDate>
-      <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>36 years ago<br/>Akane<br/><br/>Happy birthday, Ah-chan!<br/>1990/12/14<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
