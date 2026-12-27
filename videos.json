@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "rGhZ_Bvjzew",
+        "Title":  "BAND-MAID - ENERGETIC (Live in Berlin 2026) | Columbia Theater WORLD TOUR 2026",
+        "Channel":  "Einfach_Seraco",
+        "ChannelId":  "UCjOV03Wp55rWkRud1Z7NNyQ",
+        "Url":  "https://youtu.be/rGhZ_Bvjzew",
+        "Thumbnail":  "https://i.ytimg.com/vi/rGhZ_Bvjzew/hqdefault.jpg",
+        "PublishedAt":  "2026-12-27T08:00:35.0000000Z",
+        "DiscoveredAt":  "2026-12-27T08:47:08.6644953Z",
+        "Duration":  "00:04:01",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "mXKcHUcyjtc",
+        "Title":  "Band Maid Dilly-Dally Solos The Wiltern",
+        "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
+        "ChannelId":  "UCyNhQzvV0m1F6UDcDMvSzyw",
+        "Url":  "https://youtu.be/mXKcHUcyjtc",
+        "Thumbnail":  "https://i.ytimg.com/vi/mXKcHUcyjtc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-27T08:00:02.0000000Z",
+        "DiscoveredAt":  "2026-12-27T08:47:07.5039577Z",
+        "Duration":  "00:01:10",
+        "ViewsAtDiscovery":  8,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "bcvPk9BgfVQ",
         "Title":  "Band Maid Mexico 2026 Concierto Multicam",
         "Channel":  "Live Concerts Mexico",
