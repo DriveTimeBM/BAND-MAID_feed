@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "zXi7Khrr0ro",
+        "Title":  "The Incredible Story of BAND-MAID — Bigger Abroad Than Japan? #Shorts",
+        "Channel":  "J-ROCK LEGENDS",
+        "ChannelId":  "UCzDHFIkO2DyrMgyJlFvJ0uQ",
+        "Url":  "https://youtu.be/zXi7Khrr0ro",
+        "Thumbnail":  "https://i.ytimg.com/vi/zXi7Khrr0ro/hqdefault.jpg",
+        "PublishedAt":  "2026-12-27T09:00:32.0000000Z",
+        "DiscoveredAt":  "2026-12-27T09:11:04.4210079Z",
+        "Duration":  "00:01:04",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "rGhZ_Bvjzew",
         "Title":  "BAND-MAID - ENERGETIC (Live in Berlin 2026) | Columbia Theater WORLD TOUR 2026",
         "Channel":  "Einfach_Seraco",
