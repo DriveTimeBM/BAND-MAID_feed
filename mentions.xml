@@ -7,8 +7,53 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 04:39:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:11:15 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Song: The one</title>
+      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n5n2tbvh4u2u</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n5n2tbvh4u2u</guid>
+      <pubDate>Sun, 27 Dec 2026 07:06:32 GMT</pubDate>
+      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p><br/>Song: The one<br/>Album: Epic Narratives<br/>Release: 9/24/2024<br/>Music: BAND-MAID<br/>Lyrics: 小鳩ミク [Kobato, Miku]<br/>Arrangement: BAND-MAID<br/>1st Live:11/1/2024<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] 13 years ago Band-Maid played 2 songs at Shibuya Milkyway in Tokyo JP on 2013...</title>
+      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n5n2h2hmae2c</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n5n2h2hmae2c</guid>
+      <pubDate>Sun, 27 Dec 2026 06:59:42 GMT</pubDate>
+      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>13 years ago Band-Maid played 2 songs at Shibuya Milkyway in Tokyo JP on 2013/12/27. The opening song was Be OK.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] 3 years ago</title>
+      <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n5mwuawi3m2f</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n5mwuawi3m2f</guid>
+      <pubDate>Sun, 27 Dec 2026 05:55:30 GMT</pubDate>
+      <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>3 years ago<br/>Thrill MV<br/>milestone<br/>surpassed 20 million views<br/>2023/12/27<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] 13 years ago</title>
+      <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n5mwu7e4er2s</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n5mwu7e4er2s</guid>
+      <pubDate>Sun, 27 Dec 2026 05:55:28 GMT</pubDate>
+      <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>13 years ago<br/>Knock&#39;in on your heart<br/>live debut<br/>Shibuya Milkyway, Tokyo, Japan<br/>2013/12/27<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] 13 years ago</title>
+      <link>https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n5mwu62qd426</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:z6bckn3fsm424nfxj2jl5i52/post/3n5mwu62qd426</guid>
+      <pubDate>Sun, 27 Dec 2026 05:55:27 GMT</pubDate>
+      <dc:creator>Band-Maid OTD bot (bandmaidotdbot.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>13 years ago<br/>FORWARD<br/>live debut<br/>Shibuya Milkyway, Tokyo, Japan<br/>2013/12/27<br/><br/>* Band-Maid OTD *</p><p><em>BlueSky &middot; bandmaidotdbot.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Artist: nekolina</title>
       <link>https://bsky.app/profile/did:plc:pnednh6aqoezxnv5f32d7ifv/post/3n5ms3l6f3u2q</link>
@@ -863,51 +908,6 @@
       <dc:creator>Lightning Duck 大 音。龙男 (lightningduck.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>BAND-MAID<br/>youtu.be/0YGwUhg2XNk</p><p><em>BlueSky &middot; lightningduck.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Didn't realize it had been a full year. lmao.</title>
-      <link>https://bsky.app/profile/did:plc:6axuu5nbwumiglne75iew2jh/post/3n4nz7fbhdc2q</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:6axuu5nbwumiglne75iew2jh/post/3n4nz7fbhdc2q</guid>
-      <pubDate>Mon, 14 Dec 2026 22:45:00 GMT</pubDate>
-      <dc:creator>Beffery (beffery.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Didn&#39;t realize it had been a full year. lmao.<br/>I did it again.<br/><br/>Regardless your mileage may very this is purely my thoughts on the matter</p><p><em>BlueSky &middot; beffery.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] over a decade of emotions come pouring out</title>
-      <link>https://bsky.app/profile/did:plc:4j4nlqrggbskzvyimdiy5sz3/post/3n4n7v4ow3s2q</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:4j4nlqrggbskzvyimdiy5sz3/post/3n4n7v4ow3s2q</guid>
-      <pubDate>Mon, 14 Dec 2026 15:11:52 GMT</pubDate>
-      <dc:creator>Merry Ol' Soul (merryolsoul.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>over a decade of emotions come pouring out<br/><br/>#BANDMAID <br/>#MUSIC<br/><br/>youtu.be/EpK95HoVn5Y?...</p><p><em>BlueSky &middot; merryolsoul.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song: I still seek revenge.</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4mercxp3j26</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4mercxp3j26</guid>
-      <pubDate>Mon, 14 Dec 2026 07:06:32 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p><br/>Song: I still seek revenge.<br/>Album: Unseen World<br/>Release: 1/19/2021<br/>Music: BAND-MAID<br/>Lyrics: 小鳩ミク [Kobato, Miku]<br/>Arrangement: BAND-MAID<br/>1st Live:5/9/2021<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 13 years ago Band-Maid played at Shibuya Milkyway in Tokyo JP on 2013/12/14. ...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4mef4b3j52x</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4mef4b3j52x</guid>
-      <pubDate>Mon, 14 Dec 2026 06:59:43 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>13 years ago Band-Maid played at Shibuya Milkyway in Tokyo JP on 2013/12/14. The setlist is unknown.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 8 years ago Band-Maid played 24 songs at Nagano CLUB JUNK BOX in Nagano JP on...</title>
-      <link>https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4mef3ib422w</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tg26deqkqll7rkuviggyygai/post/3n4mef3ib422w</guid>
-      <pubDate>Mon, 14 Dec 2026 06:59:42 GMT</pubDate>
-      <dc:creator>Band-Maid Setlist Bot (bandmaidsetlistbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>8 years ago Band-Maid played 24 songs at Nagano CLUB JUNK BOX in Nagano JP on 2018/12/14. The opening song was DICE.</p><p><em>BlueSky &middot; bandmaidsetlistbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
