@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "DaTMZEI7Q0E",
+        "Title":  "MY MIND CANNOT COMPREHEND!! - CROSS Band Maid REACTION",
+        "Channel":  "TheLuigiReactor",
+        "ChannelId":  "UCi-NJmj7xZMotUefmF8zP2g",
+        "Url":  "https://youtu.be/DaTMZEI7Q0E",
+        "Thumbnail":  "https://i.ytimg.com/vi/DaTMZEI7Q0E/hqdefault.jpg",
+        "PublishedAt":  "2026-12-27T22:00:28.0000000Z",
+        "DiscoveredAt":  "2026-12-27T22:10:48.7774717Z",
+        "Duration":  "00:04:21",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "j4OZ_ABm_DM",
+        "Title":  "Reacting to BandMaid with The Warning Show Them",
+        "Channel":  "Death by Wheat",
+        "ChannelId":  "UC-u472CljTYSx_OdtQHQSYw",
+        "Url":  "https://youtu.be/j4OZ_ABm_DM",
+        "Thumbnail":  "https://i.ytimg.com/vi/j4OZ_ABm_DM/hqdefault.jpg",
+        "PublishedAt":  "2026-12-27T21:00:47.0000000Z",
+        "DiscoveredAt":  "2026-12-27T22:10:46.5213872Z",
+        "Duration":  "00:11:17",
+        "ViewsAtDiscovery":  1087,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "1q3ZFtsS63s",
         "Title":  "BAND-MAID | Ready to Rock (First Time Listening)",
         "Channel":  "Jonesey",
