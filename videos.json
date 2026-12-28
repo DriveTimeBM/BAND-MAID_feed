@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "Wx08ZeDPoEA",
+        "Title":  "Misa Being a Bass God Again!!! | BAND-MAID Turn me on 2018 | REACTION",
+        "Channel":  "Mr. Rock N Roll",
+        "ChannelId":  "UC6zsSO4MWusVRVvGVt6oraw",
+        "Url":  "https://youtu.be/Wx08ZeDPoEA",
+        "Thumbnail":  "https://i.ytimg.com/vi/Wx08ZeDPoEA/hqdefault.jpg",
+        "PublishedAt":  "2026-12-28T16:35:53.0000000Z",
+        "DiscoveredAt":  "2026-12-28T16:40:18.2427456Z",
+        "Duration":  "00:10:45",
+        "ViewsAtDiscovery":  10,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "O3_6850Bzlg",
+        "Title":  "BAND-MAID - Catharsis | Reaction!",
+        "Channel":  "Rockin' with Matt",
+        "ChannelId":  "UCruBX3uPne2xBlLZOo950bA",
+        "Url":  "https://youtu.be/O3_6850Bzlg",
+        "Thumbnail":  "https://i.ytimg.com/vi/O3_6850Bzlg/hqdefault.jpg",
+        "PublishedAt":  "2026-12-28T16:30:32.0000000Z",
+        "DiscoveredAt":  "2026-12-28T16:40:17.1633204Z",
+        "Duration":  "00:18:32",
+        "ViewsAtDiscovery":  8,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "6kFm4qPdlP8",
         "Title":  "BAND-MAID / What is justice? (Official Music Video) TVアニメ「桃源暗鬼」エンディング主題歌 — BAND-MAID | Karaoke",
         "Channel":  "KTV カラオケ",
