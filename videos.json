@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "6kFm4qPdlP8",
+        "Title":  "BAND-MAID / What is justice? (Official Music Video) TVアニメ「桃源暗鬼」エンディング主題歌 — BAND-MAID | Karaoke",
+        "Channel":  "KTV カラオケ",
+        "ChannelId":  "UCjBXg0a-MVznUCQw0HNZHZA",
+        "Url":  "https://youtu.be/6kFm4qPdlP8",
+        "Thumbnail":  "https://i.ytimg.com/vi/6kFm4qPdlP8/hqdefault.jpg",
+        "PublishedAt":  "2026-12-28T15:53:44.0000000Z",
+        "DiscoveredAt":  "2026-12-28T16:09:33.3483066Z",
+        "Duration":  "00:03:31",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "gLOJdZL7aEU",
         "Title":  "Band-Maid - Catharsis - Acoustic Version | First time reaction #bandmaid #bandmaidreaction",
         "Channel":  "New Clear Reactor",
