@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "unO95tdEpxQ",
+        "Title":  "EPIC START TO THE ALBUM!! - Magie Band Maid REACTION",
+        "Channel":  "TheLuigiReactor",
+        "ChannelId":  "UCi-NJmj7xZMotUefmF8zP2g",
+        "Url":  "https://youtu.be/unO95tdEpxQ",
+        "Thumbnail":  "https://i.ytimg.com/vi/unO95tdEpxQ/hqdefault.jpg",
+        "PublishedAt":  "2026-12-28T22:00:34.0000000Z",
+        "DiscoveredAt":  "2026-12-28T22:25:32.1949768Z",
+        "Duration":  "00:03:30",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "If1Q2tA1dso",
+        "Title":  "BAND MAID - Choose Me First Reaction | Hints of pop-punk?",
+        "Channel":  "Metalish Reactions",
+        "ChannelId":  "UCLD-MftPp2gPpzY8JcTo0UA",
+        "Url":  "https://youtu.be/If1Q2tA1dso",
+        "Thumbnail":  "https://i.ytimg.com/vi/If1Q2tA1dso/hqdefault.jpg",
+        "PublishedAt":  "2026-12-28T22:00:23.0000000Z",
+        "DiscoveredAt":  "2026-12-28T22:25:30.5001420Z",
+        "Duration":  "00:09:03",
+        "ViewsAtDiscovery":  19,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "RqGQ1yCrDsk",
         "Title":  "Band-Maid Japanese Lesson Time Clip from NJ 2022 #bandmaid #バンドメイド",
         "Channel":  "Uncle Yoshi",
