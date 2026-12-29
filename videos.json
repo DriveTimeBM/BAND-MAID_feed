@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "B_qGkzFkZAI",
+        "Title":  "Band Maid NO GOD outro The Wiltern  #concert",
+        "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
+        "ChannelId":  "UCyNhQzvV0m1F6UDcDMvSzyw",
+        "Url":  "https://youtu.be/B_qGkzFkZAI",
+        "Thumbnail":  "https://i.ytimg.com/vi/B_qGkzFkZAI/hqdefault.jpg",
+        "PublishedAt":  "2026-12-29T08:00:19.0000000Z",
+        "DiscoveredAt":  "2026-12-29T08:16:30.3317247Z",
+        "Duration":  "00:01:02",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "Cko-K0SytMM",
+        "Title":  "Band-Maid \"hate?\" solos Phoenix 10-14-26",
+        "Channel":  "scodybee",
+        "ChannelId":  "UC09xqLXnz9Y895lWH1_at1A",
+        "Url":  "https://youtu.be/Cko-K0SytMM",
+        "Thumbnail":  "https://i.ytimg.com/vi/Cko-K0SytMM/hqdefault.jpg",
+        "PublishedAt":  "2026-12-29T06:15:32.0000000Z",
+        "DiscoveredAt":  "2026-12-29T08:16:28.3354473Z",
+        "Duration":  "00:01:32",
+        "ViewsAtDiscovery":  184,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "c6hZ2uQMM04",
         "Title":  "Band-Maid - Don't you tell me (instrumental backing track)",
         "Channel":  "Instrumental Soundscape Minus Tracks",
