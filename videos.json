@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "R97Fe-tqi7k",
+        "Title":  "【BAND-MAID】ディープ・パープル好きが、AKANEのドラムに落ちる理由。REAL EXISTENCE|鳩の穴#3-2 Road to BAND-MAID",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/R97Fe-tqi7k",
+        "Thumbnail":  "https://i.ytimg.com/vi/R97Fe-tqi7k/hqdefault.jpg",
+        "PublishedAt":  "2026-12-29T09:47:15.0000000Z",
+        "DiscoveredAt":  "2026-12-29T10:12:15.8016726Z",
+        "Duration":  "00:18:34",
+        "ViewsAtDiscovery":  24,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "B_qGkzFkZAI",
         "Title":  "Band Maid NO GOD outro The Wiltern  #concert",
         "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
