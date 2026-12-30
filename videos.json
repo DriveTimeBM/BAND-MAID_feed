@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "Z0I8N_peYCI",
+        "Title":  "BAND-MAIKO / 祇園町 \"Gion-cho\" (Official Music Video) Reaction",
+        "Channel":  "SidequestswithKJ",
+        "ChannelId":  "UCnGuG7yXZfLmMei0cCL7IxQ",
+        "Url":  "https://youtu.be/Z0I8N_peYCI",
+        "Thumbnail":  "https://i.ytimg.com/vi/Z0I8N_peYCI/hqdefault.jpg",
+        "PublishedAt":  "2026-12-30T13:35:19.0000000Z",
+        "DiscoveredAt":  "2026-12-30T13:59:55.9873069Z",
+        "Duration":  "00:05:30",
+        "ViewsAtDiscovery":  10,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "8E5usSv-AHI",
         "Title":  "This NEVER Happens To Me! | BAND-MAID - Onset LIVE (Reaction)",
         "Channel":  "BTReactsMusic",
