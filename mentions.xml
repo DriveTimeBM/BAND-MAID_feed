@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 19:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:49:08 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Now playing on MCAnimeRadio: BLACK HOLE by BAND-MAID! Tune in now: https://mc...</title>
+      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n5w34u4atb22</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n5w34u4atb22</guid>
+      <pubDate>Wed, 30 Dec 2026 21:05:51 GMT</pubDate>
+      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Now playing on MCAnimeRadio: BLACK HOLE by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] #NowPlaying you. - BAND-MAID (Just Bring It)</title>
       <link>https://bsky.app/profile/did:plc:i6o7ma5fs72f2knbnzlfbuzx/post/3n5vovysqws2k</link>
@@ -899,15 +908,6 @@
       <dc:creator>Deadling (deadling.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Song is Band-Maid: Different.<br/><br/>When I watched this show, never skipped this opening.</p><p><em>BlueSky &middot; deadling.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Podría ser perfectamente otro cover de NEK! de una canción de BAND-MAID. Me e...</title>
-      <link>https://bsky.app/profile/did:plc:whbdbsrhegscgbdjj2gaq2wc/post/3n4sx7l65a223</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:whbdbsrhegscgbdjj2gaq2wc/post/3n4sx7l65a223</guid>
-      <pubDate>Wed, 16 Dec 2026 21:52:37 GMT</pubDate>
-      <dc:creator>Glim Spanky  (glimspanky.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Podr&#237;a ser perfectamente otro cover de NEK! de una canci&#243;n de BAND-MAID. Me encanta que Saiki y Kanami les compusieran esta canci&#243;n y como NEK! la han hecho suya.<br/><br/>youtu.be/tEhfyXpwzME?...</p><p><em>BlueSky &middot; glimspanky.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
