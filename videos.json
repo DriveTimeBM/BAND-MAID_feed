@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "yW8D4S_CS-g",
+        "Title":  "BAND-MAID / Bestie (Official Music Video) Reaction",
+        "Channel":  "SidequestswithKJ",
+        "ChannelId":  "UCnGuG7yXZfLmMei0cCL7IxQ",
+        "Url":  "https://youtu.be/yW8D4S_CS-g",
+        "Thumbnail":  "https://i.ytimg.com/vi/yW8D4S_CS-g/hqdefault.jpg",
+        "PublishedAt":  "2026-12-30T21:26:26.0000000Z",
+        "DiscoveredAt":  "2026-12-30T21:48:55.2634646Z",
+        "Duration":  "00:07:33",
+        "ViewsAtDiscovery":  16,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "EE3uJQ-RMOI",
         "Title":  "BAND MAID (Live in London 2026) Recap",
         "Channel":  "MarcusTheRocker",
