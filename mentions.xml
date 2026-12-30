@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 21:49:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:19:57 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Kanami of Band Maid</title>
+      <link>https://bsky.app/profile/did:plc:nisen4hrqxeqy5n2oljdejqf/post/3n5w4nfavjc2b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:nisen4hrqxeqy5n2oljdejqf/post/3n5w4nfavjc2b</guid>
+      <pubDate>Wed, 30 Dec 2026 21:33:00 GMT</pubDate>
+      <dc:creator>cayman007.bsky.social</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Kanami of Band Maid</p><p><em>BlueSky &middot; cayman007.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Now playing on MCAnimeRadio: BLACK HOLE by BAND-MAID! Tune in now: https://mc...</title>
       <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n5w34u4atb22</link>
@@ -899,15 +908,6 @@
       <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Now playing on MCAnimeRadio: BLACK HOLE by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Song is Band-Maid: Different.</title>
-      <link>https://bsky.app/profile/did:plc:4x4j6goow5nmbezuodxjguiz/post/3n4syevmjgs25</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:4x4j6goow5nmbezuodxjguiz/post/3n4syevmjgs25</guid>
-      <pubDate>Wed, 16 Dec 2026 22:13:30 GMT</pubDate>
-      <dc:creator>Deadling (deadling.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Song is Band-Maid: Different.<br/><br/>When I watched this show, never skipped this opening.</p><p><em>BlueSky &middot; deadling.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
