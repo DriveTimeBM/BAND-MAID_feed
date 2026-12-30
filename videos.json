@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "cJzTz2W6KGc",
+        "Title":  "PROTECT ME, IT'S TOO GOOD!! - Protect You Band Maid REACTION",
+        "Channel":  "TheLuigiReactor",
+        "ChannelId":  "UCi-NJmj7xZMotUefmF8zP2g",
+        "Url":  "https://youtu.be/cJzTz2W6KGc",
+        "Thumbnail":  "https://i.ytimg.com/vi/cJzTz2W6KGc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-30T22:00:36.0000000Z",
+        "DiscoveredAt":  "2026-12-30T22:19:47.5978499Z",
+        "Duration":  "00:03:50",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "yW8D4S_CS-g",
         "Title":  "BAND-MAID / Bestie (Official Music Video) Reaction",
         "Channel":  "SidequestswithKJ",
