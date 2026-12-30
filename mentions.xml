@@ -7,8 +7,26 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 07:51:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:15:00 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] #NowPlaying you. - BAND-MAID (Just Bring It)</title>
+      <link>https://bsky.app/profile/did:plc:i6o7ma5fs72f2knbnzlfbuzx/post/3n5vovysqws2k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:i6o7ma5fs72f2knbnzlfbuzx/post/3n5vovysqws2k</guid>
+      <pubDate>Wed, 30 Dec 2026 17:27:17 GMT</pubDate>
+      <dc:creator>てんとり丼 (tentori18.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>#NowPlaying you. - BAND-MAID (Just Bring It)</p><p><em>BlueSky &middot; tentori18.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] Now playing on MCAnimeRadio: After Life by BAND-MAID! Tune in now: https://mc...</title>
+      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n5voaepl4i23</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n5voaepl4i23</guid>
+      <pubDate>Wed, 30 Dec 2026 17:15:11 GMT</pubDate>
+      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Now playing on MCAnimeRadio: After Life by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Song: Rinne [Reincarnation]</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n5um7zqk3j2y</link>
@@ -890,24 +908,6 @@
       <dc:creator>Glim Spanky  (glimspanky.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Podr&#237;a ser perfectamente otro cover de NEK! de una canci&#243;n de BAND-MAID. Me encanta que Saiki y Kanami les compusieran esta canci&#243;n y como NEK! la han hecho suya.<br/><br/>youtu.be/tEhfyXpwzME?...</p><p><em>BlueSky &middot; glimspanky.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] ＜インタビュー＞NEK! × SAIKI＆KANAMI（BAND-MAID）　“憧れの先輩”からのギフト「GOLD」で掴んだ自信 | Special</title>
-      <link>https://bsky.app/profile/did:plc:cazef5u2rbzqfpzhqve5wshg/post/3n4sqwrm5cd2u</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:cazef5u2rbzqfpzhqve5wshg/post/3n4sqwrm5cd2u</guid>
-      <pubDate>Wed, 16 Dec 2026 20:00:17 GMT</pubDate>
-      <dc:creator>MAGMOE (magmoe.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>＜インタビュー＞NEK! &#215; SAIKI＆KANAMI（BAND-MAID）　“憧れの先輩”からのギフト「GOLD」で掴んだ自信 | Special<br/><br/>https://www.magmoe.com/3416216/celebrity-news/2026-12-16/<br/><br/>Interview &amp; text: 岡本貴之Photo: 堀内彩香 　4人組ガールズバンドNEK!が、2026年12月16日にデジタルシングル「GOLD」をリリースした。BAND-MAIDのメンバーにとって初の別 [...]</p><p><em>BlueSky &middot; magmoe.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Now playing on MCAnimeRadio: Manners by BAND-MAID! Tune in now: https://mcani...</title>
-      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n4skmtekou2e</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n4skmtekou2e</guid>
-      <pubDate>Wed, 16 Dec 2026 18:07:23 GMT</pubDate>
-      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Now playing on MCAnimeRadio: Manners by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
     </item>
   </channel>
 </rss>
