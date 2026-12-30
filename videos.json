@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "moVCSgvrl14",
+        "Title":  "【BAND-MAID】鳩子と飲み会。愚痴が止まらない忘年会|ライブとMISAモデルの1年|鳩の穴 忘年会2026",
+        "Channel":  "tetsu_guitar",
+        "ChannelId":  "UCHMmTR4XfGpa4xaj-Ztn8aw",
+        "Url":  "https://youtu.be/moVCSgvrl14",
+        "Thumbnail":  "https://i.ytimg.com/vi/moVCSgvrl14/hqdefault.jpg",
+        "PublishedAt":  "2026-12-30T07:27:53.0000000Z",
+        "DiscoveredAt":  "2026-12-30T07:51:27.4998914Z",
+        "Duration":  "00:14:30",
+        "ViewsAtDiscovery":  21,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "H4UqwL9a8Ns",
         "Title":  "Band Maid - The Warning - Show Them Reaction",
         "Channel":  "tykazowsky",
