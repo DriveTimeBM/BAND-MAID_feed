@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 19:29:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:35:05 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Not that band-maiko/band-maid are bad. But i can only listen to TORA and TORA...</title>
+      <link>https://bsky.app/profile/did:plc:tqzloqf5e43frhjnbho4st4v/post/3n5yjyhbpk227</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tqzloqf5e43frhjnbho4st4v/post/3n5yjyhbpk227</guid>
+      <pubDate>Thu, 31 Dec 2026 20:37:10 GMT</pubDate>
+      <dc:creator>Sgt. Nut Twister (sgtnuttwister.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Not that band-maiko/band-maid are bad. But i can only listen to TORA and TORA so many times</p><p><em>BlueSky &middot; sgtnuttwister.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] On top of that though I got to see more Japanese bands and stuff! BAND-MAID! ...</title>
       <link>https://bsky.app/profile/did:plc:mv6cadbnw6j2dltfkjk2xloj/post/3n5ye73pno72o</link>
@@ -899,15 +908,6 @@
       <dc:creator>Mad Wasp XS (madwaspxs.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>#NowPlaying on Mad Wasp XS Show: 370<br/>For: @andyfab.bsky.social <br/><br/>Band-Maid - Spin<br/><br/>#MWXS #MadWaspRadio @madwaspradiomwr.bsky.social <br/>the very best in advert free music – accept no substitutes!!</p><p><em>BlueSky &middot; madwaspxs.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] https://local.alphamag.pp.ua/p/1236410557</title>
-      <link>https://bsky.app/profile/did:plc:kuo3dipshuivp4r74bxmw222/post/3n4y3h7tdg62p</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:kuo3dipshuivp4r74bxmw222/post/3n4y3h7tdg62p</guid>
-      <pubDate>Fri, 18 Dec 2026 22:51:46 GMT</pubDate>
-      <dc:creator>Joel Alpha (joel-alpha.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>https://local.alphamag.pp.ua/p/1236410557<br/><br/>NEK! &#215; SAIKI &amp; KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’ #trending #sports #celebrities #lifestyle</p><p><em>BlueSky &middot; joel-alpha.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
