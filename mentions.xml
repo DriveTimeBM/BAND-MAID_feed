@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 15:22:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:55:40 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Being into shamisen rock is like "would u like band-maid again or the million...</title>
+      <link>https://bsky.app/profile/did:plc:tqzloqf5e43frhjnbho4st4v/post/3n5y2mamyhc2y</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tqzloqf5e43frhjnbho4st4v/post/3n5y2mamyhc2y</guid>
+      <pubDate>Thu, 31 Dec 2026 16:01:54 GMT</pubDate>
+      <dc:creator>Sgt. Nut Twister (sgtnuttwister.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Being into shamisen rock is like &quot;would u like band-maid again or the million ai generated slop piles&quot;</p><p><em>BlueSky &middot; sgtnuttwister.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] it's a band-maid kinda new year's</title>
       <link>https://bsky.app/profile/did:plc:vcmbbnogbh3ajf7nvkwazlab/post/3n5xvtt7c4s2r</link>
@@ -899,15 +908,6 @@
       <dc:creator>billboard (billboard.com)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>NEK! &#215; SAIKI &amp; KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’</p><p><em>BlueSky &middot; billboard.com</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] And here's an apparently rare live appearance, guesting with Taiwan's best kn...</title>
-      <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4xuw4xd7s2i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4xuw4xd7s2i</guid>
-      <pubDate>Fri, 18 Dec 2026 20:54:52 GMT</pubDate>
-      <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>And here&#39;s an apparently rare live appearance, guesting with Taiwan&#39;s best known metal band. Discovering Band Maid was such a cultural unlock. They&#39;re the reason the algorithm eventually opened ALL of this music for me and now it feels like there&#39;s a new awesome band practically every week.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
