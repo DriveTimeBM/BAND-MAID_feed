@@ -7,8 +7,26 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 14:20:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:22:37 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] it's a band-maid kinda new year's</title>
+      <link>https://bsky.app/profile/did:plc:vcmbbnogbh3ajf7nvkwazlab/post/3n5xvtt7c4s2r</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:vcmbbnogbh3ajf7nvkwazlab/post/3n5xvtt7c4s2r</guid>
+      <pubDate>Thu, 31 Dec 2026 14:36:40 GMT</pubDate>
+      <dc:creator>eplefjes.bsky.social</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>it&#39;s a band-maid kinda new year&#39;s</p><p><em>BlueSky &middot; eplefjes.bsky.social</em></p>]]></description>
+    </item>
+    <item>
+      <title>[BlueSky] when a vocal coach</title>
+      <link>https://bsky.app/profile/did:plc:4j4nlqrggbskzvyimdiy5sz3/post/3n5xstudpms2k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:4j4nlqrggbskzvyimdiy5sz3/post/3n5xstudpms2k</guid>
+      <pubDate>Thu, 31 Dec 2026 13:43:00 GMT</pubDate>
+      <dc:creator>Merry Ol' Soul (merryolsoul.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>when a vocal coach<br/>falls in love <br/>with<br/>#BANDMAID <br/><br/>www.youtube.com/watch?v=FCKw...</p><p><em>BlueSky &middot; merryolsoul.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] God I love Band-Maid.</title>
       <link>https://bsky.app/profile/did:plc:gmr6qc3cobguz7hfk43emtiw/post/3n5xrlwsdjk2t</link>
@@ -890,24 +908,6 @@
       <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>And here&#39;s an apparently rare live appearance, guesting with Taiwan&#39;s best known metal band. Discovering Band Maid was such a cultural unlock. They&#39;re the reason the algorithm eventually opened ALL of this music for me and now it feels like there&#39;s a new awesome band practically every week.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Band Maid</title>
-      <link>https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n4xjxudhc22u</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:3c7amg4wrb75glu56uwfizy3/post/3n4xjxudhc22u</guid>
-      <pubDate>Fri, 18 Dec 2026 17:38:58 GMT</pubDate>
-      <dc:creator>dazedandconfused51 (dazedandconfused51.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Band Maid<br/>Pink Floyd<br/>The Beatles</p><p><em>BlueSky &middot; dazedandconfused51.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] A fan favourite from Band Maid's early years. Simple stuff with a nice chunky...</title>
-      <link>https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4wlm4rcws2m</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:gkdpibctosmyjrzkhht2kc62/post/3n4wlm4rcws2m</guid>
-      <pubDate>Fri, 18 Dec 2026 08:35:32 GMT</pubDate>
-      <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>A fan favourite from Band Maid&#39;s early years. Simple stuff with a nice chunky riff, and I love the vocal back and forth between Saiki and Miku. I wish they did more of that these days.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
