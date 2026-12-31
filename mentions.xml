@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 21:35:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:40:04 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Now playing on MCAnimeRadio: H-G-K by BAND-MAID! Tune in now: https://mcanime...</title>
+      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n5yr3tfq2h22</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n5yr3tfq2h22</guid>
+      <pubDate>Thu, 31 Dec 2026 22:44:19 GMT</pubDate>
+      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Now playing on MCAnimeRadio: H-G-K by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Not that band-maiko/band-maid are bad. But i can only listen to TORA and TORA...</title>
       <link>https://bsky.app/profile/did:plc:tqzloqf5e43frhjnbho4st4v/post/3n5yjyhbpk227</link>
@@ -899,15 +908,6 @@
       <dc:creator>William Barlow (sbuma.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>triple shout out for @andyfab.bsky.social  #MWXS  Band-Maid</p><p><em>BlueSky &middot; sbuma.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] #NowPlaying on Mad Wasp XS Show: 370</title>
-      <link>https://bsky.app/profile/did:plc:4qonyxg42ijj67r7qgpykg4s/post/3n4y5nbacik2e</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:4qonyxg42ijj67r7qgpykg4s/post/3n4y5nbacik2e</guid>
-      <pubDate>Fri, 18 Dec 2026 23:30:58 GMT</pubDate>
-      <dc:creator>Mad Wasp XS (madwaspxs.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>#NowPlaying on Mad Wasp XS Show: 370<br/>For: @andyfab.bsky.social <br/><br/>Band-Maid - Spin<br/><br/>#MWXS #MadWaspRadio @madwaspradiomwr.bsky.social <br/>the very best in advert free music – accept no substitutes!!</p><p><em>BlueSky &middot; madwaspxs.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
