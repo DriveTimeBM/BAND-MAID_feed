@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 18:28:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:29:58 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] On top of that though I got to see more Japanese bands and stuff! BAND-MAID! ...</title>
+      <link>https://bsky.app/profile/did:plc:mv6cadbnw6j2dltfkjk2xloj/post/3n5ye73pno72o</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:mv6cadbnw6j2dltfkjk2xloj/post/3n5ye73pno72o</guid>
+      <pubDate>Thu, 31 Dec 2026 18:53:30 GMT</pubDate>
+      <dc:creator>Matthew Jennifer Tinn (onosume.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>On top of that though I got to see more Japanese bands and stuff! BAND-MAID! Atarashii Gakko! LiSA!</p><p><em>BlueSky &middot; onosume.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] highly recommend the Warning and Band-Maid to add to that playlist.</title>
       <link>https://bsky.app/profile/did:plc:nevvrmlbmoagga6hc3g6eqyw/post/3n5yaeifzpc2j</link>
@@ -899,15 +908,6 @@
       <dc:creator>Joel Alpha (joel-alpha.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>https://local.alphamag.pp.ua/p/1236410557<br/><br/>NEK! &#215; SAIKI &amp; KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single ‘GOLD’ #trending #sports #celebrities #lifestyle</p><p><em>BlueSky &middot; joel-alpha.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] 📰 ENTERTAINMENT NEWS</title>
-      <link>https://bsky.app/profile/did:plc:x6iwpq5tcphosp4uulzdm36z/post/3n4y2bnfmej2m</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:x6iwpq5tcphosp4uulzdm36z/post/3n4y2bnfmej2m</guid>
-      <pubDate>Fri, 18 Dec 2026 22:30:43 GMT</pubDate>
-      <dc:creator>OutWorld Fleet Radio (outworldfleetradio.online)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>📰 ENTERTAINMENT NEWS<br/><br/>From Billboard: NEK!  SAIKI &amp; KANAMI (BAND-MAID) Talk Creative Process and Mentorship of Collaborative Single GOLD 👀<br/><br/>📡 Read more at: /music/music-news/nek-saiki-kanami-ba...<br/><br/>#Billboard #NEKSAIKI #KANAMIBAND #MAIDTalkCreative #Process</p><p><em>BlueSky &middot; outworldfleetradio.online</em></p>]]></description>
     </item>
   </channel>
 </rss>
