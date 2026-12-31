@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 22:19:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:28:12 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Part 2 #BandMaid #PaleNe0 #UnluckyMorpheus #Sirius #Mellows #Saiseiga</title>
+      <link>https://bsky.app/profile/did:plc:2mdgjlabbfxju6guqk3rrvru/post/3n5whrc6hdc2x</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2mdgjlabbfxju6guqk3rrvru/post/3n5whrc6hdc2x</guid>
+      <pubDate>Thu, 31 Dec 2026 00:51:51 GMT</pubDate>
+      <dc:creator>Scot (scot448.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Part 2 #BandMaid #PaleNe0 #UnluckyMorpheus #Sirius #Mellows #Saiseiga</p><p><em>BlueSky &middot; scot448.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] Kanami of Band Maid</title>
       <link>https://bsky.app/profile/did:plc:nisen4hrqxeqy5n2oljdejqf/post/3n5w4nfavjc2b</link>
@@ -899,15 +908,6 @@
       <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p><br/>Song: start over<br/>Album: start over<br/>Release: 7/24/2018<br/>Music: BAND-MAID<br/>Lyrics: 小鳩ミク [Kobato, Miku]<br/>Arrangement: BAND-MAID<br/>1st Live:7/19/2018<br/>#bandmaid</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Now playing on MCAnimeRadio: BLACK HOLE by BAND-MAID! Tune in now: https://mc...</title>
-      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n4szljjnsk2p</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n4szljjnsk2p</guid>
-      <pubDate>Wed, 16 Dec 2026 22:35:05 GMT</pubDate>
-      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Now playing on MCAnimeRadio: BLACK HOLE by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
     </item>
   </channel>
 </rss>
