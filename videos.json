@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "qu6bmddMQD0",
+        "Title":  "¡BAND-MAID en estado puro! 🔥 Before Yesterday LIVE 2016 | Rock japonés que IMPRESIONA | REACCIÓN",
+        "Channel":  "Rock and Reactions",
+        "ChannelId":  "UCqAy-EERjiQYNBVIOj3MY7A",
+        "Url":  "https://youtu.be/qu6bmddMQD0",
+        "Thumbnail":  "https://i.ytimg.com/vi/qu6bmddMQD0/hqdefault.jpg",
+        "PublishedAt":  "2026-12-31T20:00:15.0000000Z",
+        "DiscoveredAt":  "2026-12-31T20:00:43.1960806Z",
+        "Duration":  "00:14:50",
+        "ViewsAtDiscovery":  6,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "QrgarWnThEo",
+        "Title":  "Band Maid HATE? Solo Section The Wiltern #concert",
+        "Channel":  "Music by the 90's Rock band Joshua's Shadow.",
+        "ChannelId":  "UCyNhQzvV0m1F6UDcDMvSzyw",
+        "Url":  "https://youtu.be/QrgarWnThEo",
+        "Thumbnail":  "https://i.ytimg.com/vi/QrgarWnThEo/hqdefault.jpg",
+        "PublishedAt":  "2026-12-31T20:00:00.0000000Z",
+        "DiscoveredAt":  "2026-12-31T20:00:40.9396043Z",
+        "Duration":  "00:01:46",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "eQQWoL2Snfo",
         "Title":  "DRUMS ON FIRE!!🔥🔥BAND-MAID / SPIN (Official Music Video) Anime \"BEYBLADE X\" Theme Song (REACTION)",
         "Channel":  "Ravage Mike Reacts",
