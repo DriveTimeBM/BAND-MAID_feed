@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 13:16:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:20:03 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] God I love Band-Maid.</title>
+      <link>https://bsky.app/profile/did:plc:gmr6qc3cobguz7hfk43emtiw/post/3n5xrlwsdjk2t</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:gmr6qc3cobguz7hfk43emtiw/post/3n5xrlwsdjk2t</guid>
+      <pubDate>Thu, 31 Dec 2026 13:20:40 GMT</pubDate>
+      <dc:creator>Lachlan Blackmore (soupness.bsky.social)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>God I love Band-Maid.</p><p><em>BlueSky &middot; soupness.bsky.social</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] A Band-Maid gig in Japan would have killed him.</title>
       <link>https://bsky.app/profile/did:plc:dcsn454wsda5anl7wbjtpibh/post/3n5xoiufhdk2i</link>
@@ -899,15 +908,6 @@
       <dc:creator>Sam Inglis (24fpsuk.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>A fan favourite from Band Maid&#39;s early years. Simple stuff with a nice chunky riff, and I love the vocal back and forth between Saiki and Miku. I wish they did more of that these days.</p><p><em>BlueSky &middot; 24fpsuk.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] AKANE: Following "Thrill" will be "Freezer," which focuses more on groove tha...</title>
-      <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4wgmzrwos2u</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n4wgmzrwos2u</guid>
-      <pubDate>Fri, 18 Dec 2026 07:06:34 GMT</pubDate>
-      <dc:creator>Band-Maid Song of the Day Bot (bandmaidsongbot.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>AKANE: Following &quot;Thrill&quot; will be &quot;Freezer,&quot; which focuses more on groove than intensity. Nowadays, BAND-MAID&#174; has a strong impression of being &quot;a band that plays intense music. That is why we wanted to show with &quot;FREEZER&quot; that we can take this approach as well.<br/><br/>MISA: The groove created by the inte</p><p><em>BlueSky &middot; bandmaidsongbot.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
