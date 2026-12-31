@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "GXlsWW2NhBc",
+        "Title":  "Reacting to Cage by Band-Maid Including Live Performance",
+        "Channel":  "The Smith House Reactions",
+        "ChannelId":  "UCfQeTYw5jS1UryRg8GN3_PQ",
+        "Url":  "https://youtu.be/GXlsWW2NhBc",
+        "Thumbnail":  "https://i.ytimg.com/vi/GXlsWW2NhBc/hqdefault.jpg",
+        "PublishedAt":  "2026-12-31T08:00:10.0000000Z",
+        "DiscoveredAt":  "2026-12-31T08:47:02.9087455Z",
+        "Duration":  "00:12:05",
+        "ViewsAtDiscovery":  8,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "2YTU6R7Rj6s",
+        "Title":  "Band Maid - Domination Reaction!",
+        "Channel":  "tykazowsky",
+        "ChannelId":  "UC_W4Agm0vvmzI2czHQXI8bA",
+        "Url":  "https://youtu.be/2YTU6R7Rj6s",
+        "Thumbnail":  "https://i.ytimg.com/vi/2YTU6R7Rj6s/hqdefault.jpg",
+        "PublishedAt":  "2026-12-31T06:27:50.0000000Z",
+        "DiscoveredAt":  "2026-12-31T08:47:01.2793650Z",
+        "Duration":  "00:09:46",
+        "ViewsAtDiscovery":  338,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "kL8fXn8MLEA",
         "Title":  "Band Maid Chicago 2026",
         "Channel":  "Jeff Gulley",
