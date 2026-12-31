@@ -1,6 +1,36 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "kL8fXn8MLEA",
+        "Title":  "Band Maid Chicago 2026",
+        "Channel":  "Jeff Gulley",
+        "ChannelId":  "UC1F8dmOvwTD1wiaAT3yfwFQ",
+        "Url":  "https://youtu.be/kL8fXn8MLEA",
+        "Thumbnail":  "https://i.ytimg.com/vi/kL8fXn8MLEA/hqdefault.jpg",
+        "PublishedAt":  "2026-12-31T05:44:59.0000000Z",
+        "DiscoveredAt":  "2026-12-31T05:59:45.7179521Z",
+        "Duration":  "01:16:45",
+        "ViewsAtDiscovery":  2,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
+        "VideoId":  "4DFQTi4xmKw",
+        "Title":  "Band-Maid - What is justice? (instrumental backing track)",
+        "Channel":  "Instrumental Forge Minus Tracks",
+        "ChannelId":  "UCxvILu6KDuSDub_TjuMl7ZA",
+        "Url":  "https://youtu.be/4DFQTi4xmKw",
+        "Thumbnail":  "https://i.ytimg.com/vi/4DFQTi4xmKw/hqdefault.jpg",
+        "PublishedAt":  "2026-12-31T05:38:29.0000000Z",
+        "DiscoveredAt":  "2026-12-31T05:59:44.3804281Z",
+        "Duration":  "00:03:30",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "UwhyLrScuk8",
         "Title":  "【BAND-MAID】ギター歴30年で、それ? 鳩子に説教される3軒目|みなさんのコメント弾幕|鳩の穴 忘年会2026 #2",
         "Channel":  "tetsu_guitar",
