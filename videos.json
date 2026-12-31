@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "ErdIaGiNP2s",
+        "Title":  "【MASHUP】BAND MAID  Puzzle vs The Glow Of Love 2015 Remastered 12” Long Version",
+        "Channel":  "@ おみそ",
+        "ChannelId":  "UC16D1ImkJsiwW7bhQiey6Yw",
+        "Url":  "https://youtu.be/ErdIaGiNP2s",
+        "Thumbnail":  "https://i.ytimg.com/vi/ErdIaGiNP2s/hqdefault.jpg",
+        "PublishedAt":  "2026-12-31T09:00:10.0000000Z",
+        "DiscoveredAt":  "2026-12-31T09:31:27.3967531Z",
+        "Duration":  "00:03:53",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "GXlsWW2NhBc",
         "Title":  "Reacting to Cage by Band-Maid Including Live Performance",
         "Channel":  "The Smith House Reactions",
