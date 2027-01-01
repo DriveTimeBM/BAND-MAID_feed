@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "yyxhTaw5t4U",
+        "Title":  "Band-Maid - HATE? (bass backing track)",
+        "Channel":  "Bass Solo Tracks",
+        "ChannelId":  "UC2SArcCVYiYprakPuCWeJXw",
+        "Url":  "https://youtu.be/yyxhTaw5t4U",
+        "Thumbnail":  "https://i.ytimg.com/vi/yyxhTaw5t4U/hqdefault.jpg",
+        "PublishedAt":  "2027-01-01T16:43:02.0000000Z",
+        "DiscoveredAt":  "2027-01-01T16:46:14.1460301Z",
+        "Duration":  "00:03:40",
+        "ViewsAtDiscovery":  0,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "jrfiL7qKnCc",
         "Title":  "BAND-MAID - Spin (Official Music Video) [Beyblade X] | LIVE REACTION | First Time Hearing",
         "Channel":  "MommaOG",
