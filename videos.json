@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "CR7SlkWSGQQ",
+        "Title":  "BAND-MAID 結成15周年で2028年再会約束に感動😱「全然、解散しないから。大丈夫だから。安心して！」武道館の真相",
+        "Channel":  "日本エンタメニュース",
+        "ChannelId":  "UC0lkWQIffXoN98z1RIBuUMw",
+        "Url":  "https://youtu.be/CR7SlkWSGQQ",
+        "Thumbnail":  "https://i.ytimg.com/vi/CR7SlkWSGQQ/hqdefault.jpg",
+        "PublishedAt":  "2027-01-01T05:56:10.0000000Z",
+        "DiscoveredAt":  "2027-01-01T06:22:02.6258808Z",
+        "Duration":  "00:05:06",
+        "ViewsAtDiscovery":  1,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "P3H0zR4nY6E",
         "Title":  "BAND-MAID, from a maid cafe in Akihabara to a sold-out Budokan (2013-2028)",
         "Channel":  "FIRST PRESS",
