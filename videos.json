@@ -1,6 +1,21 @@
 [
     {
         "schema_version":  1,
+        "VideoId":  "GYe4O8y_MOc",
+        "Title":  "FIRST TIME REACTION TO BAND-MAID Don't You Tell Me MV & LIVE (THESE GIRLS ARE ROCKSTARS!?) 🤘🔥",
+        "Channel":  "XPkitten reacts",
+        "ChannelId":  "UCvHOti5yQGZmGCFRJ4rZmEg",
+        "Url":  "https://youtu.be/GYe4O8y_MOc",
+        "Thumbnail":  "https://i.ytimg.com/vi/GYe4O8y_MOc/hqdefault.jpg",
+        "PublishedAt":  "2027-01-01T18:00:04.0000000Z",
+        "DiscoveredAt":  "2027-01-01T18:11:04.3326004Z",
+        "Duration":  "00:15:45",
+        "ViewsAtDiscovery":  3,
+        "Live":  "none",
+        "Status":  "active"
+    },
+    {
+        "schema_version":  1,
         "VideoId":  "yyxhTaw5t4U",
         "Title":  "Band-Maid - HATE? (bass backing track)",
         "Channel":  "Bass Solo Tracks",
