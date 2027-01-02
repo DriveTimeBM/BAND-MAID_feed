@@ -7,8 +7,17 @@
     <language>en-us</language>
     <ttl>30</ttl>
     <generator>BAND-MAID social mentions tracker (PowerShell)</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 07:54:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:33:08 GMT</lastBuildDate>
     <atom:link href="https://drivetimebm.github.io/BAND-MAID_feed/mentions.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlueSky] Now playing on MCAnimeRadio: Manners by BAND-MAID! Tune in now: https://mcani...</title>
+      <link>https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n63fq4jufh2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/did:plc:2rzmr3x5w335as2rmeueo7gp/post/3n63fq4jufh2d</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:54 GMT</pubDate>
+      <dc:creator>MCAnimeRadio (handle.invalid)</dc:creator>
+      <category>BlueSky</category>
+      <description><![CDATA[<p>Now playing on MCAnimeRadio: Manners by BAND-MAID! Tune in now: https://mcanimeradio.com</p><p><em>BlueSky &middot; handle.invalid</em></p>]]></description>
+    </item>
     <item>
       <title>[BlueSky] — The last phrase it pretty shocking. I was surprised this was allowed as a l...</title>
       <link>https://bsky.app/profile/did:plc:tuke7omcysqtdhxlmez5p4gr/post/3n5zn5v6iub2a</link>
@@ -899,15 +908,6 @@
       <dc:creator>J-POP FM 93.1 (jpopfm931pn.bsky.social)</dc:creator>
       <category>BlueSky</category>
       <description><![CDATA[<p>Reproduciendo ahora en J-POP FM 93.1: Shambles de BAND-MAID! Sintonizanos!: <br/>https://grupoentornonoticias.online/public/j-pop-fm-931-xhjpn-fm<br/>Unete a nuestro grupo de WhatsApp!!<br/>https://chat.whatsapp.com/E8FlVXCabBp5vNG3f3sQlb</p><p><em>BlueSky &middot; jpopfm931pn.bsky.social</em></p>]]></description>
-    </item>
-    <item>
-      <title>[BlueSky] Ready to Rock by Band Maid. Opening theme to a rather good underrated anime c...</title>
-      <link>https://bsky.app/profile/did:plc:rplx2zno6r6mtlglty56xt3o/post/3n4yb2sftek2p</link>
-      <guid isPermaLink="true">https://bsky.app/profile/did:plc:rplx2zno6r6mtlglty56xt3o/post/3n4yb2sftek2p</guid>
-      <pubDate>Sat, 19 Dec 2026 00:32:13 GMT</pubDate>
-      <dc:creator>ᗩᘔᒪEᑎᗪ (azlend.bsky.social)</dc:creator>
-      <category>BlueSky</category>
-      <description><![CDATA[<p>Ready to Rock by Band Maid. Opening theme to a rather good underrated anime called Rock wa Lady no Tashinami deshite (Rock Is a Lady’s Modesty).<br/><br/>www.youtube.com/watch?v=JegJ...</p><p><em>BlueSky &middot; azlend.bsky.social</em></p>]]></description>
     </item>
   </channel>
 </rss>
